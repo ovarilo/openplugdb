@@ -207,6 +207,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "ocpi-2.2.1": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "openchargemap": [{ "value": "33", "match": "exact" }],

@@ -29,6 +29,7 @@ const variantName = (familyId: string, variantId: string) =>
 
 const vocabularies = new Map(dataset().vocabularies.map((v) => [v.system, v]));
 const SYSTEM_LABEL: Record<MappingSystem, string> = {
+  'ocpi-2.1.1': 'OCPI 2.1.1 ConnectorType',
   'ocpi-2.2.1': 'OCPI 2.2.1 ConnectorType',
   'ocpi-2.3.0': 'OCPI 2.3.0 ConnectorType',
   openchargemap: 'Open Charge Map ConnectionType',

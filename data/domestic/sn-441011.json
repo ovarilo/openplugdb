@@ -171,6 +171,15 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_J", "match": "exact", "variants": ["t12-plug", "t13-socket"] },
+      {
+        "value": "DOMESTIC_J",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
+    ],
     "ocpi-2.2.1": [
       { "value": "DOMESTIC_J", "match": "exact", "variants": ["t12-plug", "t13-socket"] },
       {

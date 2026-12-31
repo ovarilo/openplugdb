@@ -172,6 +172,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "DOMESTIC_C",
+        "match": "partial",
+        "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_C",

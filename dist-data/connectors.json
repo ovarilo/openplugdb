@@ -310,6 +310,24 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "exact",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration; the 15 A plug does not fit a Type I socket-outlet."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_I",
@@ -734,6 +752,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_G",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_G",
@@ -1085,6 +1109,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_M",
@@ -1397,6 +1422,13 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_D",
+            "match": "broader",
+            "note": "OCPI describes DOMESTIC_D only as a 3-pin type D plug; type D also covers the Indian 6 A IS 1293 version."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_D",
@@ -1790,6 +1822,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_62196_T1_COMBO",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T1_COMBO",
@@ -2236,6 +2274,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_62196_T2_COMBO",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T2_COMBO",
@@ -2649,6 +2693,24 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_F",
+            "match": "exact",
+            "variants": [
+              "cee-7-3-socket",
+              "cee-7-4-plug"
+            ]
+          },
+          {
+            "value": "DOMESTIC_F",
+            "match": "partial",
+            "variants": [
+              "cee-7-7-plug"
+            ],
+            "note": "CEE 7/7 also fits DOMESTIC_E sockets."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_F",
@@ -3024,6 +3086,16 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_E",
+            "match": "exact",
+            "variants": [
+              "cee-7-5-socket",
+              "cee-7-6-plug"
+            ]
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_E",
@@ -3526,6 +3598,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_L",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_L",
@@ -3899,6 +3977,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "CHADEMO",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "CHADEMO",
@@ -4259,6 +4343,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_K",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_K",
@@ -4564,6 +4654,13 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_C",
+            "match": "partial",
+            "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_C",
@@ -5068,6 +5165,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [
           {
             "value": "GBT_AC",
@@ -5423,6 +5521,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [
           {
             "value": "GBT_DC",
@@ -5826,6 +5925,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_60309_2_single_16",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_60309_2_single_16",
@@ -6279,6 +6384,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_60309_2_three_16",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_60309_2_three_16",
@@ -6640,6 +6751,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [],
         "ocpi-2.3.0": [],
         "openchargemap": [],
@@ -7135,6 +7247,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_N",
@@ -7525,6 +7638,13 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_62196_T1",
+            "match": "exact",
+            "note": "Type 1 at a charging station is a tethered vehicle connector (OCPI ConnectorFormat CABLE)."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T1",
@@ -8062,6 +8182,13 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "IEC_62196_T2",
+            "match": "exact",
+            "note": "OCPI encodes socket versus attached cable in the separate ConnectorFormat field (SOCKET or CABLE)."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T2",
@@ -8396,6 +8523,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [],
         "ocpi-2.3.0": [
           {
@@ -8627,6 +8755,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_A",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_A",
@@ -8928,6 +9062,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_B",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_B",
@@ -9276,6 +9416,13 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "TESLA_S",
+            "match": "partial",
+            "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "TESLA_S",
@@ -9529,6 +9676,12 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_H",
+            "match": "exact"
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_H",
@@ -9935,6 +10088,24 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_J",
+            "match": "exact",
+            "variants": [
+              "t12-plug",
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "DOMESTIC_J",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
+        ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_J",
@@ -10403,6 +10574,7 @@
         }
       ],
       "mappings": {
+        "ocpi-2.1.1": [],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_O",

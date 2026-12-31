@@ -126,6 +126,7 @@ export interface MappingEntry {
 }
 
 export const MAPPING_SYSTEMS = [
+  'ocpi-2.1.1',
   'ocpi-2.2.1',
   'ocpi-2.3.0',
   'openchargemap',

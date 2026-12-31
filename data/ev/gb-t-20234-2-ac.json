@@ -219,6 +219,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [],
     "ocpi-2.2.1": [{ "value": "GBT_AC", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "GBT_AC", "match": "exact" }],
     "openchargemap": [

@@ -227,6 +227,15 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_F", "match": "exact", "variants": ["cee-7-3-socket", "cee-7-4-plug"] },
+      {
+        "value": "DOMESTIC_F",
+        "match": "partial",
+        "variants": ["cee-7-7-plug"],
+        "note": "CEE 7/7 also fits DOMESTIC_E sockets."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_F",

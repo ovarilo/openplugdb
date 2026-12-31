@@ -168,6 +168,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "DOMESTIC_G", "match": "exact" }],
     "ocpi-2.2.1": [{ "value": "DOMESTIC_G", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_G", "match": "exact" }],
     "openchargemap": [{ "value": "3", "match": "exact" }],

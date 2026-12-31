@@ -214,6 +214,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "IEC_62196_T2",
+        "match": "exact",
+        "note": "OCPI encodes socket versus attached cable in the separate ConnectorFormat field (SOCKET or CABLE)."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "IEC_62196_T2",

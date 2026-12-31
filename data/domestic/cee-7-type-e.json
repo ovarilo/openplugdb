@@ -184,6 +184,9 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_E", "match": "exact", "variants": ["cee-7-5-socket", "cee-7-6-plug"] }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_E",

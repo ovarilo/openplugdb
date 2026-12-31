@@ -130,6 +130,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "DOMESTIC_D",
+        "match": "broader",
+        "note": "OCPI describes DOMESTIC_D only as a 3-pin type D plug; type D also covers the Indian 6 A IS 1293 version."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_D",

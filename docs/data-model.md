@@ -109,6 +109,7 @@ optional `variants` restriction and a `note`. Allowed values live in `mappings/<
 
 | System                 | Vocabulary                                                         | Unknown values                                       |
 | ---------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| `ocpi-2.1.1`           | closed enum                                                        | rejected                                             |
 | `ocpi-2.2.1`           | closed enum                                                        | rejected                                             |
 | `ocpi-2.3.0`           | open enum                                                          | accepted (OCPI 2.3.0 made ConnectorType an OpenEnum) |
 | `openchargemap`        | closed list                                                        | rejected                                             |

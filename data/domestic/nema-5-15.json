@@ -120,6 +120,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "DOMESTIC_B", "match": "exact" }],
     "ocpi-2.2.1": [{ "value": "DOMESTIC_B", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_B", "match": "exact" }],
     "openchargemap": [{ "value": "22", "match": "exact", "variants": ["5-15r-receptacle"] }],

@@ -1,0 +1,89 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "ocpi-2.1.1",
+  "name": "OCPI 2.1.1 ConnectorType",
+  "vocabulary": "closed",
+  "source": {
+    "url": "https://github.com/ocpi/ocpi/blob/28ea45329a50c3dbfd790505b97860854db1d4a6/mod_locations.md#44-connectortype-enum",
+    "revision": "branch release-2.1.1-bugfixes, git commit 28ea4532",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only are listed, for interoperability. The OCPI specification text is (c) EVRoaming Foundation, CC BY-ND 4.0, and is not reproduced here.",
+  "values": [
+    {
+      "value": "CHADEMO"
+    },
+    {
+      "value": "DOMESTIC_A"
+    },
+    {
+      "value": "DOMESTIC_B"
+    },
+    {
+      "value": "DOMESTIC_C"
+    },
+    {
+      "value": "DOMESTIC_D"
+    },
+    {
+      "value": "DOMESTIC_E"
+    },
+    {
+      "value": "DOMESTIC_F"
+    },
+    {
+      "value": "DOMESTIC_G"
+    },
+    {
+      "value": "DOMESTIC_H"
+    },
+    {
+      "value": "DOMESTIC_I"
+    },
+    {
+      "value": "DOMESTIC_J"
+    },
+    {
+      "value": "DOMESTIC_K"
+    },
+    {
+      "value": "DOMESTIC_L"
+    },
+    {
+      "value": "IEC_60309_2_single_16"
+    },
+    {
+      "value": "IEC_60309_2_three_16"
+    },
+    {
+      "value": "IEC_60309_2_three_32"
+    },
+    {
+      "value": "IEC_60309_2_three_64"
+    },
+    {
+      "value": "IEC_62196_T1"
+    },
+    {
+      "value": "IEC_62196_T1_COMBO"
+    },
+    {
+      "value": "IEC_62196_T2"
+    },
+    {
+      "value": "IEC_62196_T2_COMBO"
+    },
+    {
+      "value": "IEC_62196_T3A"
+    },
+    {
+      "value": "IEC_62196_T3C"
+    },
+    {
+      "value": "TESLA_R"
+    },
+    {
+      "value": "TESLA_S"
+    }
+  ]
+}

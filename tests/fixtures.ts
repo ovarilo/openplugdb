@@ -69,6 +69,7 @@ export function family(overrides: Partial<ConnectorFamily> = {}): ConnectorFamil
       },
     ],
     mappings: {
+      'ocpi-2.1.1': [],
       'ocpi-2.2.1': [{ value: 'DOMESTIC_C', match: 'exact' }],
       'ocpi-2.3.0': [],
       openchargemap: [],
@@ -113,6 +114,7 @@ export function dataset(families: ConnectorFamily[]): Dataset {
   return {
     families: loaded,
     vocabularies: [
+      vocabulary('ocpi-2.1.1', ['DOMESTIC_C']),
       vocabulary('ocpi-2.2.1', ['DOMESTIC_C', 'DOMESTIC_F']),
       vocabulary('ocpi-2.3.0', ['DOMESTIC_C']),
       vocabulary('openchargemap', ['28']),

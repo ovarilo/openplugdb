@@ -141,6 +141,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [],
     "ocpi-2.2.1": [{ "value": "DOMESTIC_M", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_M", "match": "exact" }],
     "openchargemap": [{ "value": "1043", "match": "exact", "variants": ["socket"] }],

@@ -224,6 +224,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "IEC_62196_T1",
+        "match": "exact",
+        "note": "Type 1 at a charging station is a tethered vehicle connector (OCPI ConnectorFormat CABLE)."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "IEC_62196_T1",

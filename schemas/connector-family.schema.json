@@ -386,6 +386,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "ocpi-2.1.1",
         "ocpi-2.2.1",
         "ocpi-2.3.0",
         "openchargemap",
@@ -397,6 +398,7 @@
         "emip-0.7.4-footprint"
       ],
       "properties": {
+        "ocpi-2.1.1": { "$ref": "#/$defs/mappingList" },
         "ocpi-2.2.1": { "$ref": "#/$defs/mappingList" },
         "ocpi-2.3.0": { "$ref": "#/$defs/mappingList" },
         "openchargemap": { "$ref": "#/$defs/mappingList" },

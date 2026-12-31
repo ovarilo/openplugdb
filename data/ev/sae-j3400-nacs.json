@@ -214,6 +214,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "TESLA_S",
+        "match": "partial",
+        "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "TESLA_S",

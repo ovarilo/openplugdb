@@ -46,7 +46,7 @@ Other datasets helped design the model and vocabulary but were **not imported**:
 
 | Reference                      | License                       | Use in OpenPlugDB                                              |
 | ------------------------------ | ----------------------------- | -------------------------------------------------------------- |
-| OCPI 2.2.1 / 2.3.0             | CC BY-ND 4.0 (spec text)      | enum identifiers only, in `mappings/`; descriptions not copied |
+| OCPI 2.1.1 / 2.2.1 / 2.3.0     | CC BY-ND 4.0 (spec text)      | enum identifiers only, in `mappings/`; descriptions not copied |
 | Open Charge Map reference data | not stated for reference data | ConnectionType ids and titles only, for interoperability       |
 | OpenStreetMap wiki `socket:*`  | CC BY-SA 2.0 (wiki text)      | key names only                                                 |
 | DATEX II 3.2 to 3.7            | not stated in the schema      | enum identifiers only; definitions read, not copied            |

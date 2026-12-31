@@ -228,6 +228,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "IEC_60309_2_single_16", "match": "exact" }],
     "ocpi-2.2.1": [
       {
         "value": "IEC_60309_2_single_16",

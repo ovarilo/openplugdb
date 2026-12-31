@@ -173,6 +173,15 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_I", "match": "exact", "variants": ["10a-plug", "10a-socket"] },
+      {
+        "value": "DOMESTIC_I",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration; the 15 A plug does not fit a Type I socket-outlet."
+      }
+    ],
     "ocpi-2.2.1": [
       { "value": "DOMESTIC_I", "match": "exact", "variants": ["10a-plug", "10a-socket"] },
       {
