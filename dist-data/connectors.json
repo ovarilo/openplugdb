@@ -6700,7 +6700,7 @@
           "type": "standard",
           "url": "https://fong.azurewebsites.net/Travel-adapters/GB1002-2024.pdf",
           "accessed": "2026-12-31",
-          "note": "Third-party copy of the published standard. Clause 1, clause 4.1.4 and figures 3 to 6 read from extracted text."
+          "note": "Third-party copy of the published standard: clause 1, clause 4.1.4 and figures 3 to 6."
         },
         {
           "id": "wto-gb-1002-draft",
@@ -6734,12 +6734,12 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings, polarity and dimensions were checked against a third-party copy of GB 1002-2024, read as extracted text; the figures themselves were not viewed.",
+          "Ratings, polarity and dimensions were checked on a third-party copy of GB 1002-2024 (clause 4.1.4, figures 3 and 4).",
           "GB 1002-2024 also defines a 32 A earthed plug and socket-outlet, not modelled yet.",
           "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
           "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
           "The unearthed two-pin plugs of GB 1002 are not modelled.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail.",
+          "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
           "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
         ]
       }
@@ -7818,6 +7818,7 @@
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
           "mechanicalNotes": [
+            "Contacts equally spaced (72°) on a 42.5 mm pitch circle.",
             "A pilot contact in the centre, shorter than the others, is optional."
           ],
           "electricalProfiles": [
@@ -8100,14 +8101,14 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
           "The EVicons icon is not attached: it does not show the optional pilot contact."
@@ -8173,7 +8174,9 @@
             }
           ],
           "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the pole pins.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Pole pins 5 mm in diameter, earth pin 7 mm."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -8214,6 +8217,7 @@
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
           "mechanicalNotes": [
+            "Contacts equally spaced (120°) on a 17.5 mm pitch circle.",
             "Common enclosures are IP44 (splash-proof) and IP67 (watertight)."
           ],
           "electricalProfiles": [
@@ -8559,18 +8563,18 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
-          "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
+          "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
           "No plug or appliance-inlet drawing: no cited source depicts the pin face with the poles identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
-          "The line position (next to the earth clockwise, looking into the socket-outlet) comes from the Mennekes figure and Wikipedia; the IEC 60309-2 sheets were not reviewed to confirm it. The drawing labels the poles P1/P2 as stored in the data."
+          "The line position (next to the earth clockwise, looking into the socket-outlet) is confirmed by standard sheet 2-I of IEC 60309-2:2012. The drawing labels the poles P1/P2 as stored in the data."
         ]
       }
     },
@@ -8649,7 +8653,9 @@
             }
           ],
           "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the other pins.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Line and neutral pins 5 mm in diameter, earth pin 7 mm."
+          ],
           "electricalProfiles": [
             "ac-3ph"
           ],
@@ -8700,6 +8706,7 @@
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
           "mechanicalNotes": [
+            "Contacts equally spaced (72°) on a 26.5 mm pitch circle.",
             "Enclosures exist in IP44 and IP66/IP67 versions."
           ],
           "electricalProfiles": [
@@ -9069,16 +9076,16 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
-          "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
+          "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
           "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring)."
         ]
       }
@@ -9188,7 +9195,9 @@
             }
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Contacts equally spaced (120°) on a 25.0 mm pitch circle."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -9452,14 +9461,14 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "OpenStreetMap socket:cee_blue is documented for 16 A only and is not mapped.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
@@ -9591,7 +9600,9 @@
             }
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Contacts equally spaced (72°) on a 30.3 mm pitch circle."
+          ],
           "electricalProfiles": [
             "ac-3ph"
           ],
@@ -9922,14 +9933,14 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
         ]
@@ -10062,6 +10073,7 @@
           ],
           "keying": "Earth contact at 6 h, aligned with the major keyway.",
           "mechanicalNotes": [
+            "Contacts equally spaced (72°) on a 36.5 mm pitch circle.",
             "A pilot contact in the centre, shorter than the others, is optional."
           ],
           "electricalProfiles": [
@@ -10394,14 +10406,14 @@
           "type": "standard",
           "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
           "accessed": "2026-12-31",
-          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+          "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "OCPI, DATEX II and eMIP call this size 64 A. IEC 60309-2 has no such size (series I: 16, 32, 63 and 125 A; series II: 20, 30, 60 and 100 A), so their values are aliases of 63 A. The rating stays 63 A.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
@@ -16026,7 +16038,7 @@
             "wikipedia-nema",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -16175,7 +16187,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -16191,13 +16203,12 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "The dimensions rely on secondary sources.",
           "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
           "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
-          "No front view is drawn: the receptacle exists in polarised and unpolarised forms and no reviewed source fixes one face layout to draw."
+          "No front view is drawn yet: WD 6-2016 fixes a polarised receptacle face; older unpolarised receptacles are not in it."
         ]
       }
     },
@@ -16260,7 +16271,10 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Hot blades 12.4–13.0 mm wide, 2.5 mm thick, at least 30.1 mm long, set in a V 23.4 mm between centres.",
+            "L-shaped neutral blade, about 8 × 8.5 mm, at least 3.2 mm longer than the hot blades."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -16296,7 +16310,9 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "L-shaped neutral slot."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -16476,7 +16492,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -16492,11 +16508,11 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series."
         ]
       }
     },
@@ -16559,7 +16575,10 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Three blades 12.4–13.0 mm wide and 2.5 mm thick; the hot blades are at least 30.1 mm long, set in a V 23.4 mm between centres.",
+            "Straight neutral blade, at least 3.2 mm longer than the hot blades, 20.2 mm from their centre line."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -16595,7 +16614,9 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Straight neutral slot."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -16775,7 +16796,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -16791,11 +16812,11 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series."
         ]
       }
     },
@@ -16858,7 +16879,11 @@
             }
           ],
           "keying": "L-shaped neutral blade; it does not fit a 14-50R receptacle.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Hot blades 12.4–13.0 mm wide, 2.5 mm thick, at least 30.1 mm long, 34.9 mm between centres.",
+            "L-shaped neutral blade, about 8 × 8.5 mm, 33.0 mm from the ground pin.",
+            "Ground pin 7.8–8.0 mm in diameter, at least 3.2 mm longer than the blades, 17.4 mm from the line of the hot blades."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -16954,7 +16979,7 @@
             "leviton-1278",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -17097,7 +17122,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -17113,10 +17138,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -17185,7 +17210,10 @@
             }
           ],
           "keying": "Straight neutral blade; it does not fit a 14-30R receptacle.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Three blades 12.4–13.0 mm wide, 2.5 mm thick, at least 30.1 mm long; the hot blades are 34.9 mm between centres and the neutral one is 30.9 mm from the ground pin.",
+            "Ground pin 7.8–8.0 mm in diameter, at least 3.2 mm longer than the blades, 17.4 mm from the line of the hot blades."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -17281,7 +17309,7 @@
             "leviton-1450r",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -17432,7 +17460,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -17448,10 +17476,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -17666,7 +17694,7 @@
             "wikipedia-nema",
             "worldstandards-type-b"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -17831,7 +17859,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -17847,10 +17875,9 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "The face layout relies on secondary sources and a manufacturer chart.",
           "The receptacle drawing shows the ground hole as a circle: its exact D shape is not drawn.",
           "The hot and neutral sides of the receptacle drawing follow Wikipedia and the 5-15R face diagram of the Hubbell NEMA configuration chart (neutral W marked); the dimensions come from WorldStandards.",
           "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale.",
@@ -17918,7 +17945,10 @@
             }
           ],
           "keying": "Neutral blade turned 90° from the hot blade; it does not fit a 5-15R receptacle.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Blades 6.1–6.6 mm wide, 1.5 mm thick, at least 15.9 mm long, 15.5 mm between centres.",
+            "Ground pin 4.7–4.8 mm in diameter, at least 3.2 mm longer than the blades, 11.9 mm from the blade line."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -17955,7 +17985,9 @@
             }
           ],
           "keying": "T-shaped neutral slot that accepts 5-15P and 5-20P plugs.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Facing the receptacle with the ground hole up, the neutral slot is on the right."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -18010,7 +18042,7 @@
             "hubbell-hbl5362",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -18160,7 +18192,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -18176,10 +18208,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -18237,7 +18269,10 @@
             }
           ],
           "keying": "Both blades horizontal and in line.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Blades 6.1–6.6 mm wide, 1.5 mm thick, at least 15.9 mm long, 18.2 mm between centres.",
+            "Ground pin 4.7–4.8 mm in diameter, at least 3.2 mm longer than the blades, 11.9 mm from the blade line."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -18331,7 +18366,7 @@
             "hubbell-hbl5661",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -18423,7 +18458,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -18439,10 +18474,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -18506,7 +18541,10 @@
             }
           ],
           "keying": "One blade turned 90° from the other.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Blades 6.1–6.6 mm wide, 1.5 mm thick, at least 15.9 mm long, 15.5 mm between centres.",
+            "Ground pin 4.7–4.8 mm in diameter, at least 3.2 mm longer than the blades, 11.9 mm from the blade line."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -18600,7 +18638,7 @@
             "hubbell-5462",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -18692,7 +18730,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -18708,10 +18746,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -18769,7 +18807,10 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Both blades horizontal and in line, 12.4–13.0 mm wide, 2.5 mm thick, at least 30.1 mm long, 25.4 mm between centres.",
+            "Ground pin 7.8–8.0 mm in diameter, at least 3.2 mm longer than the blades, 20.6 mm from the blade line."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -18858,7 +18899,7 @@
             "hubbell-hbl9330",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -18985,7 +19026,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -19001,10 +19042,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -19062,7 +19103,10 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Vertical blades of two widths, 12.4–13.0 mm and 7.8–8.2 mm, 2.5 mm thick, at least 30.1 mm long, 25.4 mm between centres.",
+            "Ground pin 7.8–8.0 mm in diameter, at least 3.2 mm longer than the blades, 20.6 mm from the blade line."
+          ],
           "electricalProfiles": [
             "ac-split-phase"
           ],
@@ -19151,7 +19195,7 @@
             "hubbell-hbl9367",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -19278,7 +19322,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -19294,10 +19338,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -19530,7 +19574,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -19546,10 +19590,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -19694,7 +19738,7 @@
             "hubbell-hbl2610",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -19769,7 +19813,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -19785,10 +19829,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -20008,7 +20052,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -20024,10 +20068,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },
@@ -20086,7 +20130,10 @@
             }
           ],
           "keying": "Hot and neutral blades at 45° from the vertical and 90° from each other; round ground pin.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Blades 9.5 mm wide, 1.8 mm thick, at least 17.4 mm long, each centred 17.4 mm from the plug centre.",
+            "Ground pin 6.2–6.4 mm in diameter, at least 3.2 mm longer than the blades, 12.7 mm from the plug centre."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -20123,7 +20170,9 @@
             }
           ],
           "keying": "Hot and neutral slots at 45° from the vertical and 90° from each other; round ground hole.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Facing the receptacle with the ground hole up, the neutral slot is on the right."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -20161,7 +20210,7 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "The WD 6-2016 configuration chart gives 120 V AC. Receptacles are marked 125 V (Leviton 7313), which is the accessory rating."
+            "WD 6-2016 gives 120 V AC. Receptacles are marked 125 V (Leviton 7313), which is the accessory rating."
           ],
           "contactFunctions": {
             "L": "line",
@@ -20175,7 +20224,7 @@
             "leviton-7313",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -20266,7 +20315,7 @@
           "type": "standard",
           "url": "https://archive.org/details/NEMA-WD-6-2016",
           "accessed": "2026-12-31",
-          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+          "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
         },
         {
           "id": "ansi-nema-wd-6-2026",
@@ -20282,10 +20331,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The 120 V rating comes from the WD 6-2016 configuration chart, read as OCR text, against 125 V on the Leviton receptacle; confidence stays medium.",
+          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
-          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
       }
     },

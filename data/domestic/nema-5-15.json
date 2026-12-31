@@ -116,7 +116,7 @@
       "standardRef": "nema-wd-6",
       "jurisdiction": "NEMA",
       "sourceRefs": ["nema-wd-6-2016", "wikipedia-nema", "worldstandards-type-b"],
-      "confidence": "medium"
+      "confidence": "high"
     }
   ],
   "mappings": {
@@ -206,7 +206,7 @@
       "type": "standard",
       "url": "https://archive.org/details/NEMA-WD-6-2016",
       "accessed": "2026-12-31",
-      "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+      "note": "Archived copy: introduction, figures and configuration charts, dimensions in inches converted to millimetres."
     },
     {
       "id": "ansi-nema-wd-6-2026",
@@ -222,10 +222,9 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+      "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
       "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
       "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
-      "The face layout relies on secondary sources and a manufacturer chart.",
       "The receptacle drawing shows the ground hole as a circle: its exact D shape is not drawn.",
       "The hot and neutral sides of the receptacle drawing follow Wikipedia and the 5-15R face diagram of the Hubbell NEMA configuration chart (neutral W marked); the dimensions come from WorldStandards.",
       "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale.",

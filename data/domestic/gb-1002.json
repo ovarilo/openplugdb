@@ -316,7 +316,7 @@
       "type": "standard",
       "url": "https://fong.azurewebsites.net/Travel-adapters/GB1002-2024.pdf",
       "accessed": "2026-12-31",
-      "note": "Third-party copy of the published standard. Clause 1, clause 4.1.4 and figures 3 to 6 read from extracted text."
+      "note": "Third-party copy of the published standard: clause 1, clause 4.1.4 and figures 3 to 6."
     },
     {
       "id": "wto-gb-1002-draft",
@@ -350,12 +350,12 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Ratings, polarity and dimensions were checked against a third-party copy of GB 1002-2024, read as extracted text; the figures themselves were not viewed.",
+      "Ratings, polarity and dimensions were checked on a third-party copy of GB 1002-2024 (clause 4.1.4, figures 3 and 4).",
       "GB 1002-2024 also defines a 32 A earthed plug and socket-outlet, not modelled yet.",
       "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
       "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
       "The unearthed two-pin plugs of GB 1002 are not modelled.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
       "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
     ]
   }

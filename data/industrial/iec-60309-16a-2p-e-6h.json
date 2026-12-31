@@ -51,7 +51,7 @@
         }
       ],
       "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the pole pins.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["Pole pins 5 mm in diameter, earth pin 7 mm."],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [
         {
@@ -88,7 +88,10 @@
         }
       ],
       "keying": "Earth contact at 6 h, aligned with the major keyway.",
-      "mechanicalNotes": ["Common enclosures are IP44 (splash-proof) and IP67 (watertight)."],
+      "mechanicalNotes": [
+        "Contacts equally spaced (120°) on a 17.5 mm pitch circle.",
+        "Common enclosures are IP44 (splash-proof) and IP67 (watertight)."
+      ],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [],
       "visuals": [
@@ -341,18 +344,18 @@
       "type": "standard",
       "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
       "accessed": "2026-12-31",
-      "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
+      "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+      "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
       "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
-      "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
+      "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
       "No plug or appliance-inlet drawing: no cited source depicts the pin face with the poles identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
-      "The line position (next to the earth clockwise, looking into the socket-outlet) comes from the Mennekes figure and Wikipedia; the IEC 60309-2 sheets were not reviewed to confirm it. The drawing labels the poles P1/P2 as stored in the data."
+      "The line position (next to the earth clockwise, looking into the socket-outlet) is confirmed by standard sheet 2-I of IEC 60309-2:2012. The drawing labels the poles P1/P2 as stored in the data."
     ]
   }
 }
