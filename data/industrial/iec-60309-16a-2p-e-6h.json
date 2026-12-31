@@ -263,6 +263,41 @@
         "match": "exact",
         "variants": ["socket-outlet"]
       }
+    ],
+    "datex2-3.7": [
+      { "value": "iec60309x2single16", "match": "exact" },
+      {
+        "value": "cee3",
+        "match": "exact",
+        "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
+      }
+    ],
+    "datex2-afir-3.7": [
+      { "value": "iec60309x2single16", "match": "exact" },
+      {
+        "value": "cee3",
+        "match": "exact",
+        "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
+      }
+    ],
+    "oicp-2.3": [
+      { "value": "IEC 60309 Single Phase", "match": "broader", "note": "Any current rating." }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "5",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any blue IEC 60309 socket."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "5",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any blue IEC 60309 socket."
+      }
     ]
   },
   "sources": [

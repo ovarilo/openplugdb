@@ -2,13 +2,25 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://openplugdb.org/schemas/vocabulary.schema.json",
   "title": "OpenPlugDB external vocabulary",
-  "description": "Identifiers of an external system (OCPI, Open Charge Map, OpenStreetMap) that connector families may map to.",
+  "description": "Identifiers of an external system (OCPI, Open Charge Map, OpenStreetMap, DATEX II, OICP, eMIP) that connector families may map to.",
   "type": "object",
   "additionalProperties": false,
   "required": ["system", "name", "vocabulary", "source", "licenseNote", "values"],
   "properties": {
     "$schema": { "type": "string" },
-    "system": { "enum": ["ocpi-2.2.1", "ocpi-2.3.0", "openchargemap", "openstreetmap"] },
+    "system": {
+      "enum": [
+        "ocpi-2.2.1",
+        "ocpi-2.3.0",
+        "openchargemap",
+        "openstreetmap",
+        "datex2-3.7",
+        "datex2-afir-3.7",
+        "oicp-2.3",
+        "emip-0.7.4",
+        "emip-0.7.4-footprint"
+      ]
+    },
     "name": { "type": "string", "minLength": 1 },
     "vocabulary": {
       "enum": ["closed", "open", "subset"],

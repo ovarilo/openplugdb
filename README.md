@@ -83,7 +83,7 @@ Search on the home page uses Pagefind, whose index only exists after `bun run bu
 ```text
 data/<category>/<id>.json   source of truth, one file per connector family
 schemas/                    JSON Schemas (connector family, external vocabulary)
-mappings/                   external vocabularies: OCPI 2.2.1/2.3.0, Open Charge Map, OSM
+mappings/                   external vocabularies: OCPI, Open Charge Map, OSM, DATEX II, OICP, eMIP
 public/images/connectors/   SVG drawings, one folder per family
 public/images/icons/        UI icons: evicons/ (vendored, MIT) and evicons-extension/ (ours)
 dist-data/                  generated exports, committed and checked in CI

@@ -243,7 +243,34 @@
         "value": "socket:nacs",
         "match": "exact"
       }
-    ]
+    ],
+    "datex2-3.7": [
+      {
+        "value": "teslaS",
+        "match": "partial",
+        "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
+      },
+      {
+        "value": "teslaConnectorAmerica",
+        "match": "partial",
+        "note": "Defined only as the Tesla connector used in America."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "teslaS",
+        "match": "partial",
+        "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
+      },
+      {
+        "value": "teslaConnectorAmerica",
+        "match": "partial",
+        "note": "Defined only as the Tesla connector used in America."
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {

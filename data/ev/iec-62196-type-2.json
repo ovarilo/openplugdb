@@ -240,6 +240,82 @@
     "openstreetmap": [
       { "value": "socket:type2", "match": "exact", "variants": ["socket-outlet"] },
       { "value": "socket:type2_cable", "match": "exact", "variants": ["vehicle-connector"] }
+    ],
+    "datex2-3.7": [
+      {
+        "value": "iec62196T2",
+        "match": "exact",
+        "note": "Socket or attached cable is given by the separate connectorFormat field."
+      },
+      {
+        "value": "teslaConnectorEurope",
+        "match": "partial",
+        "variants": ["vehicle-connector"],
+        "note": "Defined by DATEX II as a modification of the Type 2 connector."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "iec62196T2",
+        "match": "exact",
+        "note": "Socket or attached cable is given by the separate connectorFormat field."
+      },
+      {
+        "value": "teslaConnectorEurope",
+        "match": "partial",
+        "variants": ["vehicle-connector"],
+        "note": "Defined by DATEX II as a modification of the Type 2 connector."
+      }
+    ],
+    "oicp-2.3": [
+      { "value": "Type 2 Outlet", "match": "exact", "variants": ["socket-outlet"] },
+      {
+        "value": "Type 2 Connector (Cable Attached)",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "8",
+        "match": "narrower",
+        "variants": ["socket-outlet"],
+        "note": "Single-phase only."
+      },
+      {
+        "value": "9",
+        "match": "narrower",
+        "variants": ["socket-outlet"],
+        "note": "Three-phase only."
+      },
+      {
+        "value": "1",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "Single-phase only."
+      },
+      {
+        "value": "11",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "Three-phase only."
+      },
+      {
+        "value": "26",
+        "match": "partial",
+        "variants": ["vehicle-connector"],
+        "note": "DC at 400 V over a Type 2 connector; this family has no DC profile."
+      },
+      {
+        "value": "27",
+        "match": "partial",
+        "variants": ["vehicle-connector"],
+        "note": "DC at 500 V over a Type 2 connector; this family has no DC profile."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      { "value": "9", "match": "exact", "variants": ["socket-outlet"] },
+      { "value": "11", "match": "exact", "variants": ["vehicle-connector"] }
     ]
   },
   "sources": [

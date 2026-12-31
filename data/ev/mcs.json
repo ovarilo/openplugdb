@@ -103,7 +103,18 @@
       }
     ],
     "openchargemap": [],
-    "openstreetmap": [{ "value": "socket:mcs", "match": "exact" }]
+    "openstreetmap": [{ "value": "socket:mcs", "match": "exact" }],
+    "datex2-3.7": [],
+    "datex2-afir-3.7": [
+      {
+        "value": "mcs",
+        "match": "exact",
+        "note": "Only in the AfirEnergyInfrastructure namespace."
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {

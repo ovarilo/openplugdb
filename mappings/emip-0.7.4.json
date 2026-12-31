@@ -1,0 +1,247 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "emip-0.7.4",
+  "name": "eMIP 0.7.4 ConnectorTypeValue",
+  "vocabulary": "closed",
+  "note": "Used in the static data of charging connectors. Many values combine a connector with an attached cable, a phase count or a voltage.",
+  "source": {
+    "url": "https://www.gireve.com/wp-content/uploads/2025/02/Gireve_Tech_eMIP-V0.7.4_ProtocolDescription_1.0.17-en.pdf",
+    "revision": "eMIP 0.7.4, protocol description 1.0.17 (2025-02-04), section 7.11",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Numeric identifiers with short labels written by OpenPlugDB, for interoperability. eMIP and its documentation are the property of GIREVE; the specification text is not reproduced here.",
+  "values": [
+    {
+      "value": "0",
+      "label": "Unspecified"
+    },
+    {
+      "value": "1",
+      "label": "Type 2, attached cable, single-phase"
+    },
+    {
+      "value": "2",
+      "label": "CHAdeMO, attached cable, 400 V"
+    },
+    {
+      "value": "3",
+      "label": "CCS Combo 2, attached cable, 400 V"
+    },
+    {
+      "value": "4",
+      "label": "Type E or F socket"
+    },
+    {
+      "value": "5",
+      "label": "IEC 60309 blue socket"
+    },
+    {
+      "value": "6",
+      "label": "IEC 60309 red socket"
+    },
+    {
+      "value": "7",
+      "label": "Type 1, attached cable"
+    },
+    {
+      "value": "8",
+      "label": "Type 2 socket, single-phase"
+    },
+    {
+      "value": "9",
+      "label": "Type 2 socket, three-phase"
+    },
+    {
+      "value": "10",
+      "label": "Type 3C socket, three-phase"
+    },
+    {
+      "value": "11",
+      "label": "Type 2, attached cable, three-phase"
+    },
+    {
+      "value": "12",
+      "label": "Type 3A socket"
+    },
+    {
+      "value": "13",
+      "label": "Type 1 (SAE J1772), attached cable"
+    },
+    {
+      "value": "14",
+      "label": "Avcon, attached cable"
+    },
+    {
+      "value": "15",
+      "label": "Tesla Model S, attached cable"
+    },
+    {
+      "value": "16",
+      "label": "Tesla Roadster, attached cable"
+    },
+    {
+      "value": "17",
+      "label": "Type 3C socket, single-phase"
+    },
+    {
+      "value": "18",
+      "label": "Type G socket"
+    },
+    {
+      "value": "19",
+      "label": "Type J socket"
+    },
+    {
+      "value": "20",
+      "label": "Type K socket"
+    },
+    {
+      "value": "21",
+      "label": "Type L socket"
+    },
+    {
+      "value": "22",
+      "label": "CHAdeMO, attached cable, 500 V"
+    },
+    {
+      "value": "23",
+      "label": "CCS Combo 2, attached cable, 500 V"
+    },
+    {
+      "value": "24",
+      "label": "CHAdeMO, attached cable, 950 V"
+    },
+    {
+      "value": "25",
+      "label": "CCS Combo 2, attached cable, 950 V"
+    },
+    {
+      "value": "26",
+      "label": "Type 2 DC, attached cable, 400 V"
+    },
+    {
+      "value": "27",
+      "label": "Type 2 DC, attached cable, 500 V"
+    },
+    {
+      "value": "28",
+      "label": "GB/T DC, attached cable, 400 V"
+    },
+    {
+      "value": "29",
+      "label": "Type A"
+    },
+    {
+      "value": "30",
+      "label": "Type B"
+    },
+    {
+      "value": "31",
+      "label": "Type C"
+    },
+    {
+      "value": "32",
+      "label": "Type D"
+    },
+    {
+      "value": "33",
+      "label": "Type H"
+    },
+    {
+      "value": "34",
+      "label": "Type I"
+    },
+    {
+      "value": "35",
+      "label": "IEC 60309 three-phase 32 A"
+    },
+    {
+      "value": "36",
+      "label": "IEC 60309 three-phase 64 A"
+    },
+    {
+      "value": "37",
+      "label": "CCS Combo 1, 500 V"
+    },
+    {
+      "value": "38",
+      "label": "ChaoJi, 1600 V"
+    },
+    {
+      "value": "39",
+      "label": "Type M"
+    },
+    {
+      "value": "40",
+      "label": "Type N"
+    },
+    {
+      "value": "41",
+      "label": "Type O"
+    },
+    {
+      "value": "42",
+      "label": "GB/T AC, single-phase"
+    },
+    {
+      "value": "43",
+      "label": "NEMA 5-20"
+    },
+    {
+      "value": "44",
+      "label": "NEMA 6-30, two phases (split)"
+    },
+    {
+      "value": "45",
+      "label": "NEMA 6-30, two phases"
+    },
+    {
+      "value": "46",
+      "label": "NEMA 6-50, two phases (split)"
+    },
+    {
+      "value": "47",
+      "label": "NEMA 6-50, two phases"
+    },
+    {
+      "value": "48",
+      "label": "NEMA 10-30, two phases (split)"
+    },
+    {
+      "value": "49",
+      "label": "NEMA 10-30, two phases"
+    },
+    {
+      "value": "50",
+      "label": "NEMA 10-50, two phases (split)"
+    },
+    {
+      "value": "51",
+      "label": "NEMA 10-50, two phases"
+    },
+    {
+      "value": "52",
+      "label": "NEMA 14-30, two phases (split)"
+    },
+    {
+      "value": "53",
+      "label": "NEMA 14-30, two phases"
+    },
+    {
+      "value": "54",
+      "label": "NEMA 14-50, two phases (split)"
+    },
+    {
+      "value": "55",
+      "label": "NEMA 14-50, two phases"
+    },
+    {
+      "value": "56",
+      "label": "Pantograph, bottom-up, 500 V"
+    },
+    {
+      "value": "57",
+      "label": "Pantograph, top-down, 500 V"
+    }
+  ]
+}

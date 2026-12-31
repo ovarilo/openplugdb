@@ -236,7 +236,12 @@
         "match": "exact",
         "note": "The OSM key does not distinguish a socket-outlet from an attached cable."
       }
-    ]
+    ],
+    "datex2-3.7": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [{ "value": "42", "match": "narrower", "note": "Single-phase only." }],
+    "emip-0.7.4-footprint": [{ "value": "36", "match": "exact" }]
   },
   "sources": [
     {

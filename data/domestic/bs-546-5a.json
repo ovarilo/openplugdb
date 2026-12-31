@@ -145,7 +145,33 @@
       }
     ],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [],
+    "datex2-3.7": [
+      {
+        "value": "domesticD",
+        "match": "broader",
+        "variants": ["bs-546-5a-socket"],
+        "note": "Type D also covers the Indian 6 A IS 1293 version."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "domesticDType",
+        "match": "broader",
+        "variants": ["bs-546-5a-socket"],
+        "note": "Type D also covers the Indian 6 A IS 1293 version."
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "32",
+        "match": "broader",
+        "variants": ["bs-546-5a-socket"],
+        "note": "Type D also covers the Indian 6 A IS 1293 version."
+      }
+    ],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {
@@ -195,7 +221,8 @@
       "Frequency is not stated by the cited sources.",
       "The line and neutral positions of the socket face rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
       "The plug face is not drawn: no reviewed source depicts it separately.",
-      "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled."
+      "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled.",
+      "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
     ]
   }
 }

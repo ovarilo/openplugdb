@@ -89,6 +89,11 @@ export const CSV_COLUMNS = [
   'ocpi_2_3_0',
   'openchargemap',
   'openstreetmap',
+  'datex2_3_7',
+  'datex2_afir_3_7',
+  'oicp_2_3',
+  'emip_0_7_4',
+  'emip_0_7_4_footprint',
   'verification_status',
   'last_verified',
 ] as const;
@@ -186,6 +191,11 @@ export function buildCsv(dataset: Dataset): string {
           mappingCell(f, 'ocpi-2.3.0', v),
           mappingCell(f, 'openchargemap', v),
           mappingCell(f, 'openstreetmap', v),
+          mappingCell(f, 'datex2-3.7', v),
+          mappingCell(f, 'datex2-afir-3.7', v),
+          mappingCell(f, 'oicp-2.3', v),
+          mappingCell(f, 'emip-0.7.4', v),
+          mappingCell(f, 'emip-0.7.4-footprint', v),
           f.verification.status,
           f.verification.lastVerified,
         ];

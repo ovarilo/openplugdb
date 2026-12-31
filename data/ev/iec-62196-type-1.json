@@ -249,7 +249,26 @@
         "value": "socket:type1",
         "match": "exact"
       }
-    ]
+    ],
+    "datex2-3.7": [{ "value": "iec62196T1", "match": "exact" }],
+    "datex2-afir-3.7": [{ "value": "iec62196T1", "match": "exact" }],
+    "oicp-2.3": [
+      {
+        "value": "Type 1 Connector (Cable Attached)",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4": [
+      { "value": "7", "match": "exact", "variants": ["vehicle-connector"] },
+      {
+        "value": "13",
+        "match": "exact",
+        "variants": ["vehicle-connector"],
+        "note": "Near-duplicate of 7."
+      }
+    ],
+    "emip-0.7.4-footprint": [{ "value": "7", "match": "exact", "variants": ["vehicle-connector"] }]
   },
   "sources": [
     {

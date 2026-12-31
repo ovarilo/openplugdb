@@ -73,6 +73,11 @@ export function family(overrides: Partial<ConnectorFamily> = {}): ConnectorFamil
       'ocpi-2.3.0': [],
       openchargemap: [],
       openstreetmap: [],
+      'datex2-3.7': [],
+      'datex2-afir-3.7': [],
+      'oicp-2.3': [],
+      'emip-0.7.4': [],
+      'emip-0.7.4-footprint': [],
     },
     sources: [
       {
@@ -112,6 +117,11 @@ export function dataset(families: ConnectorFamily[]): Dataset {
       vocabulary('ocpi-2.3.0', ['DOMESTIC_C']),
       vocabulary('openchargemap', ['28']),
       vocabulary('openstreetmap', ['socket:schuko']),
+      vocabulary('datex2-3.7', ['domesticC']),
+      vocabulary('datex2-afir-3.7', ['domesticCType']),
+      vocabulary('oicp-2.3', ['Type F Schuko']),
+      vocabulary('emip-0.7.4', ['31']),
+      vocabulary('emip-0.7.4-footprint', ['4']),
     ],
   };
 }

@@ -33,6 +33,11 @@ const SYSTEM_LABEL: Record<MappingSystem, string> = {
   'ocpi-2.3.0': 'OCPI 2.3.0 ConnectorType',
   openchargemap: 'Open Charge Map ConnectionType',
   openstreetmap: 'OpenStreetMap key',
+  'datex2-3.7': 'DATEX II 3.7 ConnectorTypeEnum',
+  'datex2-afir-3.7': 'DATEX II 3.7 AFIR ConnectorTypeEnum',
+  'oicp-2.3': 'OICP 2.3 PlugType',
+  'emip-0.7.4': 'eMIP 0.7.4 ConnectorTypeValue',
+  'emip-0.7.4-footprint': 'eMIP 0.7.4 ConnectorTypeFootprint',
 };
 const { drawings, icons } = splitVisuals(family.variants);
 const relations = family.relations.map((r) => ({ ...r, target: findFamily(r.family) }));

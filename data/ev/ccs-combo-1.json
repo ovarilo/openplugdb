@@ -281,7 +281,18 @@
         "value": "socket:type1_combo",
         "match": "exact"
       }
-    ]
+    ],
+    "datex2-3.7": [{ "value": "iec62196T1COMBO", "match": "exact" }],
+    "datex2-afir-3.7": [{ "value": "iec62196T1COMBO", "match": "exact" }],
+    "oicp-2.3": [
+      {
+        "value": "CCS Combo 1 Plug (Cable Attached)",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4": [{ "value": "37", "match": "narrower", "note": "500 V only." }],
+    "emip-0.7.4-footprint": [{ "value": "31", "match": "exact" }]
   },
   "sources": [
     {

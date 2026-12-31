@@ -266,6 +266,29 @@
         "match": "exact",
         "variants": ["cee-7-3-socket"]
       }
+    ],
+    "datex2-3.7": [{ "value": "domesticF", "match": "exact", "variants": ["cee-7-3-socket"] }],
+    "datex2-afir-3.7": [
+      { "value": "domesticFType", "match": "exact", "variants": ["cee-7-3-socket"] }
+    ],
+    "oicp-2.3": [
+      { "value": "Type F Schuko", "match": "exact", "variants": ["cee-7-3-socket", "cee-7-4-plug"] }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "4",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "4",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
     ]
   },
   "sources": [

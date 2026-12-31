@@ -144,7 +144,19 @@
     "ocpi-2.2.1": [{ "value": "GBT_DC", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "GBT_DC", "match": "exact" }],
     "openchargemap": [{ "value": "1040", "match": "exact" }],
-    "openstreetmap": [{ "value": "socket:gb_dc", "match": "exact" }]
+    "openstreetmap": [{ "value": "socket:gb_dc", "match": "exact" }],
+    "datex2-3.7": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "28",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "400 V only. eMIP names GB/T 27930, the communication protocol used with this connector."
+      }
+    ],
+    "emip-0.7.4-footprint": [{ "value": "22", "match": "exact" }]
   },
   "sources": [
     {

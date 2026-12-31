@@ -260,7 +260,12 @@
       }
     ],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [],
+    "datex2-3.7": [{ "value": "domesticO", "match": "exact", "variants": ["socket"] }],
+    "datex2-afir-3.7": [{ "value": "domesticOType", "match": "exact", "variants": ["socket"] }],
+    "oicp-2.3": [],
+    "emip-0.7.4": [{ "value": "41", "match": "exact", "variants": ["socket"] }],
+    "emip-0.7.4-footprint": [{ "value": "35", "match": "exact", "variants": ["socket"] }]
   },
   "sources": [
     {
