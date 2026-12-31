@@ -87,7 +87,7 @@ describe('validateReferences', () => {
 
   it('accepts unknown values in an open vocabulary', () => {
     const ds = dataset([family()]);
-    ds.vocabularies[1]!.vocabulary = 'open';
+    ds.vocabularies.find((v) => v.system === 'ocpi-2.3.0')!.vocabulary = 'open';
     ds.families[0]!.family.mappings['ocpi-2.3.0'] = [{ value: 'VENDOR_SPECIFIC', match: 'exact' }];
     expect(validateReferences(ds, { svgExists: () => true })).toEqual([]);
   });

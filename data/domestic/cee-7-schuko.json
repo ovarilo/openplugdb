@@ -227,6 +227,15 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_F", "match": "exact", "variants": ["cee-7-3-socket", "cee-7-4-plug"] },
+      {
+        "value": "DOMESTIC_F",
+        "match": "partial",
+        "variants": ["cee-7-7-plug"],
+        "note": "CEE 7/7 also fits DOMESTIC_E sockets."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_F",
@@ -288,6 +297,64 @@
         "match": "broader",
         "variants": ["cee-7-3-socket"],
         "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "sCEE-7-7",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "sCEE-7-7",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "irve-2.3.0": [
+      {
+        "value": "prise_type_ef",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One column for the type E and type F sockets."
+      }
+    ],
+    "afdc": [],
+    "nobil": [
+      {
+        "value": "50",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "One value for a Type 2 and a Schuko socket together."
+      }
+    ],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      { "value": "9", "match": "exact", "variants": ["cee-7-3-socket"] },
+      {
+        "value": "10",
+        "match": "broader",
+        "variants": ["cee-7-3-socket"],
+        "note": "Deprecated by HERE. One value for types E and F."
       }
     ]
   },

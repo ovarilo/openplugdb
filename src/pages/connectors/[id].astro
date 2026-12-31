@@ -29,6 +29,7 @@ const variantName = (familyId: string, variantId: string) =>
 
 const vocabularies = new Map(dataset().vocabularies.map((v) => [v.system, v]));
 const SYSTEM_LABEL: Record<MappingSystem, string> = {
+  'ocpi-2.1.1': 'OCPI 2.1.1 ConnectorType',
   'ocpi-2.2.1': 'OCPI 2.2.1 ConnectorType',
   'ocpi-2.3.0': 'OCPI 2.3.0 ConnectorType',
   openchargemap: 'Open Charge Map ConnectionType',
@@ -38,6 +39,14 @@ const SYSTEM_LABEL: Record<MappingSystem, string> = {
   'oicp-2.3': 'OICP 2.3 PlugType',
   'emip-0.7.4': 'eMIP 0.7.4 ConnectorTypeValue',
   'emip-0.7.4-footprint': 'eMIP 0.7.4 ConnectorTypeFootprint',
+  'ocpp-2.0.1': 'OCPP 2.0.1 ConnectorEnumType',
+  'ocpp-2.1': 'OCPP 2.1 connectorType',
+  'irve-2.3.0': 'IRVE 2.3.0 (France)',
+  afdc: 'AFDC (United States)',
+  nobil: 'NOBIL (Nordic countries)',
+  'google-places': 'Google Places EVConnectorType',
+  tomtom: 'TomTom',
+  here: 'HERE',
 };
 const { drawings, icons } = splitVisuals(family.variants);
 const relations = family.relations.map((r) => ({ ...r, target: findFamily(r.family) }));

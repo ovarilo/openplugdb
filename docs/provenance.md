@@ -44,17 +44,24 @@ source was read.
 
 Other datasets helped design the model and vocabulary but were **not imported**:
 
-| Reference                      | License                       | Use in OpenPlugDB                                              |
-| ------------------------------ | ----------------------------- | -------------------------------------------------------------- |
-| OCPI 2.2.1 / 2.3.0             | CC BY-ND 4.0 (spec text)      | enum identifiers only, in `mappings/`; descriptions not copied |
-| Open Charge Map reference data | not stated for reference data | ConnectionType ids and titles only, for interoperability       |
-| OpenStreetMap wiki `socket:*`  | CC BY-SA 2.0 (wiki text)      | key names only                                                 |
-| DATEX II 3.2 to 3.7            | not stated in the schema      | enum identifiers only; definitions read, not copied            |
-| OICP 2.3                       | CC BY-SA 4.0 (documents)      | enum identifiers only; descriptions not copied                 |
-| eMIP 0.7.4                     | GIREVE license, proprietary   | numeric identifiers, with our own short labels                 |
-| EVicons                        | MIT                           | studied for icon conventions; not imported yet                 |
-| PlugVoltage                    | CC BY 4.0                     | not imported: would require attribution on the whole dataset   |
-| Open EV Data                   | CDLA-Permissive-2.0           | not imported                                                   |
-| WorldStandards                 | all rights reserved           | facts cited as a source; no text or image reused               |
-| BeNomad API documentation      | proprietary                   | naming conventions studied only                                |
-| Wikimedia Commons drawings     | per file                      | not traced; see [licensing.md](licensing.md)                   |
+| Reference                      | License                        | Use in OpenPlugDB                                              |
+| ------------------------------ | ------------------------------ | -------------------------------------------------------------- |
+| OCPI 2.1.1 / 2.2.1 / 2.3.0     | CC BY-ND 4.0 (spec text)       | enum identifiers only, in `mappings/`; descriptions not copied |
+| Open Charge Map reference data | not stated for reference data  | ConnectionType ids and titles only, for interoperability       |
+| OpenStreetMap wiki `socket:*`  | CC BY-SA 2.0 (wiki text)       | key names only                                                 |
+| DATEX II 3.2 to 3.7            | not stated in the schema       | enum identifiers only; definitions read, not copied            |
+| OICP 2.3                       | CC BY-SA 4.0 (documents)       | enum identifiers only; descriptions not copied                 |
+| eMIP 0.7.4                     | GIREVE license, proprietary    | numeric identifiers, with our own short labels                 |
+| OCPP 2.0.1 / 2.1               | CC BY-ND 4.0 (documents)       | identifiers only; descriptions not copied                      |
+| IRVE static schema 2.3.0       | not stated in the schema       | column names only                                              |
+| AFDC station API               | not stated for the identifiers | identifiers, with our own short labels                         |
+| NOBIL                          | CC BY 4.0 (data)               | attribute ids and short labels only; no station data           |
+| Google Places API              | Apache-2.0 (definition file)   | enum identifiers only                                          |
+| TomTom Search API              | proprietary documentation      | identifiers only; descriptions not copied                      |
+| HERE EV Charge Points API      | proprietary documentation      | numeric identifiers, with our own short labels                 |
+| EVicons                        | MIT                            | studied for icon conventions; not imported yet                 |
+| PlugVoltage                    | CC BY 4.0                      | not imported: would require attribution on the whole dataset   |
+| Open EV Data                   | CDLA-Permissive-2.0            | not imported                                                   |
+| WorldStandards                 | all rights reserved            | facts cited as a source; no text or image reused               |
+| BeNomad API documentation      | proprietary                    | naming conventions studied only                                |
+| Wikimedia Commons drawings     | per file                       | not traced; see [licensing.md](licensing.md)                   |

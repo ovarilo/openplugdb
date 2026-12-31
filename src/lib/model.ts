@@ -126,6 +126,7 @@ export interface MappingEntry {
 }
 
 export const MAPPING_SYSTEMS = [
+  'ocpi-2.1.1',
   'ocpi-2.2.1',
   'ocpi-2.3.0',
   'openchargemap',
@@ -135,6 +136,14 @@ export const MAPPING_SYSTEMS = [
   'oicp-2.3',
   'emip-0.7.4',
   'emip-0.7.4-footprint',
+  'ocpp-2.0.1',
+  'ocpp-2.1',
+  'irve-2.3.0',
+  'afdc',
+  'nobil',
+  'google-places',
+  'tomtom',
+  'here',
 ] as const;
 export type MappingSystem = (typeof MAPPING_SYSTEMS)[number];
 

@@ -386,6 +386,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
+        "ocpi-2.1.1",
         "ocpi-2.2.1",
         "ocpi-2.3.0",
         "openchargemap",
@@ -394,9 +395,18 @@
         "datex2-afir-3.7",
         "oicp-2.3",
         "emip-0.7.4",
-        "emip-0.7.4-footprint"
+        "emip-0.7.4-footprint",
+        "ocpp-2.0.1",
+        "ocpp-2.1",
+        "irve-2.3.0",
+        "afdc",
+        "nobil",
+        "google-places",
+        "tomtom",
+        "here"
       ],
       "properties": {
+        "ocpi-2.1.1": { "$ref": "#/$defs/mappingList" },
         "ocpi-2.2.1": { "$ref": "#/$defs/mappingList" },
         "ocpi-2.3.0": { "$ref": "#/$defs/mappingList" },
         "openchargemap": { "$ref": "#/$defs/mappingList" },
@@ -405,7 +415,15 @@
         "datex2-afir-3.7": { "$ref": "#/$defs/mappingList" },
         "oicp-2.3": { "$ref": "#/$defs/mappingList" },
         "emip-0.7.4": { "$ref": "#/$defs/mappingList" },
-        "emip-0.7.4-footprint": { "$ref": "#/$defs/mappingList" }
+        "emip-0.7.4-footprint": { "$ref": "#/$defs/mappingList" },
+        "ocpp-2.0.1": { "$ref": "#/$defs/mappingList" },
+        "ocpp-2.1": { "$ref": "#/$defs/mappingList" },
+        "irve-2.3.0": { "$ref": "#/$defs/mappingList" },
+        "afdc": { "$ref": "#/$defs/mappingList" },
+        "nobil": { "$ref": "#/$defs/mappingList" },
+        "google-places": { "$ref": "#/$defs/mappingList" },
+        "tomtom": { "$ref": "#/$defs/mappingList" },
+        "here": { "$ref": "#/$defs/mappingList" }
       }
     },
     "mappingList": {

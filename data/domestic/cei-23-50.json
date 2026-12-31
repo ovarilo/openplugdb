@@ -294,6 +294,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "DOMESTIC_L", "match": "exact" }],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_L",
@@ -340,6 +341,48 @@
     "emip-0.7.4-footprint": [
       {
         "value": "21",
+        "match": "exact",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      {
+        "value": "22",
         "match": "exact",
         "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
       }

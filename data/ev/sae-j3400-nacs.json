@@ -214,6 +214,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "TESLA_S",
+        "match": "partial",
+        "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "TESLA_S",
@@ -270,7 +277,28 @@
     ],
     "oicp-2.3": [],
     "emip-0.7.4": [],
-    "emip-0.7.4-footprint": []
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [{ "value": "cNACS", "match": "exact", "variants": ["vehicle-connector"] }],
+    "irve-2.3.0": [],
+    "afdc": [{ "value": "TESLA", "match": "exact" }],
+    "nobil": [],
+    "google-places": [{ "value": "EV_CONNECTOR_TYPE_NACS", "match": "exact" }],
+    "tomtom": [
+      {
+        "value": "Tesla",
+        "match": "partial",
+        "note": "Regional value: Tesla's own connector in North America, a modified Type 2 in Europe."
+      }
+    ],
+    "here": [
+      { "value": "43", "match": "exact" },
+      {
+        "value": "68",
+        "match": "partial",
+        "note": "TESLA_S: Tesla vehicles only, listed apart from the J3400 value 43."
+      }
+    ]
   },
   "sources": [
     {

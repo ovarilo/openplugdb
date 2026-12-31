@@ -173,6 +173,15 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_I", "match": "exact", "variants": ["10a-plug", "10a-socket"] },
+      {
+        "value": "DOMESTIC_I",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration; the 15 A plug does not fit a Type I socket-outlet."
+      }
+    ],
     "ocpi-2.2.1": [
       { "value": "DOMESTIC_I", "match": "exact", "variants": ["10a-plug", "10a-socket"] },
       {
@@ -236,6 +245,45 @@
         "variants": ["15a-socket"],
         "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
       }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "15a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "15a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["10a-socket", "15a-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["10a-socket", "15a-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      { "value": "13", "match": "exact", "variants": ["10a-socket"] },
+      { "value": "47", "match": "exact", "variants": ["15a-socket"], "note": "Deprecated by HERE." }
     ]
   },
   "sources": [

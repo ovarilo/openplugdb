@@ -1,0 +1,114 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "ocpp-2.1",
+  "name": "OCPP 2.1 connectorType",
+  "vocabulary": "open",
+  "note": "A predefined list of strings since OCPP 2.1, no longer an enumeration. The prefix c means an attached cable, s a socket-outlet, w a wireless connection, b a battery slot.",
+  "source": {
+    "url": "https://openchargealliance.org/my-oca/ocpp/",
+    "revision": "OCPP 2.1 Edition 2 (2025-12-03), Part 2 Appendices, section 7.3",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. The OCPP documents are CC BY-ND 4.0 and their descriptions are not reproduced here.",
+  "values": [
+    {
+      "value": "bBatterySlot"
+    },
+    {
+      "value": "cCCS1"
+    },
+    {
+      "value": "cCCS2"
+    },
+    {
+      "value": "cChaoJi"
+    },
+    {
+      "value": "cG105"
+    },
+    {
+      "value": "cGBT-DC"
+    },
+    {
+      "value": "cLECCS"
+    },
+    {
+      "value": "cMCS"
+    },
+    {
+      "value": "cNACS"
+    },
+    {
+      "value": "cNACS-CCS1"
+    },
+    {
+      "value": "cCCS1-NACS"
+    },
+    {
+      "value": "cTesla"
+    },
+    {
+      "value": "cType1"
+    },
+    {
+      "value": "cType2"
+    },
+    {
+      "value": "cUltraChaoJi"
+    },
+    {
+      "value": "s309-1P-16A"
+    },
+    {
+      "value": "s309-1P-32A"
+    },
+    {
+      "value": "s309-3P-16A"
+    },
+    {
+      "value": "s309-3P-32A"
+    },
+    {
+      "value": "sBS1361"
+    },
+    {
+      "value": "sCEE-7-7"
+    },
+    {
+      "value": "sType1"
+    },
+    {
+      "value": "sType2"
+    },
+    {
+      "value": "sType3"
+    },
+    {
+      "value": "wInductive"
+    },
+    {
+      "value": "wResonant"
+    },
+    {
+      "value": "OppCharge"
+    },
+    {
+      "value": "Other1PhMax16A"
+    },
+    {
+      "value": "Other1PhOver16A"
+    },
+    {
+      "value": "Other3Ph"
+    },
+    {
+      "value": "Pan"
+    },
+    {
+      "value": "Undetermined"
+    },
+    {
+      "value": "Unknown"
+    }
+  ]
+}

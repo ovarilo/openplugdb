@@ -106,6 +106,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [{ "value": "DOMESTIC_A", "match": "exact" }],
     "ocpi-2.2.1": [{ "value": "DOMESTIC_A", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_A", "match": "exact" }],
     "openchargemap": [],
@@ -125,7 +126,43 @@
         "variants": ["1-15r-receptacle"],
         "note": "eMIP also labels 24 to 27 as type A; they are not mapped, as this looks like an error in the specification."
       }
-    ]
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["1-15r-receptacle"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["1-15r-receptacle"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["1-15r-receptacle"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["1-15r-receptacle"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [{ "value": "48", "match": "exact", "variants": ["1-15r-receptacle"] }]
   },
   "sources": [
     {

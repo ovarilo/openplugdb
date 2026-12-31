@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://openplugdb.org/schemas/vocabulary.schema.json",
   "title": "OpenPlugDB external vocabulary",
-  "description": "Identifiers of an external system (OCPI, Open Charge Map, OpenStreetMap, DATEX II, OICP, eMIP) that connector families may map to.",
+  "description": "Identifiers of an external system (OCPI, Open Charge Map, OpenStreetMap, DATEX II, OICP, eMIP, OCPP, IRVE, AFDC, NOBIL, Google Places, TomTom and HERE) that connector families may map to.",
   "type": "object",
   "additionalProperties": false,
   "required": ["system", "name", "vocabulary", "source", "licenseNote", "values"],
@@ -10,6 +10,7 @@
     "$schema": { "type": "string" },
     "system": {
       "enum": [
+        "ocpi-2.1.1",
         "ocpi-2.2.1",
         "ocpi-2.3.0",
         "openchargemap",
@@ -18,7 +19,15 @@
         "datex2-afir-3.7",
         "oicp-2.3",
         "emip-0.7.4",
-        "emip-0.7.4-footprint"
+        "emip-0.7.4-footprint",
+        "ocpp-2.0.1",
+        "ocpp-2.1",
+        "irve-2.3.0",
+        "afdc",
+        "nobil",
+        "google-places",
+        "tomtom",
+        "here"
       ]
     },
     "name": { "type": "string", "minLength": 1 },

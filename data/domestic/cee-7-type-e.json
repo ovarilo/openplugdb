@@ -184,6 +184,9 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      { "value": "DOMESTIC_E", "match": "exact", "variants": ["cee-7-5-socket", "cee-7-6-plug"] }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_E",
@@ -233,6 +236,57 @@
         "match": "broader",
         "variants": ["cee-7-5-socket"],
         "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "sCEE-7-7",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "sCEE-7-7",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "One value for the type E and type F sockets."
+      }
+    ],
+    "irve-2.3.0": [
+      {
+        "value": "prise_type_ef",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "One column for the type E and type F sockets."
+      }
+    ],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      { "value": "8", "match": "exact", "variants": ["cee-7-5-socket"] },
+      {
+        "value": "10",
+        "match": "broader",
+        "variants": ["cee-7-5-socket"],
+        "note": "Deprecated by HERE. One value for types E and F."
       }
     ]
   },

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "irve-2.3.0",
+  "name": "IRVE static schema 2.3.0",
+  "vocabulary": "closed",
+  "note": "French national schema. The values are the names of boolean columns: a charging point can set several of them to true.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/etalab/schema-irve/v2.3.0/statique/schema-statique.json",
+    "revision": "tag v2.3.0",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Column names only, for interoperability. No licence is stated in the schema.",
+  "values": [
+    {
+      "value": "prise_type_ef"
+    },
+    {
+      "value": "prise_type_2"
+    },
+    {
+      "value": "prise_type_combo_ccs"
+    },
+    {
+      "value": "prise_type_chademo"
+    },
+    {
+      "value": "prise_type_autre"
+    }
+  ]
+}

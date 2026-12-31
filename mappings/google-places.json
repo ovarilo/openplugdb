@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "google-places",
+  "name": "Google Places EVConnectorType",
+  "vocabulary": "closed",
+  "source": {
+    "url": "https://github.com/googleapis/googleapis/blob/376e6be375320fe2b5c3539e2de10752406fff4b/google/maps/places/v1/ev_charging.proto",
+    "revision": "Places API (New) v1, googleapis git commit 376e6be3",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. The definition file is Apache-2.0.",
+  "values": [
+    {
+      "value": "EV_CONNECTOR_TYPE_UNSPECIFIED"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_OTHER"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_J1772"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_TYPE_2"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_CHADEMO"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_CCS_COMBO_1"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_CCS_COMBO_2"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_TESLA"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET"
+    },
+    {
+      "value": "EV_CONNECTOR_TYPE_NACS"
+    }
+  ]
+}

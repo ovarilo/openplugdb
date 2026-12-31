@@ -219,6 +219,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [],
     "ocpi-2.2.1": [{ "value": "GBT_AC", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "GBT_AC", "match": "exact" }],
     "openchargemap": [
@@ -241,7 +242,21 @@
     "datex2-afir-3.7": [],
     "oicp-2.3": [],
     "emip-0.7.4": [{ "value": "42", "match": "narrower", "note": "Single-phase only." }],
-    "emip-0.7.4-footprint": [{ "value": "36", "match": "exact" }]
+    "emip-0.7.4-footprint": [{ "value": "36", "match": "exact" }],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
+        "match": "broader",
+        "note": "One value for all GB/T connectors, AC and DC."
+      }
+    ],
+    "tomtom": [{ "value": "GBT20234Part2", "match": "exact" }],
+    "here": [{ "value": "52", "match": "exact" }]
   },
   "sources": [
     {

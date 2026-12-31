@@ -172,6 +172,13 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "DOMESTIC_C",
+        "match": "partial",
+        "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
+      }
+    ],
     "ocpi-2.2.1": [
       {
         "value": "DOMESTIC_C",
@@ -221,7 +228,21 @@
         "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
       }
     ],
-    "emip-0.7.4-footprint": []
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "49",
+        "match": "partial",
+        "note": "HERE names CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
+      }
+    ]
   },
   "sources": [
     {

@@ -94,6 +94,7 @@
     }
   ],
   "mappings": {
+    "ocpi-2.1.1": [],
     "ocpi-2.2.1": [],
     "ocpi-2.3.0": [
       {
@@ -114,7 +115,15 @@
     ],
     "oicp-2.3": [],
     "emip-0.7.4": [],
-    "emip-0.7.4-footprint": []
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [{ "value": "cMCS", "match": "exact", "variants": ["vehicle-connector"] }],
+    "irve-2.3.0": [],
+    "afdc": [{ "value": "J3271", "match": "exact" }],
+    "nobil": [{ "value": "87", "match": "exact" }],
+    "google-places": [],
+    "tomtom": [{ "value": "MCS", "match": "exact" }],
+    "here": [{ "value": "67", "match": "exact" }]
   },
   "sources": [
     {
