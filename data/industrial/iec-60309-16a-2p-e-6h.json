@@ -299,7 +299,17 @@
         "variants": ["socket-outlet"],
         "note": "Any blue IEC 60309 socket."
       }
-    ]
+    ],
+    "ocpp-2.0.1": [{ "value": "s309-1P-16A", "match": "exact", "variants": ["socket-outlet"] }],
+    "ocpp-2.1": [{ "value": "s309-1P-16A", "match": "exact", "variants": ["socket-outlet"] }],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [
+      { "value": "IEC60309AC1PhaseBlue", "match": "broader", "note": "Any current rating." }
+    ],
+    "here": [{ "value": "35", "match": "exact" }]
   },
   "sources": [
     {

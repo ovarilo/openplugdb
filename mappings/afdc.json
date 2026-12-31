@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "afdc",
+  "name": "AFDC ev_connector_type",
+  "vocabulary": "closed",
+  "note": "US Alternative Fuels Data Center. The query option all is not a connector type and is left out.",
+  "source": {
+    "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/",
+    "revision": "Alternative Fuel Stations API v1, documentation page",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability; the labels are our own.",
+  "values": [
+    {
+      "value": "NEMA1450",
+      "label": "NEMA 14-50"
+    },
+    {
+      "value": "NEMA515",
+      "label": "NEMA 5-15"
+    },
+    {
+      "value": "NEMA520",
+      "label": "NEMA 5-20"
+    },
+    {
+      "value": "J1772",
+      "label": "SAE J1772 (Type 1)"
+    },
+    {
+      "value": "TESLA",
+      "label": "NACS (SAE J3400)"
+    },
+    {
+      "value": "J1772COMBO",
+      "label": "CCS"
+    },
+    {
+      "value": "CHADEMO",
+      "label": "CHAdeMO"
+    },
+    {
+      "value": "J3271",
+      "label": "MCS (SAE J3271)"
+    }
+  ]
+}

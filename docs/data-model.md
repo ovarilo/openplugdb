@@ -17,7 +17,7 @@ ConnectorFamily
 │   ├── matesWith[]       counterparts, possibly in another family
 │   └── visuals[]         VisualAsset: SVG files
 ├── electricalProfiles[]  ElectricalProfile: shared by variants, referenced by id
-├── mappings              ReferencesAndMappings: OCPI, Open Charge Map, OSM, DATEX II, OICP, eMIP
+├── mappings              ReferencesAndMappings: OCPI, Open Charge Map, OSM, DATEX II, OICP, eMIP, OCPP, IRVE, AFDC, NOBIL, Google Places, TomTom, HERE
 ├── sources[]             cited documents, referenced by id
 └── verification          status, last verification date, known gaps
 ```
@@ -119,6 +119,14 @@ optional `variants` restriction and a `note`. Allowed values live in `mappings/<
 | `oicp-2.3`             | closed list                                                        | rejected                                             |
 | `emip-0.7.4`           | closed list, `ConnectorTypeValue`                                  | rejected                                             |
 | `emip-0.7.4-footprint` | closed list, `ConnectorTypeFootprint`                              | rejected                                             |
+| `ocpp-2.0.1`           | closed enum                                                        | rejected                                             |
+| `ocpp-2.1`             | open list of predefined strings                                    | accepted                                             |
+| `irve-2.3.0`           | closed list, names of the boolean `prise_type_*` columns           | rejected                                             |
+| `afdc`                 | closed list, `ev_connector_type`                                   | rejected                                             |
+| `nobil`                | closed list, connector attribute (type 4)                          | rejected                                             |
+| `google-places`        | closed enum, `EVConnectorType`                                     | rejected                                             |
+| `tomtom`               | closed list                                                        | rejected                                             |
+| `here`                 | closed list, deprecated ids included                               | rejected                                             |
 
 `match` compares the external value with the family (or the listed variants): `broader` when the value
 covers more than the family, `narrower` when it covers only part of its use, such as one voltage.
@@ -127,6 +135,10 @@ eMIP has two numberings that must not be mixed. `ConnectorTypeValue` (static dat
 count or a voltage to the connector, hence its `narrower` matches. `ConnectorTypeFootprint` (charge
 detail records) names the physical interface only, which is what a family and its variants describe;
 phases and voltages are in `electricalProfiles`.
+
+Values that do not name one connector are left unmapped: OCPP `cTesla`, NOBIL 40 and Google `EV_CONNECTOR_TYPE_TESLA`
+do not say which connector they are. Catch-all values (`Other1PhMax16A`, wall outlet, household socket) are mapped as
+`broader`: use them to export, never to identify a socket.
 
 OpenConditions has no list of its own here: it reuses the OCPI connector types, so use `ocpi-2.3.0`.
 

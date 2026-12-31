@@ -1,0 +1,291 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "here",
+  "name": "HERE EV connector type id",
+  "vocabulary": "closed",
+  "note": "Values marked deprecated can still be found in older data.",
+  "source": {
+    "url": "https://docs.here.com/ev-products/docs/here-ev-products-resource-type-connector-types",
+    "revision": "EV Charge Points API v2, page modified 2026-07-14",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Numeric identifiers only, for interoperability; the short labels are our own.",
+  "values": [
+    {
+      "value": "0",
+      "label": "Unspecified"
+    },
+    {
+      "value": "1",
+      "label": "Other"
+    },
+    {
+      "value": "2",
+      "label": "Unallowed (deprecated)"
+    },
+    {
+      "value": "3",
+      "label": "Small paddle inductive (deprecated)"
+    },
+    {
+      "value": "4",
+      "label": "Large paddle inductive (deprecated)"
+    },
+    {
+      "value": "5",
+      "label": "Type B, NEMA 5-15"
+    },
+    {
+      "value": "6",
+      "label": "NEMA 5-20"
+    },
+    {
+      "value": "7",
+      "label": "Type D, BS 546 3-pin"
+    },
+    {
+      "value": "8",
+      "label": "Type E, CEE 7/5"
+    },
+    {
+      "value": "9",
+      "label": "Type F, CEE 7/4"
+    },
+    {
+      "value": "10",
+      "label": "Type E+F, CEE 7/7 (deprecated)"
+    },
+    {
+      "value": "11",
+      "label": "Type G, BS 1363"
+    },
+    {
+      "value": "12",
+      "label": "Type H, SI 32"
+    },
+    {
+      "value": "13",
+      "label": "Type I, AS/NZS 3112"
+    },
+    {
+      "value": "14",
+      "label": "Type I, CPCS-CCC (deprecated)"
+    },
+    {
+      "value": "15",
+      "label": "Type I, IRAM 2073 (deprecated)"
+    },
+    {
+      "value": "16",
+      "label": "Type J, SEV 1011 T13 (deprecated)"
+    },
+    {
+      "value": "17",
+      "label": "SEV 1011 T15 (deprecated)"
+    },
+    {
+      "value": "18",
+      "label": "SEV 1011 T23 (deprecated)"
+    },
+    {
+      "value": "19",
+      "label": "SEV 1011 T25 (deprecated)"
+    },
+    {
+      "value": "20",
+      "label": "Type K, 107-2-D1"
+    },
+    {
+      "value": "21",
+      "label": "Type O, TIS 166-2549 (deprecated)"
+    },
+    {
+      "value": "22",
+      "label": "Type L, CEI 23-16/VII"
+    },
+    {
+      "value": "23",
+      "label": "Type M, 15 A/250 V (deprecated)"
+    },
+    {
+      "value": "24",
+      "label": "IEC 60906-1, 3-pin (deprecated)"
+    },
+    {
+      "value": "25",
+      "label": "AVCON (deprecated)"
+    },
+    {
+      "value": "26",
+      "label": "Tesla, high power wall (deprecated)"
+    },
+    {
+      "value": "27",
+      "label": "Tesla, universal mobile (deprecated)"
+    },
+    {
+      "value": "28",
+      "label": "Tesla, spare mobile (deprecated)"
+    },
+    {
+      "value": "29",
+      "label": "CHAdeMO"
+    },
+    {
+      "value": "30",
+      "label": "Type 1 (SAE J1772)"
+    },
+    {
+      "value": "31",
+      "label": "Type 2"
+    },
+    {
+      "value": "32",
+      "label": "Type 3C"
+    },
+    {
+      "value": "33",
+      "label": "CCS Combo 1"
+    },
+    {
+      "value": "34",
+      "label": "CCS Combo 2"
+    },
+    {
+      "value": "35",
+      "label": "IEC 60309 P+N+E, 16 A"
+    },
+    {
+      "value": "36",
+      "label": "IEC 60309 3P+N+E, 16 A"
+    },
+    {
+      "value": "37",
+      "label": "IEC 60309 2P+E AC (deprecated)"
+    },
+    {
+      "value": "38",
+      "label": "IEC 60309 P+N+E, CEEPlus (deprecated)"
+    },
+    {
+      "value": "39",
+      "label": "IEC 60309 3P+N+E, CEEPlus (deprecated)"
+    },
+    {
+      "value": "40",
+      "label": "Better Place (deprecated)"
+    },
+    {
+      "value": "41",
+      "label": "Marechal (deprecated)"
+    },
+    {
+      "value": "42",
+      "label": "Type J, SEV 1011 T13 and T23"
+    },
+    {
+      "value": "43",
+      "label": "Tesla (NACS, SAE J3400)"
+    },
+    {
+      "value": "44",
+      "label": "IEC 61851-1 (deprecated)"
+    },
+    {
+      "value": "45",
+      "label": "IEC 62196-2 type 2 (SAE J1772) (deprecated)"
+    },
+    {
+      "value": "46",
+      "label": "IEC 60309 2P+E DC (deprecated)"
+    },
+    {
+      "value": "47",
+      "label": "AS/NZS 3112, 15 A (deprecated)"
+    },
+    {
+      "value": "48",
+      "label": "Type A, NEMA 1-15"
+    },
+    {
+      "value": "49",
+      "label": "Type C, CEE 7/17"
+    },
+    {
+      "value": "50",
+      "label": "Type 3A"
+    },
+    {
+      "value": "51",
+      "label": "NEMA 14-50"
+    },
+    {
+      "value": "52",
+      "label": "GB/T AC"
+    },
+    {
+      "value": "53",
+      "label": "GB/T DC"
+    },
+    {
+      "value": "54",
+      "label": "IEC 62196-2 type 2 (deprecated)"
+    },
+    {
+      "value": "55",
+      "label": "NEMA 6-50"
+    },
+    {
+      "value": "56",
+      "label": "ChaoJi"
+    },
+    {
+      "value": "57",
+      "label": "Type N"
+    },
+    {
+      "value": "58",
+      "label": "Type O"
+    },
+    {
+      "value": "59",
+      "label": "NEMA 6-30"
+    },
+    {
+      "value": "60",
+      "label": "NEMA 10-30"
+    },
+    {
+      "value": "61",
+      "label": "NEMA 10-50"
+    },
+    {
+      "value": "62",
+      "label": "NEMA 14-30"
+    },
+    {
+      "value": "63",
+      "label": "Pantograph, bottom up"
+    },
+    {
+      "value": "64",
+      "label": "Pantograph, top down"
+    },
+    {
+      "value": "65",
+      "label": "Tesla Connector R"
+    },
+    {
+      "value": "66",
+      "label": "Type M"
+    },
+    {
+      "value": "67",
+      "label": "MCS"
+    },
+    {
+      "value": "68",
+      "label": "Tesla proprietary (TESLA_S)"
+    }
+  ]
+}

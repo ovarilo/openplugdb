@@ -79,6 +79,14 @@ export function family(overrides: Partial<ConnectorFamily> = {}): ConnectorFamil
       'oicp-2.3': [],
       'emip-0.7.4': [],
       'emip-0.7.4-footprint': [],
+      'ocpp-2.0.1': [],
+      'ocpp-2.1': [],
+      'irve-2.3.0': [],
+      afdc: [],
+      nobil: [],
+      'google-places': [],
+      tomtom: [],
+      here: [],
     },
     sources: [
       {
@@ -124,6 +132,14 @@ export function dataset(families: ConnectorFamily[]): Dataset {
       vocabulary('oicp-2.3', ['Type F Schuko']),
       vocabulary('emip-0.7.4', ['31']),
       vocabulary('emip-0.7.4-footprint', ['4']),
+      vocabulary('ocpp-2.0.1', ['Other1PhMax16A']),
+      vocabulary('ocpp-2.1', ['OppCharge']),
+      vocabulary('irve-2.3.0', ['prise_type_2']),
+      vocabulary('afdc', ['CHADEMO']),
+      vocabulary('nobil', ['0']),
+      vocabulary('google-places', ['EV_CONNECTOR_TYPE_CCS_COMBO_1']),
+      vocabulary('tomtom', ['Chademo']),
+      vocabulary('here', ['0']),
     ],
   };
 }

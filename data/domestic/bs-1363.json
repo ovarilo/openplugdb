@@ -183,7 +183,29 @@
       { "value": "Type G British Standard", "match": "exact", "variants": ["bs-1363-socket"] }
     ],
     "emip-0.7.4": [{ "value": "18", "match": "exact", "variants": ["bs-1363-socket"] }],
-    "emip-0.7.4-footprint": [{ "value": "18", "match": "exact", "variants": ["bs-1363-socket"] }]
+    "emip-0.7.4-footprint": [{ "value": "18", "match": "exact", "variants": ["bs-1363-socket"] }],
+    "ocpp-2.0.1": [{ "value": "sBS1361", "match": "exact", "variants": ["bs-1363-socket"] }],
+    "ocpp-2.1": [{ "value": "sBS1361", "match": "exact", "variants": ["bs-1363-socket"] }],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["bs-1363-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["bs-1363-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [{ "value": "11", "match": "exact", "variants": ["bs-1363-socket"] }]
   },
   "sources": [
     {

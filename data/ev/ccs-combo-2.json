@@ -241,7 +241,27 @@
         "note": "950 V only."
       }
     ],
-    "emip-0.7.4-footprint": [{ "value": "3", "match": "exact", "variants": ["vehicle-connector"] }]
+    "emip-0.7.4-footprint": [{ "value": "3", "match": "exact", "variants": ["vehicle-connector"] }],
+    "ocpp-2.0.1": [{ "value": "cCCS2", "match": "exact", "variants": ["vehicle-connector"] }],
+    "ocpp-2.1": [{ "value": "cCCS2", "match": "exact", "variants": ["vehicle-connector"] }],
+    "irve-2.3.0": [
+      {
+        "value": "prise_type_combo_ccs",
+        "match": "broader",
+        "note": "The schema says Combo / CCS without the configuration; Combo 2 is the one used in France."
+      }
+    ],
+    "afdc": [],
+    "nobil": [
+      {
+        "value": "39",
+        "match": "broader",
+        "note": "NOBIL does not separate Combo 1 and Combo 2; Combo 2 is the one used in the Nordic countries."
+      }
+    ],
+    "google-places": [{ "value": "EV_CONNECTOR_TYPE_CCS_COMBO_2", "match": "exact" }],
+    "tomtom": [{ "value": "IEC62196Type2CCS", "match": "exact" }],
+    "here": [{ "value": "34", "match": "exact" }]
   },
   "sources": [
     {

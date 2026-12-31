@@ -293,7 +293,15 @@
       }
     ],
     "emip-0.7.4": [{ "value": "37", "match": "narrower", "note": "500 V only." }],
-    "emip-0.7.4-footprint": [{ "value": "31", "match": "exact" }]
+    "emip-0.7.4-footprint": [{ "value": "31", "match": "exact" }],
+    "ocpp-2.0.1": [{ "value": "cCCS1", "match": "exact", "variants": ["vehicle-connector"] }],
+    "ocpp-2.1": [{ "value": "cCCS1", "match": "exact", "variants": ["vehicle-connector"] }],
+    "irve-2.3.0": [],
+    "afdc": [{ "value": "J1772COMBO", "match": "exact" }],
+    "nobil": [],
+    "google-places": [{ "value": "EV_CONNECTOR_TYPE_CCS_COMBO_1", "match": "exact" }],
+    "tomtom": [{ "value": "IEC62196Type1CCS", "match": "exact" }],
+    "here": [{ "value": "33", "match": "exact" }]
   },
   "sources": [
     {

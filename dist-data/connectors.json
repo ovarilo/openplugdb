@@ -452,6 +452,70 @@
             ],
             "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "15a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "15a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "15a-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "15a-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "13",
+            "match": "exact",
+            "variants": [
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "47",
+            "match": "exact",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "Deprecated by HERE."
+          }
         ]
       },
       "sources": [
@@ -829,6 +893,56 @@
               "bs-1363-socket"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "sBS1361",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "sBS1361",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "bs-1363-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "bs-1363-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "11",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -1168,6 +1282,66 @@
               "socket"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "66",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          },
+          {
+            "value": "23",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ],
+            "note": "Deprecated by HERE."
+          }
         ]
       },
       "sources": [
@@ -1476,7 +1650,60 @@
             "note": "Type D also covers the Indian 6 A IS 1293 version."
           }
         ],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "7",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Type D also covers the Indian 6 A IS 1293 version."
+          }
+        ]
       },
       "sources": [
         {
@@ -1883,6 +2110,50 @@
         "emip-0.7.4-footprint": [
           {
             "value": "31",
+            "match": "exact"
+          }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "cCCS1",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "cCCS1",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [
+          {
+            "value": "J1772COMBO",
+            "match": "exact"
+          }
+        ],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_CCS_COMBO_1",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "IEC62196Type1CCS",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "33",
             "match": "exact"
           }
         ]
@@ -2359,6 +2630,57 @@
               "vehicle-connector"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "cCCS2",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "cCCS2",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [
+          {
+            "value": "prise_type_combo_ccs",
+            "match": "broader",
+            "note": "The schema says Combo / CCS without the configuration; Combo 2 is the one used in France."
+          }
+        ],
+        "afdc": [],
+        "nobil": [
+          {
+            "value": "39",
+            "match": "broader",
+            "note": "NOBIL does not separate Combo 1 and Combo 2; Combo 2 is the one used in the Nordic countries."
+          }
+        ],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_CCS_COMBO_2",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "IEC62196Type2CCS",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "34",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -2813,6 +3135,84 @@
             ],
             "note": "One value for the type E and type F sockets."
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "sCEE-7-7",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "sCEE-7-7",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "irve-2.3.0": [
+          {
+            "value": "prise_type_ef",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One column for the type E and type F sockets."
+          }
+        ],
+        "afdc": [],
+        "nobil": [
+          {
+            "value": "50",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One value for a Type 2 and a Schuko socket together."
+          }
+        ],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "9",
+            "match": "exact",
+            "variants": [
+              "cee-7-3-socket"
+            ]
+          },
+          {
+            "value": "10",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "Deprecated by HERE. One value for types E and F."
+          }
         ]
       },
       "sources": [
@@ -3179,6 +3579,75 @@
               "cee-7-5-socket"
             ],
             "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "sCEE-7-7",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "sCEE-7-7",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "irve-2.3.0": [
+          {
+            "value": "prise_type_ef",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "One column for the type E and type F sockets."
+          }
+        ],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "8",
+            "match": "exact",
+            "variants": [
+              "cee-7-5-socket"
+            ]
+          },
+          {
+            "value": "10",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "Deprecated by HERE. One value for types E and F."
           }
         ]
       },
@@ -3673,6 +4142,68 @@
               "bipasso-socket"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "22",
+            "match": "exact",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -4062,6 +4593,60 @@
               "vehicle-connector"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "cG105",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "cG105",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [
+          {
+            "value": "prise_type_chademo",
+            "match": "exact"
+          }
+        ],
+        "afdc": [
+          {
+            "value": "CHADEMO",
+            "match": "exact"
+          }
+        ],
+        "nobil": [
+          {
+            "value": "30",
+            "match": "exact"
+          }
+        ],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_CHADEMO",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "Chademo",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "29",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -4407,6 +4992,58 @@
               "earthed-socket"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "earthed-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "earthed-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "earthed-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "earthed-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "20",
+            "match": "exact",
+            "variants": [
+              "earthed-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -4710,7 +5347,21 @@
             "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
           }
         ],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [],
+        "tomtom": [],
+        "here": [
+          {
+            "value": "49",
+            "match": "partial",
+            "note": "HERE names CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
+          }
+        ]
       },
       "sources": [
         {
@@ -5217,6 +5868,30 @@
             "value": "36",
             "match": "exact"
           }
+        ],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
+            "match": "broader",
+            "note": "One value for all GB/T connectors, AC and DC."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "GBT20234Part2",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "52",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -5562,6 +6237,38 @@
         "emip-0.7.4-footprint": [
           {
             "value": "22",
+            "match": "exact"
+          }
+        ],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [
+          {
+            "value": "cGBT-DC",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
+            "match": "broader",
+            "note": "One value for all GB/T connectors, AC and DC."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "GBT20234Part3",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "53",
             "match": "exact"
           }
         ]
@@ -6017,6 +6724,41 @@
             ],
             "note": "Any blue IEC 60309 socket."
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "s309-1P-16A",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "s309-1P-16A",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [],
+        "tomtom": [
+          {
+            "value": "IEC60309AC1PhaseBlue",
+            "match": "broader",
+            "note": "Any current rating."
+          }
+        ],
+        "here": [
+          {
+            "value": "35",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -6471,6 +7213,41 @@
             ],
             "note": "Any red IEC 60309 socket."
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "s309-3P-16A",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "s309-3P-16A",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [],
+        "tomtom": [
+          {
+            "value": "IEC60309AC3PhaseRed",
+            "match": "broader",
+            "note": "Any current rating."
+          }
+        ],
+        "here": [
+          {
+            "value": "36",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -6760,7 +7537,15 @@
         "datex2-afir-3.7": [],
         "oicp-2.3": [],
         "emip-0.7.4": [],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [],
+        "tomtom": [],
+        "here": []
       },
       "sources": [
         {
@@ -7306,6 +8091,90 @@
               "nbr-20a-socket"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          },
+          {
+            "value": "Other1PhOver16A",
+            "match": "broader",
+            "variants": [
+              "nbr-20a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          },
+          {
+            "value": "Other1PhOver16A",
+            "match": "broader",
+            "variants": [
+              "nbr-20a-socket"
+            ],
+            "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "57",
+            "match": "exact",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ]
+          },
+          {
+            "value": "24",
+            "match": "exact",
+            "variants": [
+              "iec-socket"
+            ],
+            "note": "Deprecated by HERE."
+          }
         ]
       },
       "sources": [
@@ -7716,6 +8585,60 @@
             "variants": [
               "vehicle-connector"
             ]
+          }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "cType1",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "cType1",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [
+          {
+            "value": "J1772",
+            "match": "exact"
+          }
+        ],
+        "nobil": [
+          {
+            "value": "31",
+            "match": "exact"
+          },
+          {
+            "value": "60",
+            "match": "broader",
+            "note": "One value for Type 1 and Type 2."
+          }
+        ],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_J1772",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "IEC62196Type1",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "30",
+            "match": "exact"
           }
         ]
       },
@@ -8347,6 +9270,103 @@
               "vehicle-connector"
             ]
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "cType2",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          },
+          {
+            "value": "sType2",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "cType2",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          },
+          {
+            "value": "sType2",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          }
+        ],
+        "irve-2.3.0": [
+          {
+            "value": "prise_type_2",
+            "match": "exact",
+            "note": "An attached cable is given by the separate column cable_t2_attache."
+          }
+        ],
+        "afdc": [],
+        "nobil": [
+          {
+            "value": "32",
+            "match": "exact"
+          },
+          {
+            "value": "50",
+            "match": "broader",
+            "note": "One value for a Type 2 and a Schuko socket together."
+          },
+          {
+            "value": "60",
+            "match": "broader",
+            "note": "One value for Type 1 and Type 2."
+          }
+        ],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_TYPE_2",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "IEC62196Type2Outlet",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          },
+          {
+            "value": "IEC62196Type2CableAttached",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          },
+          {
+            "value": "Tesla",
+            "match": "partial",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Regional value: a modified Type 2 carrying DC in Europe, Tesla's own connector in North America."
+          }
+        ],
+        "here": [
+          {
+            "value": "31",
+            "match": "exact"
+          },
+          {
+            "value": "54",
+            "match": "exact",
+            "note": "Deprecated by HERE."
+          }
         ]
       },
       "sources": [
@@ -8549,7 +9569,43 @@
         ],
         "oicp-2.3": [],
         "emip-0.7.4": [],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [
+          {
+            "value": "cMCS",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [
+          {
+            "value": "J3271",
+            "match": "exact"
+          }
+        ],
+        "nobil": [
+          {
+            "value": "87",
+            "match": "exact"
+          }
+        ],
+        "google-places": [],
+        "tomtom": [
+          {
+            "value": "MCS",
+            "match": "exact"
+          }
+        ],
+        "here": [
+          {
+            "value": "67",
+            "match": "exact"
+          }
+        ]
       },
       "sources": [
         {
@@ -8819,6 +9875,58 @@
               "1-15r-receptacle"
             ],
             "note": "eMIP also labels 24 to 27 as type A; they are not mapped, as this looks like an error in the specification."
+          }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "1-15r-receptacle"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "1-15r-receptacle"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "1-15r-receptacle"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "1-15r-receptacle"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "48",
+            "match": "exact",
+            "variants": [
+              "1-15r-receptacle"
+            ]
           }
         ]
       },
@@ -9126,7 +10234,67 @@
             ]
           }
         ],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "5-15r-receptacle"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "5-15r-receptacle"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [
+          {
+            "value": "NEMA515",
+            "match": "exact",
+            "variants": [
+              "5-15r-receptacle"
+            ]
+          }
+        ],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "5-15r-receptacle"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "5-15r-receptacle"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "5",
+            "match": "exact",
+            "variants": [
+              "5-15r-receptacle"
+            ]
+          }
+        ]
       },
       "sources": [
         {
@@ -9479,7 +10647,49 @@
         ],
         "oicp-2.3": [],
         "emip-0.7.4": [],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [],
+        "ocpp-2.1": [
+          {
+            "value": "cNACS",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [
+          {
+            "value": "TESLA",
+            "match": "exact"
+          }
+        ],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_NACS",
+            "match": "exact"
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "Tesla",
+            "match": "partial",
+            "note": "Regional value: Tesla's own connector in North America, a modified Type 2 in Europe."
+          }
+        ],
+        "here": [
+          {
+            "value": "43",
+            "match": "exact"
+          },
+          {
+            "value": "68",
+            "match": "partial",
+            "note": "TESLA_S: Tesla vehicles only, listed apart from the J3400 value 43."
+          }
+        ]
       },
       "sources": [
         {
@@ -9724,7 +10934,59 @@
             ]
           }
         ],
-        "emip-0.7.4-footprint": []
+        "emip-0.7.4-footprint": [],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "si-32-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "si-32-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "si-32-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "si-32-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "12",
+            "match": "exact",
+            "variants": [
+              "si-32-socket"
+            ]
+          }
+        ]
       },
       "sources": [
         {
@@ -10251,6 +11513,79 @@
             ],
             "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
           }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "t13-socket",
+              "t23-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "t13-socket",
+              "t23-socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "t13-socket",
+              "t23-socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "t13-socket",
+              "t23-socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "42",
+            "match": "exact",
+            "variants": [
+              "t13-socket",
+              "t23-socket"
+            ]
+          },
+          {
+            "value": "16",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ],
+            "note": "Deprecated by HERE."
+          },
+          {
+            "value": "18",
+            "match": "exact",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "Deprecated by HERE."
+          }
         ]
       },
       "sources": [
@@ -10648,6 +11983,66 @@
             "variants": [
               "socket"
             ]
+          }
+        ],
+        "ocpp-2.0.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "ocpp-2.1": [
+          {
+            "value": "Other1PhMax16A",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+          }
+        ],
+        "irve-2.3.0": [],
+        "afdc": [],
+        "nobil": [],
+        "google-places": [
+          {
+            "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "Any wall outlet, whatever its type."
+          }
+        ],
+        "tomtom": [
+          {
+            "value": "StandardHouseholdCountrySpecific",
+            "match": "broader",
+            "variants": [
+              "socket"
+            ],
+            "note": "The usual household socket of the country, whatever its type."
+          }
+        ],
+        "here": [
+          {
+            "value": "58",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          },
+          {
+            "value": "21",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ],
+            "note": "Deprecated by HERE."
           }
         ]
       },

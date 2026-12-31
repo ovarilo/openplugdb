@@ -1,0 +1,59 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "nobil",
+  "name": "NOBIL Connector attribute (type 4)",
+  "vocabulary": "closed",
+  "note": "An attached cable is given by the separate attribute 25 (Fixed Cable). NOBIL has announced the removal of its combined values, 50 and 60 among them. Schuko (14) is still in the API documentation but no longer in this list.",
+  "source": {
+    "url": "https://nobil.no/admin/attributes.php",
+    "revision": "live attribute list",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Numeric identifiers only, with short labels. The NOBIL data itself is CC BY 4.0 and is not reproduced here.",
+  "values": [
+    {
+      "value": "31",
+      "label": "Type 1"
+    },
+    {
+      "value": "32",
+      "label": "Type 2"
+    },
+    {
+      "value": "30",
+      "label": "CHAdeMO"
+    },
+    {
+      "value": "39",
+      "label": "CCS/Combo"
+    },
+    {
+      "value": "40",
+      "label": "Tesla Connector Model"
+    },
+    {
+      "value": "50",
+      "label": "Type 2 + Schuko"
+    },
+    {
+      "value": "60",
+      "label": "Type 1/Type 2"
+    },
+    {
+      "value": "87",
+      "label": "MCS"
+    },
+    {
+      "value": "70",
+      "label": "Hydrogen"
+    },
+    {
+      "value": "82",
+      "label": "Biogas"
+    },
+    {
+      "value": "0",
+      "label": "Unspecified"
+    }
+  ]
+}

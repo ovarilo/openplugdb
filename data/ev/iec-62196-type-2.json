@@ -323,6 +323,50 @@
     "emip-0.7.4-footprint": [
       { "value": "9", "match": "exact", "variants": ["socket-outlet"] },
       { "value": "11", "match": "exact", "variants": ["vehicle-connector"] }
+    ],
+    "ocpp-2.0.1": [
+      { "value": "cType2", "match": "exact", "variants": ["vehicle-connector"] },
+      { "value": "sType2", "match": "exact", "variants": ["socket-outlet"] }
+    ],
+    "ocpp-2.1": [
+      { "value": "cType2", "match": "exact", "variants": ["vehicle-connector"] },
+      { "value": "sType2", "match": "exact", "variants": ["socket-outlet"] }
+    ],
+    "irve-2.3.0": [
+      {
+        "value": "prise_type_2",
+        "match": "exact",
+        "note": "An attached cable is given by the separate column cable_t2_attache."
+      }
+    ],
+    "afdc": [],
+    "nobil": [
+      { "value": "32", "match": "exact" },
+      {
+        "value": "50",
+        "match": "broader",
+        "note": "One value for a Type 2 and a Schuko socket together."
+      },
+      { "value": "60", "match": "broader", "note": "One value for Type 1 and Type 2." }
+    ],
+    "google-places": [{ "value": "EV_CONNECTOR_TYPE_TYPE_2", "match": "exact" }],
+    "tomtom": [
+      { "value": "IEC62196Type2Outlet", "match": "exact", "variants": ["socket-outlet"] },
+      {
+        "value": "IEC62196Type2CableAttached",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      },
+      {
+        "value": "Tesla",
+        "match": "partial",
+        "variants": ["vehicle-connector"],
+        "note": "Regional value: a modified Type 2 carrying DC in Europe, Tesla's own connector in North America."
+      }
+    ],
+    "here": [
+      { "value": "31", "match": "exact" },
+      { "value": "54", "match": "exact", "note": "Deprecated by HERE." }
     ]
   },
   "sources": [

@@ -133,7 +133,43 @@
     ],
     "oicp-2.3": [],
     "emip-0.7.4": [{ "value": "30", "match": "exact", "variants": ["5-15r-receptacle"] }],
-    "emip-0.7.4-footprint": []
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["5-15r-receptacle"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["5-15r-receptacle"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [{ "value": "NEMA515", "match": "exact", "variants": ["5-15r-receptacle"] }],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["5-15r-receptacle"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["5-15r-receptacle"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [{ "value": "5", "match": "exact", "variants": ["5-15r-receptacle"] }]
   },
   "sources": [
     {

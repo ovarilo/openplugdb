@@ -226,7 +226,15 @@
         "note": "950 V only."
       }
     ],
-    "emip-0.7.4-footprint": [{ "value": "2", "match": "exact", "variants": ["vehicle-connector"] }]
+    "emip-0.7.4-footprint": [{ "value": "2", "match": "exact", "variants": ["vehicle-connector"] }],
+    "ocpp-2.0.1": [{ "value": "cG105", "match": "exact", "variants": ["vehicle-connector"] }],
+    "ocpp-2.1": [{ "value": "cG105", "match": "exact", "variants": ["vehicle-connector"] }],
+    "irve-2.3.0": [{ "value": "prise_type_chademo", "match": "exact" }],
+    "afdc": [{ "value": "CHADEMO", "match": "exact" }],
+    "nobil": [{ "value": "30", "match": "exact" }],
+    "google-places": [{ "value": "EV_CONNECTOR_TYPE_CHADEMO", "match": "exact" }],
+    "tomtom": [{ "value": "Chademo", "match": "exact" }],
+    "here": [{ "value": "29", "match": "exact" }]
   },
   "sources": [
     {

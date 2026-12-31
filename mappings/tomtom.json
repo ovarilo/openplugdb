@@ -1,0 +1,59 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "tomtom",
+  "name": "TomTom connector types",
+  "vocabulary": "closed",
+  "source": {
+    "url": "https://docs.tomtom.com/search-api/documentation/product-information/supported-connector-types",
+    "revision": "Search API, page last edited 2026-12-09",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability; descriptions not copied.",
+  "values": [
+    {
+      "value": "StandardHouseholdCountrySpecific"
+    },
+    {
+      "value": "IEC62196Type1"
+    },
+    {
+      "value": "IEC62196Type1CCS"
+    },
+    {
+      "value": "IEC62196Type2CableAttached"
+    },
+    {
+      "value": "IEC62196Type2Outlet"
+    },
+    {
+      "value": "IEC62196Type2CCS"
+    },
+    {
+      "value": "IEC62196Type3"
+    },
+    {
+      "value": "Chademo"
+    },
+    {
+      "value": "GBT20234Part2"
+    },
+    {
+      "value": "GBT20234Part3"
+    },
+    {
+      "value": "IEC60309AC3PhaseRed"
+    },
+    {
+      "value": "IEC60309AC1PhaseBlue"
+    },
+    {
+      "value": "IEC60309DCWhite"
+    },
+    {
+      "value": "Tesla"
+    },
+    {
+      "value": "MCS"
+    }
+  ]
+}

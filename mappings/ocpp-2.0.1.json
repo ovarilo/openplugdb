@@ -1,0 +1,81 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "ocpp-2.0.1",
+  "name": "OCPP 2.0.1 ConnectorEnumType",
+  "vocabulary": "closed",
+  "note": "The prefix c means an attached cable, s a socket-outlet, w a wireless connection.",
+  "source": {
+    "url": "https://openchargealliance.org/my-oca/ocpp/",
+    "revision": "OCPP 2.0.1 Edition 4 (2025-12-03), Part 2 Specification, section 3.22",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. The OCPP documents are CC BY-ND 4.0 and their descriptions are not reproduced here.",
+  "values": [
+    {
+      "value": "cCCS1"
+    },
+    {
+      "value": "cCCS2"
+    },
+    {
+      "value": "cG105"
+    },
+    {
+      "value": "cTesla"
+    },
+    {
+      "value": "cType1"
+    },
+    {
+      "value": "cType2"
+    },
+    {
+      "value": "s309-1P-16A"
+    },
+    {
+      "value": "s309-1P-32A"
+    },
+    {
+      "value": "s309-3P-16A"
+    },
+    {
+      "value": "s309-3P-32A"
+    },
+    {
+      "value": "sBS1361"
+    },
+    {
+      "value": "sCEE-7-7"
+    },
+    {
+      "value": "sType2"
+    },
+    {
+      "value": "sType3"
+    },
+    {
+      "value": "Other1PhMax16A"
+    },
+    {
+      "value": "Other1PhOver16A"
+    },
+    {
+      "value": "Other3Ph"
+    },
+    {
+      "value": "Pan"
+    },
+    {
+      "value": "wInductive"
+    },
+    {
+      "value": "wResonant"
+    },
+    {
+      "value": "Undetermined"
+    },
+    {
+      "value": "Unknown"
+    }
+  ]
+}
