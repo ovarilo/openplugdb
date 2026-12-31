@@ -208,93 +208,15 @@
     }
   ],
   "mappings": {
-    "ocpi-2.1.1": [
-      {
-        "value": "DOMESTIC_A",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "DOMESTIC_B",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
-    "ocpi-2.2.1": [
-      {
-        "value": "DOMESTIC_A",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "DOMESTIC_B",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
-    "ocpi-2.3.0": [
-      {
-        "value": "DOMESTIC_A",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "DOMESTIC_B",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
     "openchargemap": [],
     "openstreetmap": [],
-    "datex2-3": [
-      {
-        "value": "domesticA",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "domesticB",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
-    "datex2-afir-3.7": [
-      {
-        "value": "domesticAType",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "domesticBType",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
     "oicp-2.3": [],
-    "emip-0.7.4": [
-      {
-        "value": "29",
-        "match": "partial",
-        "variants": ["2-pin-plug", "2-pin-socket"],
-        "note": "Type A; its reference here is NEMA 1-15."
-      },
-      {
-        "value": "30",
-        "match": "partial",
-        "variants": ["earthed-plug", "earthed-socket"],
-        "note": "Type B; its reference here is NEMA 5-15."
-      }
-    ],
+    "emip-0.7.4": [],
     "emip-0.7.4-footprint": [],
     "ocpp-2.0.1": [
       {
@@ -351,7 +273,8 @@
       "Everything rests on a single secondary source; JIS C 8303 was not reviewed.",
       "Mating with NEMA parts is not recorded: the housing dimensions differ and no reviewed source confirms the fit.",
       "The 200 V and 20 A Japanese configurations are not modelled.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "The type A and type B values of OCPI, DATEX II and eMIP are not mapped here: they identify NEMA 1-15 and NEMA 5-15, and a value that identifies one family is not listed by another."
     ]
   }
 }

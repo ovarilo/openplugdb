@@ -224,65 +224,16 @@
     }
   ],
   "mappings": {
-    "ocpi-2.1.1": [
-      {
-        "value": "DOMESTIC_I",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
-    "ocpi-2.2.1": [
-      {
-        "value": "DOMESTIC_I",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
-    "ocpi-2.3.0": [
-      {
-        "value": "DOMESTIC_I",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
     "openchargemap": [],
     "openstreetmap": [],
-    "datex2-3": [
-      {
-        "value": "domesticI",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
-    "datex2-afir-3.7": [
-      {
-        "value": "domesticIType",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
     "oicp-2.3": [],
-    "emip-0.7.4": [
-      {
-        "value": "34",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
-    "emip-0.7.4-footprint": [
-      {
-        "value": "28",
-        "match": "partial",
-        "variants": ["10a-plug", "10a-socket"],
-        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
-      }
-    ],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
     "ocpp-2.0.1": [
       {
         "value": "Other1PhMax16A",
@@ -357,7 +308,8 @@
       "The unearthed plug of IRAM 2063 is not modelled.",
       "Everything rests on a single secondary source; the national standards were not reviewed.",
       "Frequency is not stated for the configuration.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
     ]
   }
 }
