@@ -307,7 +307,14 @@
       }
     ],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [
+      {
+        "value": "socket:typeL",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
+        "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
+      }
+    ]
   },
   "sources": [
     {

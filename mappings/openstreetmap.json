@@ -7,7 +7,7 @@
   "source": {
     "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
     "revision": "wiki revision 3080014 (2026-09-16)",
-    "accessed": "2026-11-08"
+    "accessed": "2026-11-16"
   },
   "licenseNote": "Key names only, for interoperability. OSM wiki text is CC BY-SA 2.0 and is not reproduced here.",
   "values": [
@@ -33,6 +33,15 @@
       "value": "socket:nacs"
     },
     {
+      "value": "socket:gb_ac"
+    },
+    {
+      "value": "socket:gb_dc"
+    },
+    {
+      "value": "socket:mcs"
+    },
+    {
       "value": "socket:schuko"
     },
     {
@@ -55,6 +64,9 @@
     },
     {
       "value": "socket:typek"
+    },
+    {
+      "value": "socket:typeL"
     },
     {
       "value": "socket:cee_blue"

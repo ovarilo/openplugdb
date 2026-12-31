@@ -250,6 +250,11 @@
         "value": "4",
         "match": "broader",
         "note": "Near-duplicate entry in Open Charge Map; 34 is the one used by its OCPI importer."
+      },
+      {
+        "value": "16",
+        "match": "broader",
+        "note": "Near-duplicate entry in Open Charge Map (CEE 3 Pin), any current rating."
       }
     ],
     "openstreetmap": [
