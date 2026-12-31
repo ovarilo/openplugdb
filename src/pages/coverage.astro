@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro';
+import { coverageReport, REASON_LABEL } from '../lib/coverage.ts';
+import { url } from '../lib/format.ts';
+import { UNMAPPED_REASONS } from '../lib/model.ts';
+import { dataset } from '../lib/site-data.ts';
+
+const { systems, families } = coverageReport(dataset());
+const unsourced = families.filter((f) => f.noPrimarySource || f.profilesWithoutPrimary.length > 0);
+const undrawn = families.filter((f) => f.variantsWithoutDrawing.length > 0);
+---
+
+<Base
+  title="Coverage and gaps"
+  description="How much of each external vocabulary OpenPlugDB maps, why some values have no family, and which families lack a primary source or a drawing."
+>
+  <h1>Coverage and gaps</h1>
+  <p class="lead muted">
+    What the dataset covers and what it does not, computed from the data at each build. A value without a family is
+    not always a gap: some values do not name a connector, or do not say which one.
+  </p>
+
+  <h2 id="vocabularies">External vocabularies</h2>
+  <p class="muted small">
+    An approximate value covers more or less than the families that list it. An open list accepts values it does not
+    name; a subset lists only part of the external values. Deprecated values are also counted in the other columns.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">System</th>
+          <th scope="col">List</th>
+          <th scope="col">Values</th>
+          <th scope="col">Exact</th>
+          <th scope="col">Approximate</th>
+          {UNMAPPED_REASONS.map((r) => <th scope="col">{REASON_LABEL[r]}</th>)}
+          <th scope="col">Unlisted</th>
+          <th scope="col">Deprecated</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          systems.map((s) => (
+            <tr>
+              <th scope="row" class="system">{s.name}</th>
+              <td>{s.vocabulary}</td>
+              <td class="mono">{s.total}</td>
+              <td class="mono">{s.exact.length}</td>
+              <td class="mono">{s.inexact.length}</td>
+              {UNMAPPED_REASONS.map((r) => (
+                <td class="mono">{s.reasons[r].length}</td>
+              ))}
+              <td class="mono">{s.unlisted.length}</td>
+              <td class="mono">{s.deprecated.length}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="unmapped">Values without a family</h2>
+  {
+    systems
+      .filter((s) => s.unmapped.length > 0)
+      .map((s) => (
+        <details>
+          <summary>
+            {s.name}: {s.unmapped.length}
+          </summary>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Value</th>
+                  <th scope="col">Reason</th>
+                  <th scope="col">Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                {UNMAPPED_REASONS.flatMap((r) =>
+                  s.reasons[r].map((v) => (
+                    <tr>
+                      <td>
+                        <code>{v.value}</code> {v.label && <span class="muted small">{v.label}</span>}
+                      </td>
+                      <td>{REASON_LABEL[r]}</td>
+                      <td class="small">{v.note}</td>
+                    </tr>
+                  )),
+                )}
+              </tbody>
+            </table>
+          </div>
+        </details>
+      ))
+  }
+
+  <h2 id="shared">Values shared by several families</h2>
+  <p class="muted small">They give candidates, never an identification on their own.</p>
+  {
+    systems
+      .filter((s) => s.shared.length > 0)
+      .map((s) => (
+        <details>
+          <summary>
+            {s.name}: {s.shared.length}
+          </summary>
+          <ul>
+            {s.shared.map((v) => (
+              <li>
+                <code>{v.value}</code>
+                {v.composite && ' (all together)'}:{' '}
+                {v.families.map((id, i) => (
+                  <>
+                    {i > 0 && ', '}
+                    <a href={url(`/connectors/${id}/`)}>{id}</a>
+                  </>
+                ))}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))
+  }
+
+  <h2 id="sources">Missing primary sources</h2>
+  <p>
+    {unsourced.length} of {families.length} families have at least one electrical profile that cites no standard,
+    standard abstract or regulation.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Family</th><th scope="col">Any primary source</th><th scope="col">Profiles without one</th></tr>
+      </thead>
+      <tbody>
+        {
+          unsourced.map((f) => (
+            <tr>
+              <th scope="row">
+                <a href={url(`/connectors/${f.id}/`)}>{f.name}</a>
+              </th>
+              <td>{f.noPrimarySource ? 'no' : 'yes'}</td>
+              <td>
+                {f.profilesWithoutPrimary.length} of {f.profiles}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="drawings">Missing drawings</h2>
+  <p>
+    {undrawn.length} of {families.length} families have at least one variant without a drawing.
+  </p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th scope="col">Family</th><th scope="col">Missing</th><th scope="col">Variants</th></tr>
+      </thead>
+      <tbody>
+        {
+          undrawn.map((f) => (
+            <tr>
+              <th scope="row">
+                <a href={url(`/connectors/${f.id}/`)}>{f.name}</a>
+              </th>
+              <td>
+                {f.variantsWithoutDrawing.length} of {f.variants}
+              </td>
+              <td class="small">{f.variantsWithoutDrawing.join(', ')}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</Base>
+
+<style>
+  .lead {
+    max-width: 48rem;
+  }
+
+  .system {
+    white-space: normal;
+  }
+
+  thead th {
+    white-space: normal;
+    vertical-align: bottom;
+  }
+
+  details {
+    margin: 0.5rem 0;
+  }
+
+  summary {
+    cursor: pointer;
+    padding: 0.25rem 0;
+  }
+</style>

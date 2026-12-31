@@ -24,7 +24,11 @@
       "value": "prise_type_chademo"
     },
     {
-      "value": "prise_type_autre"
+      "value": "prise_type_autre",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "Any connector outside the list."
+      }
     }
   ]
 }

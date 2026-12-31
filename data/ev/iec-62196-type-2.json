@@ -385,6 +385,7 @@
         "value": "Tesla",
         "match": "partial",
         "variants": ["vehicle-connector"],
+        "context": { "regions": ["europe"] },
         "note": "Regional value: a modified Type 2 carrying DC in Europe, Tesla's own connector in North America."
       }
     ],

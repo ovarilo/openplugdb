@@ -13,23 +13,38 @@
   "values": [
     {
       "value": "0",
-      "label": "Unspecified"
+      "label": "Unspecified",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
       "value": "1",
-      "label": "Other"
+      "label": "Other",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "Any connector outside the list."
+      }
     },
     {
       "value": "2",
-      "label": "Unallowed (deprecated)"
+      "label": "Unallowed (deprecated)",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "Marks a value that is not allowed."
+      },
+      "deprecated": true
     },
     {
       "value": "3",
-      "label": "Small paddle inductive (deprecated)"
+      "label": "Small paddle inductive (deprecated)",
+      "deprecated": true
     },
     {
       "value": "4",
-      "label": "Large paddle inductive (deprecated)"
+      "label": "Large paddle inductive (deprecated)",
+      "deprecated": true
     },
     {
       "value": "5",
@@ -53,7 +68,8 @@
     },
     {
       "value": "10",
-      "label": "Type E+F, CEE 7/7 (deprecated)"
+      "label": "Type E+F, CEE 7/7 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "11",
@@ -69,27 +85,33 @@
     },
     {
       "value": "14",
-      "label": "Type I, CPCS-CCC (deprecated)"
+      "label": "Type I, CPCS-CCC (deprecated)",
+      "deprecated": true
     },
     {
       "value": "15",
-      "label": "Type I, IRAM 2073 (deprecated)"
+      "label": "Type I, IRAM 2073 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "16",
-      "label": "Type J, SEV 1011 T13 (deprecated)"
+      "label": "Type J, SEV 1011 T13 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "17",
-      "label": "SEV 1011 T15 (deprecated)"
+      "label": "SEV 1011 T15 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "18",
-      "label": "SEV 1011 T23 (deprecated)"
+      "label": "SEV 1011 T23 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "19",
-      "label": "SEV 1011 T25 (deprecated)"
+      "label": "SEV 1011 T25 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "20",
@@ -97,7 +119,8 @@
     },
     {
       "value": "21",
-      "label": "Type O, TIS 166-2549 (deprecated)"
+      "label": "Type O, TIS 166-2549 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "22",
@@ -105,27 +128,45 @@
     },
     {
       "value": "23",
-      "label": "Type M, 15 A/250 V (deprecated)"
+      "label": "Type M, 15 A/250 V (deprecated)",
+      "deprecated": true
     },
     {
       "value": "24",
-      "label": "IEC 60906-1, 3-pin (deprecated)"
+      "label": "IEC 60906-1, 3-pin (deprecated)",
+      "deprecated": true
     },
     {
       "value": "25",
-      "label": "AVCON (deprecated)"
+      "label": "AVCON (deprecated)",
+      "deprecated": true
     },
     {
       "value": "26",
-      "label": "Tesla, high power wall (deprecated)"
+      "label": "Tesla, high power wall (deprecated)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      },
+      "deprecated": true
     },
     {
       "value": "27",
-      "label": "Tesla, universal mobile (deprecated)"
+      "label": "Tesla, universal mobile (deprecated)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      },
+      "deprecated": true
     },
     {
       "value": "28",
-      "label": "Tesla, spare mobile (deprecated)"
+      "label": "Tesla, spare mobile (deprecated)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      },
+      "deprecated": true
     },
     {
       "value": "29",
@@ -161,23 +202,48 @@
     },
     {
       "value": "37",
-      "label": "IEC 60309 2P+E AC (deprecated)"
+      "label": "IEC 60309 2P+E AC (deprecated)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Gives neither the voltage nor the current, so the colour and size are unknown."
+      },
+      "deprecated": true
     },
     {
       "value": "38",
-      "label": "IEC 60309 P+N+E, CEEPlus (deprecated)"
+      "label": "IEC 60309 P+N+E, CEEPlus (deprecated)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "CEEplus connectors are not described in OpenPlugDB."
+      },
+      "deprecated": true
     },
     {
       "value": "39",
-      "label": "IEC 60309 3P+N+E, CEEPlus (deprecated)"
+      "label": "IEC 60309 3P+N+E, CEEPlus (deprecated)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "CEEplus connectors are not described in OpenPlugDB."
+      },
+      "deprecated": true
     },
     {
       "value": "40",
-      "label": "Better Place (deprecated)"
+      "label": "Better Place (deprecated)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "The Better Place connector is not described in OpenPlugDB."
+      },
+      "deprecated": true
     },
     {
       "value": "41",
-      "label": "Marechal (deprecated)"
+      "label": "Marechal (deprecated)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "Marechal connectors are not described in OpenPlugDB."
+      },
+      "deprecated": true
     },
     {
       "value": "42",
@@ -189,19 +255,35 @@
     },
     {
       "value": "44",
-      "label": "IEC 61851-1 (deprecated)"
+      "label": "IEC 61851-1 (deprecated)",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "IEC 61851-1 is a charging system standard, not a connector."
+      },
+      "deprecated": true
     },
     {
       "value": "45",
-      "label": "IEC 62196-2 type 2 (SAE J1772) (deprecated)"
+      "label": "IEC 62196-2 type 2 (SAE J1772) (deprecated)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Names Type 2 and SAE J1772, which is Type 1."
+      },
+      "deprecated": true
     },
     {
       "value": "46",
-      "label": "IEC 60309 2P+E DC (deprecated)"
+      "label": "IEC 60309 2P+E DC (deprecated)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "IEC 60309 DC connectors are not described in OpenPlugDB."
+      },
+      "deprecated": true
     },
     {
       "value": "47",
-      "label": "AS/NZS 3112, 15 A (deprecated)"
+      "label": "AS/NZS 3112, 15 A (deprecated)",
+      "deprecated": true
     },
     {
       "value": "48",
@@ -229,7 +311,8 @@
     },
     {
       "value": "54",
-      "label": "IEC 62196-2 type 2 (deprecated)"
+      "label": "IEC 62196-2 type 2 (deprecated)",
+      "deprecated": true
     },
     {
       "value": "55",

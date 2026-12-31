@@ -20,6 +20,9 @@ export interface Dataset {
   vocabularies: Vocabulary[];
 }
 
+/** Fixed locale, so that the order does not depend on the machine. */
+const byId = new Intl.Collator('en').compare;
+
 /** Repository root. Scripts and the Astro build both run from it. */
 export const ROOT = process.cwd();
 
@@ -46,7 +49,7 @@ export function loadDataset(root: string = ROOT): Dataset {
       });
     }
   }
-  families.sort((a, b) => a.family.id.localeCompare(b.family.id));
+  families.sort((a, b) => byId(a.family.id, b.family.id));
 
   const vocabularies = MAPPING_SYSTEMS.map((system) =>
     readJson<Vocabulary>(join(root, 'mappings', `${system}.json`)),
@@ -77,8 +80,7 @@ export function matingIndex(families: ConnectorFamily[]): Map<string, VariantRef
       }
     }
   }
-  for (const list of index.values())
-    list.sort((a, b) => variantKey(a).localeCompare(variantKey(b)));
+  for (const list of index.values()) list.sort((a, b) => byId(variantKey(a), variantKey(b)));
   return index;
 }
 

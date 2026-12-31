@@ -29,6 +29,7 @@ const figures = [
     url: new URL(url('/'), Astro.site).href,
     distribution: [
       { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: new URL(url('/data/connectors.json'), Astro.site).href },
+      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: new URL(url('/data/mappings.json'), Astro.site).href },
       { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: new URL(url('/data/connectors.csv'), Astro.site).href },
     ],
   }}

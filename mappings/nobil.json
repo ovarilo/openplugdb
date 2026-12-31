@@ -29,15 +29,21 @@
     },
     {
       "value": "40",
-      "label": "Tesla Connector Model"
+      "label": "Tesla Connector Model",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      }
     },
     {
       "value": "50",
-      "label": "Type 2 + Schuko"
+      "label": "Type 2 + Schuko",
+      "composite": true
     },
     {
       "value": "60",
-      "label": "Type 1/Type 2"
+      "label": "Type 1/Type 2",
+      "composite": true
     },
     {
       "value": "87",
@@ -45,15 +51,27 @@
     },
     {
       "value": "70",
-      "label": "Hydrogen"
+      "label": "Hydrogen",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Hydrogen refuelling, not an electrical connector."
+      }
     },
     {
       "value": "82",
-      "label": "Biogas"
+      "label": "Biogas",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Biogas refuelling, not an electrical connector."
+      }
     },
     {
       "value": "0",
-      "label": "Unspecified"
+      "label": "Unspecified",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     }
   ]
 }

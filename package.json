@@ -1,6 +1,6 @@
 {
   "name": "openplugdb",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "An open, international and static reference of electrical plugs and connectors.",
   "homepage": "https://openplugdb.org",
@@ -17,6 +17,9 @@
     "export:check": "bun scripts/export.ts --check",
     "icons:sync": "bun scripts/sync-evicons.ts",
     "icons:check": "bun scripts/sync-evicons.ts --check",
+    "contract:freeze": "bun scripts/freeze-contract.ts",
+    "report": "bun scripts/report.ts",
+    "site:check": "bun scripts/check-site.ts",
     "test": "vp test run",
     "lint": "vp lint",
     "fmt": "vp fmt",
@@ -24,7 +27,7 @@
     "check": "astro check",
     "build": "bun run export && astro build && pagefind --site dist",
     "preview": "astro preview",
-    "ci": "bun run validate && bun run export:check && bun run icons:check && bun run fmt:check && bun run lint && bun run test && bun run check && bun run build"
+    "ci": "bun run validate && bun run export:check && bun run icons:check && bun run fmt:check && bun run lint && bun run test && bun run check && bun run build && bun run site:check"
   },
   "dependencies": {
     "astro": "7.4.7"

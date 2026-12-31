@@ -14,7 +14,8 @@ exporter and the site cannot read the data differently.
    visual → source, relation → family, `matesWith` → existing variant (any family), no mating with
    itself, no mating stored in both directions, no profile unused by every variant.
 4. **External mappings**: each value exists in `mappings/<system>.json` (except in an open
-   vocabulary such as OCPI 2.3.0); `variants` restrictions point to existing variants.
+   vocabulary such as OCPI 2.3.0); `variants` restrictions point to existing variants; a value identifies
+   at most one family; a listed value without a family says why (`unmapped`).
 5. **SVG files**: every referenced file exists under `public/images/`; drawings live under
    `connectors/<family>/`, icons under `icons/`, and vendored EVicons icons (`icons/evicons/`) are
    `third_party`, `MIT` and give a `sourceUrl`. Every SVG under `public/images/connectors/` and
@@ -37,22 +38,36 @@ exporter and the site cannot read the data differently.
 
 Unknown (`null`) values are never reported: only contradictions and dangling references are.
 
-The command ends with the coverage of the OCPI 2.3.0 connector types: how many are mapped exactly,
-only approximately (`broader`, `narrower`, `partial`), or not at all, and mapped values missing from
-`mappings/ocpi-2.3.0.json`. The unit tests fail when a listed value is unmapped, when an unlisted
-value is mapped, or when the list of approximate values changes.
+## `bun run report`
+
+Prints, as Markdown and from the data only:
+
+- for each vocabulary, the number of values mapped exactly, only approximately, without a family by reason,
+  unlisted and deprecated, with the type of list (closed, open or subset);
+- each value without a family and the reason given in `mappings/<system>.json`
+  (see [data-model.md](data-model.md#values-without-a-family));
+- the values shared by several families;
+- the families and profiles without a primary source (rank 1 of [provenance.md](provenance.md)), and the variants
+  without a drawing.
+
+CI writes it in the summary of each run, and the site shows the same figures at `/coverage/`.
+
+`tests/coverage-baseline.json` records what each value resolves to (family, variants, match, reading, writing and
+context), and the reason of those without a family. The unit tests fail when they change. For an intended change, run `bun run test -u` and
+review the diff in the pull request. A better number is not a goal: a value that names no single connector stays
+unmapped. Sources and drawings are reported without a baseline.
 
 ## `bun run export` and `bun run export:check`
 
-`export` writes `dist-data/connectors.json` and `dist-data/connectors.csv` (see
-[exports.md](exports.md)). Output is deterministic: families sorted by id, no timestamp, UTF-8, LF
+`export` writes `dist-data/` and the schemas of the exports, `schemas/export/` (see [exports.md](exports.md)). Output is deterministic: families sorted by id, no timestamp, UTF-8, LF
 line endings. `export:check` regenerates in memory and fails if the committed files differ, so a
 pull request that changes `data/` without regenerating the exports fails CI.
 
 ## Continuous integration
 
 `.github/workflows/ci.yml` runs on pushes to `main` and on pull requests: validate, export check,
-format check, lint, unit tests, Astro check, build, and a final `git diff --exit-code dist-data`
+format check, lint, unit tests, Astro check, build, `bun run site:check` (every published document matches the
+schema published at the address it names), and a final `git diff --exit-code dist-data schemas`
 proving the build did not change the committed exports. `.github/workflows/deploy.yml` validates
 again before deploying (see [deployment.md](deployment.md)).
 

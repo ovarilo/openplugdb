@@ -21,7 +21,11 @@
       "value": "AVCON Connector"
     },
     {
-      "value": "Tesla Connector"
+      "value": "Tesla Connector",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      }
     },
     {
       "value": "NEMA 5-20"

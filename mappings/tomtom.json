@@ -47,7 +47,11 @@
       "value": "IEC60309AC1PhaseBlue"
     },
     {
-      "value": "IEC60309DCWhite"
+      "value": "IEC60309DCWhite",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "IEC 60309 DC connectors are not described in OpenPlugDB."
+      }
     },
     {
       "value": "Tesla"
