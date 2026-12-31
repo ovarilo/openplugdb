@@ -318,6 +318,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-plug",
               "10a-socket"
@@ -326,6 +328,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -336,6 +340,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-plug",
               "10a-socket"
@@ -344,6 +350,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -354,6 +362,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-plug",
               "10a-socket"
@@ -362,6 +372,8 @@
           {
             "value": "DOMESTIC_I",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -372,6 +384,8 @@
           {
             "value": "29",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -381,6 +395,8 @@
           {
             "value": "socket:as3112",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "15a-socket"
@@ -392,6 +408,8 @@
           {
             "value": "domesticI",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -399,6 +417,8 @@
           {
             "value": "domesticI",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -409,6 +429,8 @@
           {
             "value": "domesticIType",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -416,6 +438,8 @@
           {
             "value": "domesticIType",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -427,6 +451,8 @@
           {
             "value": "34",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -434,6 +460,8 @@
           {
             "value": "34",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -444,6 +472,8 @@
           {
             "value": "28",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -451,6 +481,8 @@
           {
             "value": "28",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "15a-socket"
             ],
@@ -461,6 +493,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "15a-socket"
@@ -472,6 +506,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "15a-socket"
@@ -486,6 +522,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "15a-socket"
@@ -497,6 +535,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "15a-socket"
@@ -508,6 +548,8 @@
           {
             "value": "13",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket"
             ]
@@ -515,6 +557,8 @@
           {
             "value": "47",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "15a-socket"
             ],
@@ -743,6 +787,8 @@
           {
             "value": "1041",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "AS/NZS 3123 5-pin, any current rating."
           }
         ],
@@ -750,6 +796,8 @@
           {
             "value": "socket:as3123_5pin",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -765,6 +813,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -775,6 +825,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -928,7 +980,9 @@
         "openchargemap": [
           {
             "value": "7",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [],
@@ -938,6 +992,8 @@
           {
             "value": "AVCON Connector",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -947,6 +1003,8 @@
           {
             "value": "14",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -956,6 +1014,8 @@
           {
             "value": "14",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -972,6 +1032,8 @@
           {
             "value": "25",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "note": "Deprecated by HERE."
           }
         ]
@@ -1256,31 +1318,41 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_G",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_G",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_G",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "3",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:bs1363",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1290,6 +1362,8 @@
           {
             "value": "domesticG",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1299,6 +1373,8 @@
           {
             "value": "domesticGType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1308,6 +1384,8 @@
           {
             "value": "Type G British Standard",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1317,6 +1395,8 @@
           {
             "value": "18",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1326,6 +1406,8 @@
           {
             "value": "18",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1335,6 +1417,8 @@
           {
             "value": "sBS1361",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ],
@@ -1345,6 +1429,8 @@
           {
             "value": "sBS1361",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ],
@@ -1358,6 +1444,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-1363-socket"
             ],
@@ -1368,6 +1456,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-1363-socket"
             ],
@@ -1378,6 +1468,8 @@
           {
             "value": "11",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "bs-1363-socket"
             ]
@@ -1666,19 +1758,25 @@
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_M",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_M",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "1043",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1689,6 +1787,8 @@
           {
             "value": "domesticM",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1698,6 +1798,8 @@
           {
             "value": "domesticMType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1708,6 +1810,8 @@
           {
             "value": "39",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1717,6 +1821,8 @@
           {
             "value": "33",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1726,6 +1832,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -1736,6 +1844,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -1749,6 +1859,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -1759,6 +1871,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -1769,6 +1883,8 @@
           {
             "value": "66",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -1776,6 +1892,8 @@
           {
             "value": "23",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "socket"
             ],
@@ -2039,6 +2157,8 @@
           {
             "value": "DOMESTIC_D",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "OCPI describes DOMESTIC_D only as a 3-pin type D plug; type D also covers the Indian 6 A IS 1293 version."
           }
         ],
@@ -2046,6 +2166,8 @@
           {
             "value": "DOMESTIC_D",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "OCPI describes DOMESTIC_D only as a 3-pin type D plug; type D also covers the Indian 6 A IS 1293 version."
           }
         ],
@@ -2053,6 +2175,8 @@
           {
             "value": "DOMESTIC_D",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "OCPI describes DOMESTIC_D only as a 3-pin type D plug; type D also covers the Indian 6 A IS 1293 version."
           }
         ],
@@ -2062,6 +2186,8 @@
           {
             "value": "domesticD",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2072,6 +2198,8 @@
           {
             "value": "domesticDType",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2083,6 +2211,8 @@
           {
             "value": "32",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2094,6 +2224,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2104,6 +2236,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2117,6 +2251,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2127,6 +2263,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2137,6 +2275,8 @@
           {
             "value": "7",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "bs-546-5a-socket"
             ],
@@ -2491,49 +2631,65 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_62196_T1_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T1_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_62196_T1_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:type1_combo",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "iec62196T1COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec62196T1COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [
           {
             "value": "CCS Combo 1 Plug (Cable Attached)",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -2543,19 +2699,25 @@
           {
             "value": "37",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "note": "500 V only."
           }
         ],
         "emip-0.7.4-footprint": [
           {
             "value": "31",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [
           {
             "value": "cCCS1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -2565,6 +2727,8 @@
           {
             "value": "cCCS1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -2574,26 +2738,34 @@
         "afdc": [
           {
             "value": "J1772COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "nobil": [],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_CCS_COMBO_1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "IEC62196Type1CCS",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "33",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -2987,49 +3159,65 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_62196_T2_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T2_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_62196_T2_COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "33",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:type2_combo",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "iec62196T2COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec62196T2COMBO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [
           {
             "value": "CCS Combo 2 Plug (Cable Attached)",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -3039,6 +3227,8 @@
           {
             "value": "3",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -3047,6 +3237,8 @@
           {
             "value": "23",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -3055,6 +3247,8 @@
           {
             "value": "25",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -3065,6 +3259,8 @@
           {
             "value": "3",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -3074,6 +3270,8 @@
           {
             "value": "cCCS2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -3083,6 +3281,8 @@
           {
             "value": "cCCS2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -3092,6 +3292,8 @@
           {
             "value": "prise_type_combo_ccs",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "The schema says Combo / CCS without the configuration; Combo 2 is the one used in France."
           }
         ],
@@ -3100,25 +3302,33 @@
           {
             "value": "39",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "NOBIL does not separate Combo 1 and Combo 2; Combo 2 is the one used in the Nordic countries."
           }
         ],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_CCS_COMBO_2",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "IEC62196Type2CCS",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "34",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -3458,6 +3668,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket",
               "cee-7-4-plug"
@@ -3466,6 +3678,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "cee-7-7-plug"
             ],
@@ -3476,6 +3690,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket",
               "cee-7-4-plug"
@@ -3484,6 +3700,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "cee-7-7-plug"
             ],
@@ -3494,6 +3712,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket",
               "cee-7-4-plug"
@@ -3502,6 +3722,8 @@
           {
             "value": "DOMESTIC_F",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "cee-7-7-plug"
             ],
@@ -3512,6 +3734,8 @@
           {
             "value": "28",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket",
               "cee-7-4-plug"
@@ -3522,6 +3746,8 @@
           {
             "value": "socket:schuko",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket"
             ]
@@ -3531,6 +3757,8 @@
           {
             "value": "domesticF",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket"
             ]
@@ -3540,6 +3768,8 @@
           {
             "value": "domesticFType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket"
             ]
@@ -3549,6 +3779,8 @@
           {
             "value": "Type F Schuko",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket",
               "cee-7-4-plug"
@@ -3559,6 +3791,8 @@
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3569,6 +3803,8 @@
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3579,6 +3815,8 @@
           {
             "value": "sCEE-7-7",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3589,6 +3827,8 @@
           {
             "value": "sCEE-7-7",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3599,6 +3839,8 @@
           {
             "value": "prise_type_ef",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3610,6 +3852,8 @@
           {
             "value": "50",
             "match": "broader",
+            "inbound": "component",
+            "outbound": "conditional",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3620,6 +3864,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3630,6 +3876,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3640,6 +3888,8 @@
           {
             "value": "9",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-3-socket"
             ]
@@ -3647,6 +3897,8 @@
           {
             "value": "10",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "never",
             "variants": [
               "cee-7-3-socket"
             ],
@@ -3929,6 +4181,8 @@
           {
             "value": "DOMESTIC_E",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket",
               "cee-7-6-plug"
@@ -3939,6 +4193,8 @@
           {
             "value": "DOMESTIC_E",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket",
               "cee-7-6-plug"
@@ -3949,6 +4205,8 @@
           {
             "value": "DOMESTIC_E",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket",
               "cee-7-6-plug"
@@ -3959,6 +4217,8 @@
           {
             "value": "23",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -3968,6 +4228,8 @@
           {
             "value": "socket:typee",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -3977,6 +4239,8 @@
           {
             "value": "domesticE",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -3986,6 +4250,8 @@
           {
             "value": "domesticEType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -3995,6 +4261,8 @@
           {
             "value": "Type E French Standard",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -4004,6 +4272,8 @@
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4014,6 +4284,8 @@
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4024,6 +4296,8 @@
           {
             "value": "sCEE-7-7",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4034,6 +4308,8 @@
           {
             "value": "sCEE-7-7",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4044,6 +4320,8 @@
           {
             "value": "prise_type_ef",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4056,6 +4334,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4066,6 +4346,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4076,6 +4358,8 @@
           {
             "value": "8",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "cee-7-5-socket"
             ]
@@ -4083,6 +4367,8 @@
           {
             "value": "10",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "never",
             "variants": [
               "cee-7-5-socket"
             ],
@@ -4509,19 +4795,25 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_L",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_L",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_L",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -4529,6 +4821,8 @@
           {
             "value": "socket:typeL",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4541,6 +4835,8 @@
           {
             "value": "domesticL",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4552,6 +4848,8 @@
           {
             "value": "domesticLType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4564,6 +4862,8 @@
           {
             "value": "21",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4575,6 +4875,8 @@
           {
             "value": "21",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4586,6 +4888,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4598,6 +4902,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4613,6 +4919,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4625,6 +4933,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4637,6 +4947,8 @@
           {
             "value": "22",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10a-socket",
               "16a-socket",
@@ -4950,38 +5262,50 @@
         "ocpi-2.1.1": [
           {
             "value": "CHADEMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "CHADEMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "CHADEMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Open Charge Map 1044 (ChaoJi / CHAdeMO 3.x) is a different connector and is not mapped here."
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:chademo",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "chademo",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
           }
         ],
@@ -4989,19 +5313,25 @@
           {
             "value": "chademo",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
           }
         ],
         "oicp-2.3": [
           {
             "value": "CHAdeMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "emip-0.7.4": [
           {
             "value": "2",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -5010,6 +5340,8 @@
           {
             "value": "22",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -5018,6 +5350,8 @@
           {
             "value": "24",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -5028,6 +5362,8 @@
           {
             "value": "2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -5037,6 +5373,8 @@
           {
             "value": "cG105",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -5046,6 +5384,8 @@
           {
             "value": "cG105",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -5054,37 +5394,49 @@
         "irve-2.3.0": [
           {
             "value": "prise_type_chademo",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "afdc": [
           {
             "value": "CHADEMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "nobil": [
           {
             "value": "30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_CHADEMO",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "Chademo",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "29",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -5438,25 +5790,33 @@
         "ocpi-2.2.1": [
           {
             "value": "CHAOJI",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "CHAOJI",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "1044",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:chaoji",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -5466,13 +5826,17 @@
           {
             "value": "38",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Labelled 1600 V."
           }
         ],
         "emip-0.7.4-footprint": [
           {
             "value": "32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [],
@@ -5480,6 +5844,8 @@
           {
             "value": "cChaoJi",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -5493,7 +5859,9 @@
         "here": [
           {
             "value": "56",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -5750,19 +6118,25 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_K",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_K",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_K",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -5770,6 +6144,8 @@
           {
             "value": "socket:typek",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -5779,6 +6155,8 @@
           {
             "value": "domesticK",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -5788,6 +6166,8 @@
           {
             "value": "domesticKType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -5798,6 +6178,8 @@
           {
             "value": "20",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -5807,6 +6189,8 @@
           {
             "value": "20",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -5816,6 +6200,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "earthed-socket"
             ],
@@ -5826,6 +6212,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "earthed-socket"
             ],
@@ -5839,6 +6227,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "earthed-socket"
             ],
@@ -5849,6 +6239,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "earthed-socket"
             ],
@@ -5859,6 +6251,8 @@
           {
             "value": "20",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-socket"
             ]
@@ -6114,6 +6508,8 @@
           {
             "value": "DOMESTIC_C",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
           }
         ],
@@ -6121,6 +6517,8 @@
           {
             "value": "DOMESTIC_C",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
           }
         ],
@@ -6128,19 +6526,25 @@
           {
             "value": "DOMESTIC_C",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "OCPI describes DOMESTIC_C as type C, CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
           }
         ],
         "openchargemap": [
           {
             "value": "13",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:typec",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "The OSM key tags type C socket-outlets, which accept the Europlug; this family defines the plug only."
           }
         ],
@@ -6148,6 +6552,8 @@
           {
             "value": "domesticC",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
           }
         ],
@@ -6155,6 +6561,8 @@
           {
             "value": "domesticCType",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
           }
         ],
@@ -6163,6 +6571,8 @@
           {
             "value": "31",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
           }
         ],
@@ -6178,6 +6588,8 @@
           {
             "value": "49",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "HERE names CEE 7/17; the Europlug is CEE 7/16, the other type C plug."
           }
         ]
@@ -6504,14 +6916,67 @@
         }
       ],
       "mappings": {
-        "ocpi-2.1.1": [],
-        "ocpi-2.2.1": [],
-        "ocpi-2.3.0": [],
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "ocpi-2.2.1": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "ocpi-2.3.0": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "openchargemap": [],
         "openstreetmap": [
           {
             "value": "socket:gb1002",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket"
@@ -6519,15 +6984,85 @@
             "note": "The key does not separate the current ratings."
           }
         ],
-        "datex2-3": [],
-        "datex2-afir-3.7": [],
+        "datex2-3": [
+          {
+            "value": "domesticI",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticIType",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "oicp-2.3": [],
-        "emip-0.7.4": [],
-        "emip-0.7.4-footprint": [],
+        "emip-0.7.4": [
+          {
+            "value": "34",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "28",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "CN"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "ocpp-2.0.1": [
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket"
@@ -6539,6 +7074,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket"
@@ -6553,6 +7090,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket"
@@ -6564,6 +7103,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "16a-socket"
@@ -6575,6 +7116,8 @@
           {
             "value": "14",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "note": "Deprecated by HERE."
           }
         ]
@@ -6598,8 +7141,7 @@
           "The unearthed two-pin plugs of GB 1002 are not modelled.",
           "Everything rests on a single secondary source; the national standards were not reviewed.",
           "Frequency is not stated for the configuration.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail.",
-          "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
+          "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
       }
     },
@@ -7018,19 +7560,25 @@
         "ocpi-2.2.1": [
           {
             "value": "GBT_AC",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "GBT_AC",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "1038",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -7038,6 +7586,8 @@
           {
             "value": "1039",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ],
@@ -7048,6 +7598,8 @@
           {
             "value": "socket:gb_ac",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "The OSM key does not distinguish a socket-outlet from an attached cable."
           }
         ],
@@ -7058,13 +7610,17 @@
           {
             "value": "42",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "note": "Single-phase only."
           }
         ],
         "emip-0.7.4-footprint": [
           {
             "value": "36",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [],
@@ -7076,19 +7632,25 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "One value for all GB/T connectors, AC and DC."
           }
         ],
         "tomtom": [
           {
             "value": "GBT20234Part2",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "52",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -7398,25 +7960,33 @@
         "ocpi-2.2.1": [
           {
             "value": "GBT_DC",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "GBT_DC",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "1040",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:gb_dc",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -7426,6 +7996,8 @@
           {
             "value": "28",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -7435,7 +8007,9 @@
         "emip-0.7.4-footprint": [
           {
             "value": "22",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [],
@@ -7443,6 +8017,8 @@
           {
             "value": "cGBT-DC",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -7455,19 +8031,25 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "One value for all GB/T connectors, AC and DC."
           }
         ],
         "tomtom": [
           {
             "value": "GBT20234Part3",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "53",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -7844,11 +8426,15 @@
           {
             "value": "35",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 5-pin, any current rating."
           },
           {
             "value": "17",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 35 is the one used by its OCPI importer."
           }
         ],
@@ -7856,6 +8442,8 @@
           {
             "value": "socket:cee_red_125a",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -7867,6 +8455,8 @@
           {
             "value": "IEC 60309 Three Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -7874,6 +8464,8 @@
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -7884,6 +8476,8 @@
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -7894,6 +8488,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -7904,6 +8500,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -7918,6 +8516,8 @@
           {
             "value": "IEC60309AC3PhaseRed",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -8243,35 +8843,47 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_60309_2_single_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_60309_2_single_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_60309_2_single_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "34",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 3-pin, any current rating."
           },
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 34 is the one used by its OCPI importer."
           },
           {
             "value": "16",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map (CEE 3 Pin), any current rating."
           }
         ],
@@ -8279,6 +8891,8 @@
           {
             "value": "socket:cee_blue",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8287,22 +8901,30 @@
         "datex2-3": [
           {
             "value": "iec60309x2single16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee3",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec60309x2single16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee3",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
           }
         ],
@@ -8310,6 +8932,8 @@
           {
             "value": "IEC 60309 Single Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -8317,6 +8941,8 @@
           {
             "value": "5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -8327,6 +8953,8 @@
           {
             "value": "5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -8337,6 +8965,8 @@
           {
             "value": "s309-1P-16A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8346,6 +8976,8 @@
           {
             "value": "s309-1P-16A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8359,13 +8991,17 @@
           {
             "value": "IEC60309AC1PhaseBlue",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
         "here": [
           {
             "value": "35",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -8737,30 +9373,40 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_60309_2_three_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_60309_2_three_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_60309_2_three_16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "35",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 5-pin, any current rating."
           },
           {
             "value": "17",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 35 is the one used by its OCPI importer."
           }
         ],
@@ -8768,6 +9414,8 @@
           {
             "value": "socket:cee_red_16a",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8776,22 +9424,30 @@
         "datex2-3": [
           {
             "value": "iec60309x2three16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec60309x2three16",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
@@ -8799,6 +9455,8 @@
           {
             "value": "IEC 60309 Three Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -8806,6 +9464,8 @@
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -8816,6 +9476,8 @@
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -8826,6 +9488,8 @@
           {
             "value": "s309-3P-16A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8835,6 +9499,8 @@
           {
             "value": "s309-3P-16A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -8848,13 +9514,17 @@
           {
             "value": "IEC60309AC3PhaseRed",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
         "here": [
           {
             "value": "36",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -9165,16 +9835,22 @@
           {
             "value": "34",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 3-pin, any current rating."
           },
           {
             "value": "4",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 34 is the one used by its OCPI importer."
           },
           {
             "value": "16",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map (CEE 3 Pin), any current rating."
           }
         ],
@@ -9185,6 +9861,8 @@
           {
             "value": "IEC 60309 Single Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -9192,6 +9870,8 @@
           {
             "value": "5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -9202,6 +9882,8 @@
           {
             "value": "5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -9212,6 +9894,8 @@
           {
             "value": "s309-1P-32A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -9221,6 +9905,8 @@
           {
             "value": "s309-1P-32A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -9234,6 +9920,8 @@
           {
             "value": "IEC60309AC1PhaseBlue",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -9572,30 +10260,40 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_60309_2_three_32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_60309_2_three_32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_60309_2_three_32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "35",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 5-pin, any current rating."
           },
           {
             "value": "17",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 35 is the one used by its OCPI importer."
           }
         ],
@@ -9603,6 +10301,8 @@
           {
             "value": "socket:cee_red_32a",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -9611,22 +10311,30 @@
         "datex2-3": [
           {
             "value": "iec60309x2three32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec60309x2three32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
@@ -9634,17 +10342,23 @@
           {
             "value": "IEC 60309 Three Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
         "emip-0.7.4": [
           {
             "value": "35",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -9654,11 +10368,15 @@
         "emip-0.7.4-footprint": [
           {
             "value": "29",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -9669,6 +10387,8 @@
           {
             "value": "s309-3P-32A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -9678,6 +10398,8 @@
           {
             "value": "s309-3P-32A",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -9691,6 +10413,8 @@
           {
             "value": "IEC60309AC3PhaseRed",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -10023,6 +10747,8 @@
           {
             "value": "IEC_60309_2_three_64",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           }
         ],
@@ -10030,6 +10756,8 @@
           {
             "value": "IEC_60309_2_three_64",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           }
         ],
@@ -10037,6 +10765,8 @@
           {
             "value": "IEC_60309_2_three_64",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           }
         ],
@@ -10044,11 +10774,15 @@
           {
             "value": "35",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "IEC 60309 5-pin, any current rating."
           },
           {
             "value": "17",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Near-duplicate entry in Open Charge Map; 35 is the one used by its OCPI importer."
           }
         ],
@@ -10056,6 +10790,8 @@
           {
             "value": "socket:cee_red_63a",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -10065,11 +10801,15 @@
           {
             "value": "iec60309x2three64",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
@@ -10077,11 +10817,15 @@
           {
             "value": "iec60309x2three64",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           },
           {
             "value": "cee5",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "CEE 5-pin, 400 V, 16 to 63 A."
           }
         ],
@@ -10089,6 +10833,8 @@
           {
             "value": "IEC 60309 Three Phase",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -10096,11 +10842,15 @@
           {
             "value": "36",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           },
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -10111,11 +10861,15 @@
           {
             "value": "30",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Names the 63 A size (see docs/data-model.md)."
           },
           {
             "value": "6",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -10126,6 +10880,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -10136,6 +10892,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -10150,6 +10908,8 @@
           {
             "value": "IEC60309AC3PhaseRed",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Any current rating."
           }
         ],
@@ -11920,13 +12680,17 @@
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_N",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_N",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -11935,6 +12699,8 @@
           {
             "value": "domesticN",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -11946,6 +12712,8 @@
           {
             "value": "domesticNType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -11958,6 +12726,8 @@
           {
             "value": "40",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -11969,6 +12739,8 @@
           {
             "value": "34",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -11980,6 +12752,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "iec-socket",
               "nbr-10a-socket"
@@ -11989,6 +12763,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "nbr-20a-socket"
             ],
@@ -11999,6 +12775,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "iec-socket",
               "nbr-10a-socket"
@@ -12008,6 +12786,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "nbr-20a-socket"
             ],
@@ -12021,6 +12801,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -12033,6 +12815,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -12045,6 +12829,8 @@
           {
             "value": "57",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "iec-socket",
               "nbr-10a-socket",
@@ -12054,6 +12840,8 @@
           {
             "value": "24",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "iec-socket"
             ],
@@ -12330,7 +13118,9 @@
         "openstreetmap": [
           {
             "value": "socket:type6",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -12667,6 +13457,8 @@
           {
             "value": "IEC_62196_T1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Type 1 at a charging station is a tethered vehicle connector (OCPI ConnectorFormat CABLE)."
           }
         ],
@@ -12674,6 +13466,8 @@
           {
             "value": "IEC_62196_T1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Type 1 at a charging station is a tethered vehicle connector (OCPI ConnectorFormat CABLE)."
           }
         ],
@@ -12681,37 +13475,49 @@
           {
             "value": "IEC_62196_T1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Type 1 at a charging station is a tethered vehicle connector (OCPI ConnectorFormat CABLE)."
           }
         ],
         "openchargemap": [
           {
             "value": "1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:type1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "iec62196T1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec62196T1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [
           {
             "value": "Type 1 Connector (Cable Attached)",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -12721,6 +13527,8 @@
           {
             "value": "7",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -12728,6 +13536,8 @@
           {
             "value": "13",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ],
@@ -12738,6 +13548,8 @@
           {
             "value": "7",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -12747,6 +13559,8 @@
           {
             "value": "cType1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -12756,6 +13570,8 @@
           {
             "value": "cType1",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -12765,36 +13581,48 @@
         "afdc": [
           {
             "value": "J1772",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "nobil": [
           {
             "value": "31",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "60",
             "match": "broader",
+            "inbound": "component",
+            "outbound": "conditional",
             "note": "One value for Type 1 and Type 2."
           }
         ],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_J1772",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "IEC62196Type1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -13265,6 +14093,8 @@
           {
             "value": "IEC_62196_T2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "OCPI encodes socket versus attached cable in the separate ConnectorFormat field (SOCKET or CABLE)."
           }
         ],
@@ -13272,6 +14102,8 @@
           {
             "value": "IEC_62196_T2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "OCPI encodes socket versus attached cable in the separate ConnectorFormat field (SOCKET or CABLE)."
           }
         ],
@@ -13279,6 +14111,8 @@
           {
             "value": "IEC_62196_T2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "OCPI encodes socket versus attached cable in the separate ConnectorFormat field (SOCKET or CABLE)."
           }
         ],
@@ -13286,6 +14120,8 @@
           {
             "value": "25",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13293,6 +14129,8 @@
           {
             "value": "1036",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ],
@@ -13303,6 +14141,8 @@
           {
             "value": "socket:type2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13310,6 +14150,8 @@
           {
             "value": "socket:type2_cable",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13319,11 +14161,15 @@
           {
             "value": "iec62196T2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Socket or attached cable is given by the separate connectorFormat field."
           },
           {
             "value": "teslaConnectorEurope",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13334,11 +14180,15 @@
           {
             "value": "iec62196T2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Socket or attached cable is given by the separate connectorFormat field."
           },
           {
             "value": "teslaConnectorEurope",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13349,6 +14199,8 @@
           {
             "value": "Type 2 Outlet",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13356,6 +14208,8 @@
           {
             "value": "Type 2 Connector (Cable Attached)",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13365,6 +14219,8 @@
           {
             "value": "8",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "socket-outlet"
             ],
@@ -13373,6 +14229,8 @@
           {
             "value": "9",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "socket-outlet"
             ],
@@ -13381,6 +14239,8 @@
           {
             "value": "1",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13389,6 +14249,8 @@
           {
             "value": "11",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13397,6 +14259,8 @@
           {
             "value": "26",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13405,6 +14269,8 @@
           {
             "value": "27",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
@@ -13415,6 +14281,8 @@
           {
             "value": "9",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13422,6 +14290,8 @@
           {
             "value": "11",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13431,6 +14301,8 @@
           {
             "value": "cType2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13438,6 +14310,8 @@
           {
             "value": "sType2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13447,6 +14321,8 @@
           {
             "value": "cType2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13454,6 +14330,8 @@
           {
             "value": "sType2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13463,6 +14341,8 @@
           {
             "value": "prise_type_2",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "An attached cable is given by the separate column cable_t2_attache."
           }
         ],
@@ -13470,29 +14350,39 @@
         "nobil": [
           {
             "value": "32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "50",
             "match": "broader",
+            "inbound": "component",
+            "outbound": "conditional",
             "note": "One value for a Type 2 and a Schuko socket together."
           },
           {
             "value": "60",
             "match": "broader",
+            "inbound": "component",
+            "outbound": "conditional",
             "note": "One value for Type 1 and Type 2."
           }
         ],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_TYPE_2",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "IEC62196Type2Outlet",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13500,6 +14390,8 @@
           {
             "value": "IEC62196Type2CableAttached",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -13507,20 +14399,31 @@
           {
             "value": "Tesla",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "vehicle-connector"
             ],
+            "context": {
+              "regions": [
+                "europe"
+              ]
+            },
             "note": "Regional value: a modified Type 2 carrying DC in Europe, Tesla's own connector in North America."
           }
         ],
         "here": [
           {
             "value": "31",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "54",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "note": "Deprecated by HERE."
           }
         ]
@@ -13738,31 +14641,41 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_62196_T3A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T3A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_62196_T3A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "36",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:type3a",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13771,19 +14684,25 @@
         "datex2-3": [
           {
             "value": "iec62196T3A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec62196T3A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [
           {
             "value": "Type 3 Outlet",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -13794,6 +14713,8 @@
           {
             "value": "12",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13803,6 +14724,8 @@
           {
             "value": "12",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -13812,6 +14735,8 @@
           {
             "value": "sType3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -13822,6 +14747,8 @@
           {
             "value": "sType3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -13836,13 +14763,17 @@
           {
             "value": "IEC62196Type3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Type 3A or 3C."
           }
         ],
         "here": [
           {
             "value": "50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -14117,31 +15048,41 @@
         "ocpi-2.1.1": [
           {
             "value": "IEC_62196_T3C",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "IEC_62196_T3C",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "IEC_62196_T3C",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "26",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:type3c",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -14150,19 +15091,25 @@
         "datex2-3": [
           {
             "value": "iec62196T3C",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "iec62196T3C",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [
           {
             "value": "Type 3 Outlet",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -14173,6 +15120,8 @@
           {
             "value": "10",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "socket-outlet"
             ],
@@ -14181,6 +15130,8 @@
           {
             "value": "17",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "socket-outlet"
             ],
@@ -14191,6 +15142,8 @@
           {
             "value": "10",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket-outlet"
             ]
@@ -14200,6 +15153,8 @@
           {
             "value": "sType3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -14210,6 +15165,8 @@
           {
             "value": "sType3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket-outlet"
             ],
@@ -14224,13 +15181,17 @@
           {
             "value": "IEC62196Type3",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "note": "Type 3A or 3C."
           }
         ],
         "here": [
           {
             "value": "32",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -14540,20 +15501,141 @@
         }
       ],
       "mappings": {
-        "ocpi-2.1.1": [],
-        "ocpi-2.2.1": [],
-        "ocpi-2.3.0": [],
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "ocpi-2.2.1": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "ocpi-2.3.0": [
+          {
+            "value": "DOMESTIC_I",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3": [],
-        "datex2-afir-3.7": [],
+        "datex2-3": [
+          {
+            "value": "domesticI",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticIType",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "oicp-2.3": [],
-        "emip-0.7.4": [],
-        "emip-0.7.4-footprint": [],
+        "emip-0.7.4": [
+          {
+            "value": "34",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "28",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "10a-plug",
+              "10a-socket"
+            ],
+            "context": {
+              "countries": [
+                "AR"
+              ]
+            },
+            "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+          }
+        ],
         "ocpp-2.0.1": [
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket"
             ],
@@ -14562,6 +15644,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "20a-socket"
             ],
@@ -14572,6 +15656,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket"
             ],
@@ -14580,6 +15666,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "20a-socket"
             ],
@@ -14593,6 +15681,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket",
               "20a-socket"
@@ -14604,6 +15694,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10a-socket"
             ],
@@ -14614,6 +15706,8 @@
           {
             "value": "15",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "note": "Deprecated by HERE."
           }
         ]
@@ -14637,8 +15731,7 @@
           "The unearthed plug of IRAM 2063 is not modelled.",
           "Everything rests on a single secondary source; the national standards were not reviewed.",
           "Frequency is not stated for the configuration.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail.",
-          "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
+          "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
       }
     },
@@ -14901,7 +15994,9 @@
         "openstreetmap": [
           {
             "value": "socket:type7",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -14914,6 +16009,8 @@
           {
             "value": "cLECCS",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -15203,20 +16300,220 @@
         }
       ],
       "mappings": {
-        "ocpi-2.1.1": [],
-        "ocpi-2.2.1": [],
-        "ocpi-2.3.0": [],
+        "ocpi-2.1.1": [
+          {
+            "value": "DOMESTIC_A",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "DOMESTIC_B",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
+        "ocpi-2.2.1": [
+          {
+            "value": "DOMESTIC_A",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "DOMESTIC_B",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
+        "ocpi-2.3.0": [
+          {
+            "value": "DOMESTIC_A",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "DOMESTIC_B",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3": [],
-        "datex2-afir-3.7": [],
+        "datex2-3": [
+          {
+            "value": "domesticA",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "domesticB",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticAType",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "domesticBType",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
         "oicp-2.3": [],
-        "emip-0.7.4": [],
+        "emip-0.7.4": [
+          {
+            "value": "29",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "2-pin-plug",
+              "2-pin-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type A; its reference here is NEMA 1-15."
+          },
+          {
+            "value": "30",
+            "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "variants": [
+              "earthed-plug",
+              "earthed-socket"
+            ],
+            "context": {
+              "countries": [
+                "JP"
+              ]
+            },
+            "note": "Type B; its reference here is NEMA 5-15."
+          }
+        ],
         "emip-0.7.4-footprint": [],
         "ocpp-2.0.1": [
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "2-pin-socket",
               "earthed-socket"
@@ -15228,6 +16525,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "2-pin-socket",
               "earthed-socket"
@@ -15242,6 +16541,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "2-pin-socket",
               "earthed-socket"
@@ -15253,6 +16554,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "2-pin-socket",
               "earthed-socket"
@@ -15280,8 +16583,7 @@
           "Everything rests on a single secondary source; JIS C 8303 was not reviewed.",
           "Mating with NEMA parts is not recorded: the housing dimensions differ and no reviewed source confirms the fit.",
           "The 200 V and 20 A Japanese configurations are not modelled.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail.",
-          "The type A and type B values of OCPI, DATEX II and eMIP are not mapped here: they identify NEMA 1-15 and NEMA 5-15, and a value that identifies one family is not listed by another."
+          "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
       }
     },
@@ -15420,6 +16722,8 @@
           {
             "value": "MCS",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Added in OCPI 2.3.0; OCPI 2.2.1 has no MCS value."
           }
         ],
@@ -15427,7 +16731,9 @@
         "openstreetmap": [
           {
             "value": "socket:mcs",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -15435,6 +16741,8 @@
           {
             "value": "mcs",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "note": "Only in the AfirEnergyInfrastructure namespace."
           }
         ],
@@ -15446,6 +16754,8 @@
           {
             "value": "cMCS",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -15455,26 +16765,34 @@
         "afdc": [
           {
             "value": "J3271",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "nobil": [
           {
             "value": "87",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "google-places": [],
         "tomtom": [
           {
             "value": "MCS",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "here": [
           {
             "value": "67",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -15685,19 +17003,25 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_A",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -15705,6 +17029,8 @@
           {
             "value": "socket:nema_1_15",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ]
@@ -15714,6 +17040,8 @@
           {
             "value": "domesticA",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ]
@@ -15723,6 +17051,8 @@
           {
             "value": "domesticAType",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ]
@@ -15733,6 +17063,8 @@
           {
             "value": "29",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ]
@@ -15742,6 +17074,8 @@
           {
             "value": "23",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ],
@@ -15752,6 +17086,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "1-15r-receptacle"
             ],
@@ -15762,6 +17098,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "1-15r-receptacle"
             ],
@@ -15775,6 +17113,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "1-15r-receptacle"
             ],
@@ -15785,6 +17125,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "1-15r-receptacle"
             ],
@@ -15795,6 +17137,8 @@
           {
             "value": "48",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "1-15r-receptacle"
             ]
@@ -15985,13 +17329,17 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_10_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_10_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -16003,6 +17351,8 @@
           {
             "value": "48",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "10-30r-receptacle"
             ],
@@ -16011,6 +17361,8 @@
           {
             "value": "49",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "10-30r-receptacle"
             ],
@@ -16021,6 +17373,8 @@
           {
             "value": "40",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10-30r-receptacle"
             ]
@@ -16030,6 +17384,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-30r-receptacle"
             ],
@@ -16040,6 +17396,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-30r-receptacle"
             ],
@@ -16053,6 +17411,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-30r-receptacle"
             ],
@@ -16064,6 +17424,8 @@
           {
             "value": "60",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10-30r-receptacle"
             ]
@@ -16261,13 +17623,17 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_10_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_10_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -16279,6 +17645,8 @@
           {
             "value": "50",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "10-50r-receptacle"
             ],
@@ -16287,6 +17655,8 @@
           {
             "value": "51",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "10-50r-receptacle"
             ],
@@ -16297,6 +17667,8 @@
           {
             "value": "41",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10-50r-receptacle"
             ]
@@ -16306,6 +17678,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-50r-receptacle"
             ],
@@ -16316,6 +17690,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-50r-receptacle"
             ],
@@ -16329,6 +17705,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "10-50r-receptacle"
             ],
@@ -16340,6 +17718,8 @@
           {
             "value": "61",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "10-50r-receptacle"
             ]
@@ -16544,19 +17924,25 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_14_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_14_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "10",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-30r-receptacle"
             ]
@@ -16566,6 +17952,8 @@
           {
             "value": "socket:nema_14_30",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-30r-receptacle"
             ]
@@ -16578,6 +17966,8 @@
           {
             "value": "52",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "14-30r-receptacle"
             ],
@@ -16586,6 +17976,8 @@
           {
             "value": "53",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "14-30r-receptacle"
             ],
@@ -16596,6 +17988,8 @@
           {
             "value": "42",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-30r-receptacle"
             ]
@@ -16605,6 +17999,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-30r-receptacle"
             ],
@@ -16615,6 +18011,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-30r-receptacle"
             ],
@@ -16628,6 +18026,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-30r-receptacle"
             ],
@@ -16639,6 +18039,8 @@
           {
             "value": "62",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-30r-receptacle"
             ]
@@ -16848,19 +18250,25 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_14_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_14_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "11",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-50r-receptacle"
             ]
@@ -16870,6 +18278,8 @@
           {
             "value": "socket:nema_14_50",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-50r-receptacle"
             ]
@@ -16882,6 +18292,8 @@
           {
             "value": "54",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "14-50r-receptacle"
             ],
@@ -16890,6 +18302,8 @@
           {
             "value": "55",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "14-50r-receptacle"
             ],
@@ -16900,6 +18314,8 @@
           {
             "value": "43",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-50r-receptacle"
             ]
@@ -16909,6 +18325,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-50r-receptacle"
             ],
@@ -16919,6 +18337,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-50r-receptacle"
             ],
@@ -16930,6 +18350,8 @@
           {
             "value": "NEMA1450",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-50r-receptacle"
             ]
@@ -16940,6 +18362,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "14-50r-receptacle"
             ],
@@ -16951,6 +18375,8 @@
           {
             "value": "51",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "14-50r-receptacle"
             ]
@@ -17211,25 +18637,33 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_B",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_B",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_B",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "default",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "22",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17239,6 +18673,8 @@
           {
             "value": "socket:nema_5_15",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17248,6 +18684,8 @@
           {
             "value": "domesticB",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17257,6 +18695,8 @@
           {
             "value": "domesticBType",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17267,6 +18707,8 @@
           {
             "value": "30",
             "match": "exact",
+            "inbound": "default",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17277,6 +18719,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-15r-receptacle"
             ],
@@ -17287,6 +18731,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-15r-receptacle"
             ],
@@ -17298,6 +18744,8 @@
           {
             "value": "NEMA515",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17308,6 +18756,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-15r-receptacle"
             ],
@@ -17318,6 +18768,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-15r-receptacle"
             ],
@@ -17328,6 +18780,8 @@
           {
             "value": "5",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-15r-receptacle"
             ]
@@ -17532,19 +18986,25 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_5_20",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_5_20",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "9",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17554,6 +19014,8 @@
           {
             "value": "socket:nema_5_20",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17565,6 +19027,8 @@
           {
             "value": "NEMA 5-20",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17574,6 +19038,8 @@
           {
             "value": "43",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17583,6 +19049,8 @@
           {
             "value": "37",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17592,6 +19060,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-20r-receptacle"
             ],
@@ -17602,6 +19072,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-20r-receptacle"
             ],
@@ -17613,6 +19085,8 @@
           {
             "value": "NEMA520",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17623,6 +19097,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "5-20r-receptacle"
             ],
@@ -17634,6 +19110,8 @@
           {
             "value": "6",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "5-20r-receptacle"
             ]
@@ -17833,6 +19311,8 @@
           {
             "value": "15",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-15r-receptacle"
             ]
@@ -17848,6 +19328,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-15r-receptacle"
             ],
@@ -17858,6 +19340,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-15r-receptacle"
             ],
@@ -17871,6 +19355,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-15r-receptacle"
             ],
@@ -18079,6 +19565,8 @@
           {
             "value": "14",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-20r-receptacle"
             ]
@@ -18094,6 +19582,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-20r-receptacle"
             ],
@@ -18104,6 +19594,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-20r-receptacle"
             ],
@@ -18117,6 +19609,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-20r-receptacle"
             ],
@@ -18311,13 +19805,17 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_6_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_6_30",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -18329,6 +19827,8 @@
           {
             "value": "44",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "6-30r-receptacle"
             ],
@@ -18337,6 +19837,8 @@
           {
             "value": "45",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "6-30r-receptacle"
             ],
@@ -18347,6 +19849,8 @@
           {
             "value": "38",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-30r-receptacle"
             ]
@@ -18356,6 +19860,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-30r-receptacle"
             ],
@@ -18366,6 +19872,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-30r-receptacle"
             ],
@@ -18379,6 +19887,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-30r-receptacle"
             ],
@@ -18390,6 +19900,8 @@
           {
             "value": "59",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-30r-receptacle"
             ]
@@ -18581,13 +20093,17 @@
         "ocpi-2.2.1": [
           {
             "value": "NEMA_6_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "NEMA_6_50",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -18599,6 +20115,8 @@
           {
             "value": "46",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "6-50r-receptacle"
             ],
@@ -18607,6 +20125,8 @@
           {
             "value": "47",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "variants": [
               "6-50r-receptacle"
             ],
@@ -18617,6 +20137,8 @@
           {
             "value": "39",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-50r-receptacle"
             ]
@@ -18626,6 +20148,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-50r-receptacle"
             ],
@@ -18636,6 +20160,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-50r-receptacle"
             ],
@@ -18649,6 +20175,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "6-50r-receptacle"
             ],
@@ -18660,6 +20188,8 @@
           {
             "value": "55",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "6-50r-receptacle"
             ]
@@ -18872,6 +20402,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l14-30r-receptacle"
             ],
@@ -18882,6 +20414,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l14-30r-receptacle"
             ],
@@ -19088,6 +20622,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l5-30r-receptacle"
             ],
@@ -19098,6 +20634,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l5-30r-receptacle"
             ],
@@ -19304,6 +20842,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l6-30r-receptacle"
             ],
@@ -19314,6 +20854,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "l6-30r-receptacle"
             ],
@@ -19514,6 +21056,8 @@
           {
             "value": "1042",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "tt-30r-receptacle"
             ]
@@ -19523,6 +21067,8 @@
           {
             "value": "socket:nema_TT_30",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "tt-30r-receptacle"
             ]
@@ -19537,6 +21083,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "tt-30r-receptacle"
             ],
@@ -19547,6 +21095,8 @@
           {
             "value": "Other1PhOver16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "tt-30r-receptacle"
             ],
@@ -19560,6 +21110,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "tt-30r-receptacle"
             ],
@@ -19843,32 +21395,42 @@
         "ocpi-2.2.1": [
           {
             "value": "PANTOGRAPH_BOTTOM_UP",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "PANTOGRAPH_BOTTOM_UP",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
         "openstreetmap": [
           {
             "value": "socket:j3105-2",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "pantographBottomUp",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "pantographBottomUp",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [],
@@ -19876,19 +21438,25 @@
           {
             "value": "56",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "note": "Labelled 500 V."
           }
         ],
         "emip-0.7.4-footprint": [
           {
             "value": "44",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [
           {
             "value": "Pan",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "infrastructure-side"
             ],
@@ -19899,6 +21467,8 @@
           {
             "value": "Pan",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "infrastructure-side"
             ],
@@ -19913,7 +21483,9 @@
         "here": [
           {
             "value": "63",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -20203,32 +21775,42 @@
         "ocpi-2.2.1": [
           {
             "value": "PANTOGRAPH_TOP_DOWN",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "PANTOGRAPH_TOP_DOWN",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
         "openstreetmap": [
           {
             "value": "socket:j3105-1",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "pantographTopDown",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "pantographTopDown",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [],
@@ -20236,19 +21818,25 @@
           {
             "value": "57",
             "match": "narrower",
+            "inbound": "identity",
+            "outbound": "conditional",
             "note": "Labelled 500 V."
           }
         ],
         "emip-0.7.4-footprint": [
           {
             "value": "45",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpp-2.0.1": [
           {
             "value": "Pan",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "infrastructure-side"
             ],
@@ -20259,6 +21847,8 @@
           {
             "value": "OppCharge",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "infrastructure-side"
             ]
@@ -20266,6 +21856,8 @@
           {
             "value": "Pan",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "infrastructure-side"
             ],
@@ -20280,7 +21872,9 @@
         "here": [
           {
             "value": "64",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -20495,6 +22089,8 @@
           {
             "value": "5",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "large-paddle",
               "large-paddle-inlet"
@@ -20503,6 +22099,8 @@
           {
             "value": "6",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "small-paddle",
               "small-paddle-inlet"
@@ -20512,7 +22110,9 @@
         "openstreetmap": [
           {
             "value": "socket:magne_charge",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [],
@@ -20521,6 +22121,8 @@
           {
             "value": "Large Paddle Inductive",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "large-paddle",
               "large-paddle-inlet"
@@ -20529,6 +22131,8 @@
           {
             "value": "Small Paddle Inductive",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "small-paddle",
               "small-paddle-inlet"
@@ -20548,6 +22152,8 @@
           {
             "value": "4",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "large-paddle",
               "large-paddle-inlet"
@@ -20557,6 +22163,8 @@
           {
             "value": "3",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "small-paddle",
               "small-paddle-inlet"
@@ -20847,6 +22455,8 @@
           {
             "value": "TESLA_S",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it."
           }
         ],
@@ -20854,41 +22464,55 @@
           {
             "value": "TESLA_S",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Same physical interface before standardisation; TESLA_S denotes the CAN-based Tesla protocol variant."
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "SAE_J3400",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "TESLA_S",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Mechanically compatible, but uses CAN bus instead of power line communication."
           }
         ],
         "openchargemap": [
           {
             "value": "27",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:nacs",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "teslaS",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
           },
           {
             "value": "teslaConnectorAmerica",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Defined only as the Tesla connector used in America."
           }
         ],
@@ -20896,11 +22520,15 @@
           {
             "value": "teslaS",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
           },
           {
             "value": "teslaConnectorAmerica",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "Defined only as the Tesla connector used in America."
           }
         ],
@@ -20912,6 +22540,8 @@
           {
             "value": "cNACS",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -20921,31 +22551,46 @@
         "afdc": [
           {
             "value": "TESLA",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "nobil": [],
         "google-places": [
           {
             "value": "EV_CONNECTOR_TYPE_NACS",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "tomtom": [
           {
             "value": "Tesla",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
+            "context": {
+              "regions": [
+                "north_america"
+              ]
+            },
             "note": "Regional value: Tesla's own connector in North America, a modified Type 2 in Europe."
           }
         ],
         "here": [
           {
             "value": "43",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           },
           {
             "value": "68",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "note": "TESLA_S: Tesla vehicles only, listed apart from the J3400 value 43."
           }
         ]
@@ -21148,19 +22793,25 @@
         "ocpi-2.1.1": [
           {
             "value": "DOMESTIC_H",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "DOMESTIC_H",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "DOMESTIC_H",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [],
@@ -21169,6 +22820,8 @@
           {
             "value": "domesticH",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "si-32-socket"
             ]
@@ -21178,6 +22831,8 @@
           {
             "value": "domesticHType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "si-32-socket"
             ]
@@ -21188,6 +22843,8 @@
           {
             "value": "33",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "si-32-socket"
             ]
@@ -21198,6 +22855,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "si-32-socket"
             ],
@@ -21208,6 +22867,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "si-32-socket"
             ],
@@ -21221,6 +22882,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "si-32-socket"
             ],
@@ -21231,6 +22894,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "si-32-socket"
             ],
@@ -21241,6 +22906,8 @@
           {
             "value": "12",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "si-32-socket"
             ]
@@ -21627,6 +23294,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t12-plug",
               "t13-socket"
@@ -21635,6 +23304,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21645,6 +23316,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t12-plug",
               "t13-socket"
@@ -21653,6 +23326,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21663,6 +23338,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t12-plug",
               "t13-socket"
@@ -21671,6 +23348,8 @@
           {
             "value": "DOMESTIC_J",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21681,6 +23360,8 @@
           {
             "value": "1037",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21690,6 +23371,8 @@
           {
             "value": "socket:sev1011_t13",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21697,6 +23380,8 @@
           {
             "value": "socket:sev1011_t23",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t23-socket"
             ]
@@ -21706,6 +23391,8 @@
           {
             "value": "domesticJ",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21713,6 +23400,8 @@
           {
             "value": "domesticJ",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21723,6 +23412,8 @@
           {
             "value": "domesticJType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21730,6 +23421,8 @@
           {
             "value": "domesticJType",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21740,6 +23433,8 @@
           {
             "value": "Type J Swiss Standard",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21747,6 +23442,8 @@
           {
             "value": "Type J Swiss Standard",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21757,6 +23454,8 @@
           {
             "value": "19",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21764,6 +23463,8 @@
           {
             "value": "19",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21774,6 +23475,8 @@
           {
             "value": "19",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket"
             ]
@@ -21781,6 +23484,8 @@
           {
             "value": "19",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "t23-socket"
             ],
@@ -21791,6 +23496,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t13-socket",
               "t23-socket"
@@ -21802,6 +23509,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t13-socket",
               "t23-socket"
@@ -21816,6 +23525,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t13-socket",
               "t23-socket"
@@ -21827,6 +23538,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t13-socket",
               "t23-socket"
@@ -21838,6 +23551,8 @@
           {
             "value": "42",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t13-socket",
               "t23-socket"
@@ -21846,6 +23561,8 @@
           {
             "value": "16",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "t13-socket"
             ],
@@ -21854,6 +23571,8 @@
           {
             "value": "18",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "t23-socket"
             ],
@@ -22258,6 +23977,8 @@
           {
             "value": "socket:sev1011_t15",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t15-socket"
             ]
@@ -22265,6 +23986,8 @@
           {
             "value": "socket:sev1011_t25",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "t25-socket"
             ]
@@ -22279,6 +24002,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t15-socket",
               "t25-socket"
@@ -22290,6 +24015,8 @@
           {
             "value": "Other3Ph",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "t15-socket",
               "t25-socket"
@@ -22306,6 +24033,8 @@
           {
             "value": "17",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "t15-plug",
               "t15-socket"
@@ -22315,6 +24044,8 @@
           {
             "value": "19",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "t25-plug",
               "t25-socket"
@@ -22440,43 +24171,57 @@
         "ocpi-2.1.1": [
           {
             "value": "TESLA_R",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.2.1": [
           {
             "value": "TESLA_R",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "ocpi-2.3.0": [
           {
             "value": "TESLA_R",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openchargemap": [
           {
             "value": "8",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "openstreetmap": [
           {
             "value": "socket:tesla_roadster",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-3": [
           {
             "value": "teslaR",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "datex2-afir-3.7": [
           {
             "value": "teslaR",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ],
         "oicp-2.3": [],
@@ -22484,6 +24229,8 @@
           {
             "value": "16",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -22493,6 +24240,8 @@
           {
             "value": "16",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "vehicle-connector"
             ]
@@ -22508,7 +24257,9 @@
         "here": [
           {
             "value": "65",
-            "match": "exact"
+            "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct"
           }
         ]
       },
@@ -22819,6 +24570,8 @@
           {
             "value": "DOMESTIC_O",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-plug",
               "socket"
@@ -22827,6 +24580,8 @@
           {
             "value": "DOMESTIC_O",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "class-ii-plug"
             ],
@@ -22837,6 +24592,8 @@
           {
             "value": "DOMESTIC_O",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "earthed-plug",
               "socket"
@@ -22845,6 +24602,8 @@
           {
             "value": "DOMESTIC_O",
             "match": "partial",
+            "inbound": "candidate",
+            "outbound": "conditional",
             "variants": [
               "class-ii-plug"
             ],
@@ -22857,6 +24616,8 @@
           {
             "value": "domesticO",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -22866,6 +24627,8 @@
           {
             "value": "domesticOType",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -22876,6 +24639,8 @@
           {
             "value": "41",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -22885,6 +24650,8 @@
           {
             "value": "35",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -22894,6 +24661,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -22904,6 +24673,8 @@
           {
             "value": "Other1PhMax16A",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -22917,6 +24688,8 @@
           {
             "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -22927,6 +24700,8 @@
           {
             "value": "StandardHouseholdCountrySpecific",
             "match": "broader",
+            "inbound": "candidate",
+            "outbound": "lossy",
             "variants": [
               "socket"
             ],
@@ -22937,6 +24712,8 @@
           {
             "value": "58",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "direct",
             "variants": [
               "socket"
             ]
@@ -22944,6 +24721,8 @@
           {
             "value": "21",
             "match": "exact",
+            "inbound": "identity",
+            "outbound": "never",
             "variants": [
               "socket"
             ],

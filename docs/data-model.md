@@ -106,7 +106,7 @@ A `kind: icon` file must live under `icons/`; any other kind under `connectors/<
 
 `mappings` has one list per external system. An empty list means the system has no equivalent value.
 Each entry gives the external `value`, a `match` (`exact`, `broader`, `narrower`, `partial`), an
-optional `variants` restriction and a `note`. Allowed values live in `mappings/<system>.json`:
+optional `variants` restriction, an optional `context` and a `note`. Allowed values live in `mappings/<system>.json`:
 
 | System                 | Vocabulary                                                         | Unknown values                                       |
 | ---------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
@@ -140,27 +140,78 @@ only have 16, 32, 63 and 125 A sizes, so these values are aliases of `iec-60309-
 mapped as `exact` with a note. When importing, read the rating as 63 A; when exporting, write the
 external value unchanged. `tests/coverage.test.ts` checks both directions.
 
-Converting in the two directions does not follow the same rule:
+### Reading and writing external values
 
-| `match`    | Reading an external value                                                    | Writing an external value                                   |
-| ---------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
-| `exact`    | identifies the family, or the listed variants                                | use it                                                      |
-| `narrower` | identifies the family; the value also says more (see `note`), do not drop it | only if the restriction in `note` is true for the connector |
-| `broader`  | never identifies the family, even when only one family lists the value       | allowed, but information is lost                            |
-| `partial`  | never identifies the family                                                  | only after reading `note`, and when nothing better exists   |
+`match` describes the relation; reading a value and writing one follow different rules. The JSON export
+states both on every mapping, derived by `src/lib/mappings.ts` from `match`, `context` and the vocabulary:
 
-So an importer collects every family that lists the value, keeps `exact` and `narrower` matches as an
-identity, and keeps the others as candidates only. A value listed by several families is never `exact`
-or `narrower` (`tests/mappings.test.ts` checks it).
+| `inbound`   | Reading the external value                                                                                                 |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `identity`  | identifies the family, or the listed variants (`exact` or `narrower`, and no other family lists the value)                 |
+| `default`   | defined as this family, but other families use it in their own `context`: identifies it only where no such context applies |
+| `component` | the value names several connectors at once (`composite`), and this is one of them                                          |
+| `candidate` | a possible family, never an identification, even when it is the only one                                                   |
+
+| `outbound`    | Writing the external value                                                                       |
+| ------------- | ------------------------------------------------------------------------------------------------ |
+| `direct`      | use it (`exact`)                                                                                 |
+| `lossy`       | allowed, but information is lost (`broader`)                                                     |
+| `conditional` | only if the `note` holds (`narrower`, `partial`), or if every component is present (`composite`) |
+| `never`       | the external system has deprecated the value                                                     |
+
+A `narrower` value also says more than the family (one voltage, one phase count): keep it when reading.
+
+`context` limits an entry to `countries` or `regions`. OCPI defines `DOMESTIC_A` as NEMA 1-15. JIS C 8303 is also a type A connector, so that family
+lists the value as `partial` with `"countries": ["JP"]`. The
+context comes from the scope of the national standard, or from the documentation of the external system.
+
+`readValue(system, value, place)` applies these rules and always returns one of these results:
+
+| Candidates left once the place is known | Result                                                                                         |
+| --------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| none, value absent from the vocabulary  | `unknown_value`                                                                                |
+| none, value listed                      | `unmapped`, with the reason given by the vocabulary                                            |
+| one family, `identity` or `default`     | `identified`                                                                                   |
+| one family, `candidate`                 | `candidates`: not an identification                                                            |
+| several families                        | `candidates`, or `composite` when all of them apply together. No family is chosen or preferred |
+
+| Example                          | Result                                        |
+| -------------------------------- | --------------------------------------------- |
+| OCPI `DOMESTIC_A`, no country    | candidates: NEMA 1-15 (`default`), JIS C 8303 |
+| OCPI `DOMESTIC_A`, country `JP`  | the same two candidates                       |
+| OCPI `DOMESTIC_A`, country `US`  | identified: NEMA 1-15                         |
+| TomTom `Tesla`, region `europe`  | one candidate, Type 2, not identified         |
+| IRVE `prise_type_combo_ccs`      | one candidate, CCS Combo 2, not identified    |
+| IRVE `prise_type_ef`             | candidates: types E and F                     |
+| NOBIL `50`                       | composite: Type 2 and Schuko                  |
+| Google `EV_CONNECTOR_TYPE_TESLA` | unmapped, `ambiguous`                         |
+
+`bun run validate` checks that a value identifies at most one family, and that any other family listing it is
+approximate and has a `context`.
+
+**Compatibility.** `match` keeps its meaning and the new fields are additions. Two things change for a reader of
+the JSON: type A, B and I values are again listed by the Japanese, Chinese and Argentine families, so a value
+can lead to more families than before; and combined or deprecated values must not be written as plain `broader` or
+`exact` ones. A reader that keeps only `exact` and `narrower` gets the same families as before.
+
+### Values without a family
+
+In `mappings/<system>.json`, a listed value that no family lists has `unmapped`, with a `note` and a `reason`:
+
+| `reason`        | Meaning                                                           |
+| --------------- | ----------------------------------------------------------------- |
+| `sentinel`      | unknown, other or unspecified                                     |
+| `not_connector` | not an electrical connector: battery swapping, wireless, hydrogen |
+| `ambiguous`     | does not say which connector it is: OCPP `cTesla`, NOBIL 40       |
+| `no_family`     | a connector that OpenPlugDB does not describe                     |
+
+Do not force a match to remove one of these. `deprecated` and `composite` mark the other special values.
+Catch-all values (`Other1PhMax16A`, wall outlet, household socket) are mapped as `broader`.
 
 eMIP has two numberings that must not be mixed. `ConnectorTypeValue` (static data) often adds a phase
 count or a voltage to the connector, hence its `narrower` matches. `ConnectorTypeFootprint` (charge
 detail records) names the physical interface only, which is what a family and its variants describe;
 phases and voltages are in `electricalProfiles`.
-
-Values that do not name one connector are left unmapped: OCPP `cTesla`, NOBIL 40 and Google `EV_CONNECTOR_TYPE_TESLA`
-do not say which connector they are. Catch-all values (`Other1PhMax16A`, wall outlet, household socket) are mapped as
-`broader`.
 
 OpenConditions has no list of its own here: it reuses the OCPI connector types, so use `ocpi-2.3.0`.
 

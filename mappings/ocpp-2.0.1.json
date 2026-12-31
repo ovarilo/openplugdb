@@ -21,7 +21,11 @@
       "value": "cG105"
     },
     {
-      "value": "cTesla"
+      "value": "cTesla",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      }
     },
     {
       "value": "cType1"
@@ -66,16 +70,32 @@
       "value": "Pan"
     },
     {
-      "value": "wInductive"
+      "value": "wInductive",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Wireless power transfer: there is no coupler to describe."
+      }
     },
     {
-      "value": "wResonant"
+      "value": "wResonant",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Wireless power transfer: there is no coupler to describe."
+      }
     },
     {
-      "value": "Undetermined"
+      "value": "Undetermined",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
-      "value": "Unknown"
+      "value": "Unknown",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     }
   ]
 }

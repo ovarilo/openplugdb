@@ -57,7 +57,28 @@
         "required": ["value"],
         "properties": {
           "value": { "type": "string", "minLength": 1 },
-          "label": { "type": "string" }
+          "label": { "type": "string" },
+          "deprecated": {
+            "const": true,
+            "description": "The external system has deprecated the value: read it, never write it."
+          },
+          "composite": {
+            "const": true,
+            "description": "The value names several connectors at once: every family listing it is a component."
+          },
+          "unmapped": {
+            "type": "object",
+            "description": "Why no family lists the value on purpose. Required when no family lists it, forbidden otherwise.",
+            "additionalProperties": false,
+            "required": ["reason", "note"],
+            "properties": {
+              "reason": {
+                "enum": ["sentinel", "not_connector", "ambiguous", "no_family"],
+                "description": "sentinel: unknown, other or unspecified; not_connector: not an electrical connector; ambiguous: does not say which connector; no_family: a connector OpenPlugDB does not describe."
+              },
+              "note": { "type": "string", "minLength": 1 }
+            }
+          }
         }
       }
     }

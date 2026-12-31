@@ -1,10 +1,13 @@
 import { matingIndex, variantKey, type Dataset } from './dataset.ts';
-import type {
-  ConnectorFamily,
-  ElectricalProfile,
-  MappingSystem,
-  Quantity,
-  Variant,
+import { mappingIndex, type DirectedMapping, type IndexedSystem } from './mappings.ts';
+import {
+  MAPPING_SYSTEMS,
+  type ConnectorFamily,
+  type ElectricalProfile,
+  type MappingSystem,
+  type Quantity,
+  type Variant,
+  type VariantRef,
 } from './model.ts';
 
 export interface ExportMeta {
@@ -19,12 +22,40 @@ export const UNKNOWN = 'unknown';
 /** Separator for multiple values inside one CSV cell. */
 export const MULTI = '|';
 
+export type ExportedFamily = Omit<ConnectorFamily, '$schema' | 'variants' | 'mappings'> & {
+  variants: (Variant & { matedBy: VariantRef[] })[];
+  mappings: Record<MappingSystem, DirectedMapping[]>;
+};
+
+/** Mapping entries of a family with their reading and writing rules. */
+function directedMappings(
+  family: ConnectorFamily,
+  index: IndexedSystem[],
+): Record<MappingSystem, DirectedMapping[]> {
+  const directed = (system: MappingSystem): DirectedMapping[] => {
+    const values = index.find((s) => s.system === system)?.values ?? [];
+    return family.mappings[system].map((entry) => {
+      const value = values.find((v) => v.value === entry.value);
+      // Same order as the entries of the family that hold this value.
+      const position = family.mappings[system]
+        .filter((m) => m.value === entry.value)
+        .indexOf(entry);
+      const own = value!.candidates.filter((c) => c.family === family.id)[position]!;
+      const { family: _family, ...mapping } = own;
+      return { value: entry.value, ...mapping };
+    });
+  };
+  return Object.fromEntries(MAPPING_SYSTEMS.map((s) => [s, directed(s)])) as Record<
+    MappingSystem,
+    DirectedMapping[]
+  >;
+}
+
 /**
- * connectors.json: the source families, sorted by id, without the editor-only
- * `$schema` key, and with the derived reverse matings (`matedBy`).
- * No timestamp, so the same sources always give the same bytes.
+ * The source families, sorted by id, without the editor-only `$schema` key, and with the derived
+ * fields: reverse matings (`matedBy`) and mapping directions (`inbound`, `outbound`).
  */
-export function buildJson(dataset: Dataset, meta: ExportMeta): string {
+export function exportFamilies(dataset: Dataset): ExportedFamily[] {
   const families = dataset.families.map((l) => l.family);
   const declared = new Set(
     families.flatMap((f) =>
@@ -32,22 +63,31 @@ export function buildJson(dataset: Dataset, meta: ExportMeta): string {
     ),
   );
   const matings = matingIndex(families);
+  const index = mappingIndex(dataset);
+  return families.map(({ $schema, ...family }) => ({
+    ...family,
+    variants: family.variants.map((v) => {
+      const self = `${family.id}/${v.id}`;
+      const matedBy = (matings.get(self) ?? []).filter(
+        (r) => !declared.has(`${self}->${variantKey(r)}`),
+      );
+      return { ...v, matedBy };
+    }),
+    mappings: directedMappings({ $schema, ...family }, index),
+  }));
+}
 
+/**
+ * connectors.json: every exported family.
+ * No timestamp, so the same sources always give the same bytes.
+ */
+export function buildJson(dataset: Dataset, meta: ExportMeta): string {
   const out = {
     name: 'OpenPlugDB',
     datasetVersion: meta.version,
     license: DATA_LICENSE,
     schema: SCHEMA_URL,
-    families: families.map(({ $schema: _schema, ...family }) => ({
-      ...family,
-      variants: family.variants.map((v) => {
-        const self = `${family.id}/${v.id}`;
-        const matedBy = (matings.get(self) ?? []).filter(
-          (r) => !declared.has(`${self}->${variantKey(r)}`),
-        );
-        return { ...v, matedBy };
-      }),
-    })),
+    families: exportFamilies(dataset),
   };
   return `${JSON.stringify(out, null, 2)}\n`;
 }

@@ -5,6 +5,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadDataset, ROOT } from '../src/lib/dataset.ts';
 import { vocabularyCoverage } from '../src/lib/coverage.ts';
+import { validateMappings } from '../src/lib/mappings.ts';
 import { compileSchema } from '../src/lib/schema.ts';
 import { checkSvg } from '../src/lib/svg.ts';
 import { DRAWINGS_DIR, ICONS_DIR, validateReferences } from '../src/lib/validate.ts';
@@ -38,6 +39,7 @@ for (const vocabulary of dataset.vocabularies) {
 if (issues.length === 0) {
   issues.push(
     ...validateReferences(dataset, { svgExists: (file) => existsSync(join(SVG_ROOT, file)) }),
+    ...validateMappings(dataset),
   );
 }
 

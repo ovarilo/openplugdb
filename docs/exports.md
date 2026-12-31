@@ -19,8 +19,9 @@ LF line endings.
 }
 ```
 
-Each family is its source file without the editor-only `$schema` key, plus one derived field per
-variant: `matedBy`, the matings declared from the other side. `matesWith` and `matedBy` together give
+Each family is its source file without the editor-only `$schema` key, plus derived fields: `inbound` and
+`outbound` on each mapping (see [data-model.md](data-model.md#reading-and-writing-external-values)), and on
+each variant `matedBy`, the matings declared from the other side. `matesWith` and `matedBy` together give
 the complete, symmetric mating list. `datasetVersion` is the `version` of `package.json`.
 
 ## connectors.csv

@@ -14,7 +14,8 @@ exporter and the site cannot read the data differently.
    visual → source, relation → family, `matesWith` → existing variant (any family), no mating with
    itself, no mating stored in both directions, no profile unused by every variant.
 4. **External mappings**: each value exists in `mappings/<system>.json` (except in an open
-   vocabulary such as OCPI 2.3.0); `variants` restrictions point to existing variants.
+   vocabulary such as OCPI 2.3.0); `variants` restrictions point to existing variants; a value identifies
+   at most one family; a listed value without a family says why (`unmapped`).
 5. **SVG files**: every referenced file exists under `public/images/`; drawings live under
    `connectors/<family>/`, icons under `icons/`, and vendored EVicons icons (`icons/evicons/`) are
    `third_party`, `MIT` and give a `sourceUrl`. Every SVG under `public/images/connectors/` and

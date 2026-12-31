@@ -21,10 +21,18 @@
       "value": "cee5"
     },
     {
-      "value": "yazaki"
+      "value": "yazaki",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Defined by a manufacturer and a rating only, not by an interface."
+      }
     },
     {
-      "value": "domestic"
+      "value": "domestic",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Any domestic socket, without its type."
+      }
     },
     {
       "value": "domesticAType"
@@ -123,7 +131,11 @@
       "value": "teslaS"
     },
     {
-      "value": "other"
+      "value": "other",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "Any connector outside the list."
+      }
     }
   ]
 }

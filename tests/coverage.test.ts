@@ -56,7 +56,11 @@ describe('published dataset', () => {
     // Export: the value is kept as is and the rating stays 63 A.
     const { families } = JSON.parse(buildJson(published, { version: 'test' }));
     const exported = families.find((f: { id: string }) => f.id === id);
-    expect(exported.mappings[system]).toContainEqual(mapping);
+    expect(exported.mappings[system]).toContainEqual({
+      ...mapping,
+      inbound: 'identity',
+      outbound: 'direct',
+    });
     expect(exported.electricalProfiles.map((p: { current: unknown }) => p.current)).toEqual([
       { qualifier: 'rated', value: 63 },
     ]);

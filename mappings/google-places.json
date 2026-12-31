@@ -11,10 +11,18 @@
   "licenseNote": "Identifiers only, for interoperability. The definition file is Apache-2.0.",
   "values": [
     {
-      "value": "EV_CONNECTOR_TYPE_UNSPECIFIED"
+      "value": "EV_CONNECTOR_TYPE_UNSPECIFIED",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
-      "value": "EV_CONNECTOR_TYPE_OTHER"
+      "value": "EV_CONNECTOR_TYPE_OTHER",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "Any connector outside the list."
+      }
     },
     {
       "value": "EV_CONNECTOR_TYPE_J1772"
@@ -32,7 +40,11 @@
       "value": "EV_CONNECTOR_TYPE_CCS_COMBO_2"
     },
     {
-      "value": "EV_CONNECTOR_TYPE_TESLA"
+      "value": "EV_CONNECTOR_TYPE_TESLA",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      }
     },
     {
       "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T"
