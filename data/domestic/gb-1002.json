@@ -1,0 +1,326 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "gb-1002",
+  "name": "GB 1002 / GB 2099.1 (Type I, China)",
+  "aliases": ["GB 1002", "GB 2099.1", "CPCS-CCC", "Chinese type I"],
+  "category": "domestic",
+  "subcategory": "household",
+  "description": "Chinese earthed plug and socket-outlet with the type I layout, in a 10 A and a larger 16 A size.",
+  "status": "current",
+  "regions": ["asia"],
+  "countries": ["CN"],
+  "standards": [
+    {
+      "id": "gb-1002",
+      "designation": "GB 1002",
+      "edition": null,
+      "title": null,
+      "scope": "Types and dimensions"
+    },
+    {
+      "id": "gb-2099-1",
+      "designation": "GB 2099.1",
+      "edition": null,
+      "title": null,
+      "scope": "General requirements"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "as-nzs-3112",
+      "note": "Near-identical 10 A layout; the 10 A plug of this family fits its 10 A socket-outlet."
+    },
+    {
+      "type": "related",
+      "family": "iram-2073",
+      "note": "Near-identical 10 A layout with live and neutral reversed."
+    }
+  ],
+  "variants": [
+    {
+      "id": "10a-plug",
+      "name": "10 A plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+      "mechanicalNotes": [
+        "Live and neutral pins 6.4 × 1.55 mm, 18 mm long, 7.9 mm from the centre; earth pin 21 mm long."
+      ],
+      "electricalProfiles": ["ac-1ph-10a"],
+      "matesWith": [
+        {
+          "family": "gb-1002",
+          "variant": "10a-socket"
+        },
+        {
+          "family": "as-nzs-3112",
+          "variant": "10a-socket"
+        },
+        {
+          "family": "iram-2073",
+          "variant": "10a-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "10a-socket",
+      "name": "10 A socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-10a"],
+      "matesWith": [],
+      "visuals": []
+    },
+    {
+      "id": "16a-plug",
+      "name": "16 A plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+      "mechanicalNotes": [
+        "Live and neutral pins 8.1 × 1.8 mm, 9.5 mm from the centre; earth pin 11.1 mm from the centre."
+      ],
+      "electricalProfiles": ["ac-1ph-16a"],
+      "matesWith": [
+        {
+          "family": "gb-1002",
+          "variant": "16a-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "16a-socket",
+      "name": "16 A socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-16a"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph-10a",
+      "name": "AC single-phase, 10 A",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 10
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["Chinese socket-outlets are usually mounted with the earth on top."],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": null,
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ac-1ph-16a",
+      "name": "AC single-phase, 16 A",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 16
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["Chinese socket-outlets are usually mounted with the earth on top."],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": null,
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [
+      {
+        "value": "socket:gb1002",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket"],
+        "note": "The key does not separate the current ratings."
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["10a-socket", "16a-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      {
+        "value": "14",
+        "match": "exact",
+        "note": "Deprecated by HERE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-ac-plugs",
+      "title": "AC power plugs and sockets",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for ratings, dimensions and compatibility."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
+      "The unearthed two-pin plugs of GB 1002 are not modelled.",
+      "Everything rests on a single secondary source; the national standards were not reviewed.",
+      "Frequency is not stated for the configuration.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
+    ]
+  }
+}

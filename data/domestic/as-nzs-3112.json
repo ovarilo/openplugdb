@@ -333,7 +333,7 @@
       "Frequency is not stated for the configuration (the sources give 50 Hz as the supply frequency of the countries).",
       "Active/neutral sides conflict between two secondary sources: one puts the active on the left looking into the socket with the earth down, the other says the top-right pin is active. The drawing therefore labels both blade slots L/N.",
       "The 20 A, 25 A and 32 A variants (wider pins, L- or U-shaped earth pin) are not modelled yet.",
-      "Argentina (IRAM 2073) and China (GB 1002) use a near-identical layout with different pin lengths and, in Argentina, reversed polarity; they are not part of this family."
+      "Argentina (IRAM 2073) and China (GB 1002) use a near-identical layout with different pin lengths and, in Argentina, reversed polarity; they are the iram-2073 and gb-1002 families."
     ]
   }
 }

@@ -1,0 +1,320 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iec-60309-32a-2p-e-6h",
+  "name": "IEC 60309 32 A 2P+E 6h (blue)",
+  "aliases": ["CEE blue 32 A", "CEE 32 A 230 V 3-pin"],
+  "category": "industrial",
+  "subcategory": "pin-and-sleeve",
+  "description": "Industrial pin-and-sleeve accessory with two poles and earth, 32 A, colour-coded blue for 200–250 V. The earth contact sits at the 6 h position of the clock system.",
+  "status": "current",
+  "regions": ["worldwide"],
+  "countries": [],
+  "standards": [
+    {
+      "id": "iec-60309-2",
+      "designation": "IEC 60309-2",
+      "edition": "5.0 (2021)",
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+      "scope": "Standard sheets for the 32 A 2P+E configurations"
+    },
+    {
+      "id": "iec-60309-1",
+      "designation": "IEC 60309-1",
+      "edition": null,
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 1: General requirements",
+      "scope": "General requirements (datasheets cite EN IEC 60309-1:2022)"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "iec-60309-16a-2p-e-6h",
+      "note": "Same poles, voltage and earth position; different size and current rating."
+    }
+  ],
+  "variants": [
+    {
+      "id": "plug",
+      "name": "Plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "Pole 1",
+          "gender": "male"
+        },
+        {
+          "id": "P2",
+          "label": "Pole 2",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the other pins.",
+      "mechanicalNotes": ["Pole pins 6 mm in diameter, earth pin 8 mm."],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [
+        {
+          "family": "iec-60309-32a-2p-e-6h",
+          "variant": "socket-outlet"
+        },
+        {
+          "family": "iec-60309-32a-2p-e-6h",
+          "variant": "connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "socket-outlet",
+      "name": "Socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "Pole 1",
+          "gender": "female"
+        },
+        {
+          "id": "P2",
+          "label": "Pole 2",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": "Earth contact at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [],
+      "visuals": [
+        {
+          "kind": "icon",
+          "file": "icons/evicons/plug-cee-blue.svg",
+          "title": "IEC 60309 2P+E 6h socket-outlet, mating face (EVicons icon)",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "third_party",
+          "author": "Landolsi Digital (EVicons)",
+          "license": "MIT",
+          "sourceUrl": "https://github.com/evicons/evicons/blob/v0.11.0/packages/svg/svg/plug-cee-blue.svg"
+        }
+      ]
+    },
+    {
+      "id": "connector",
+      "name": "Connector",
+      "role": "cable_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "Pole 1",
+          "gender": "female"
+        },
+        {
+          "id": "P2",
+          "label": "Pole 2",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": "Earth contact at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": ["Portable socket on a flexible cable."],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [
+        {
+          "family": "iec-60309-32a-2p-e-6h",
+          "variant": "appliance-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "appliance-inlet",
+      "name": "Appliance inlet",
+      "role": "appliance_inlet",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "Pole 1",
+          "gender": "male"
+        },
+        {
+          "id": "P2",
+          "label": "Pole 2",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Earth pin at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph",
+      "name": "AC single-phase",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "range",
+        "min": 200,
+        "max": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 32
+      },
+      "frequencyHz": [50, 60],
+      "maxPowerKw": null,
+      "conditions": ["The poles are not assigned to line and neutral by the reviewed sources."],
+      "contactFunctions": {
+        "P1": "line_or_neutral",
+        "P2": "line_or_neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "iec-60309-2",
+      "jurisdiction": null,
+      "sourceRefs": ["abb-232bu6", "scame-218-3233"],
+      "confidence": "high"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [
+      {
+        "value": "34",
+        "match": "broader",
+        "note": "IEC 60309 3-pin, any current rating."
+      },
+      {
+        "value": "4",
+        "match": "broader",
+        "note": "Near-duplicate entry in Open Charge Map; 34 is the one used by its OCPI importer."
+      },
+      {
+        "value": "16",
+        "match": "broader",
+        "note": "Near-duplicate entry in Open Charge Map (CEE 3 Pin), any current rating."
+      }
+    ],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [
+      {
+        "value": "IEC 60309 Single Phase",
+        "match": "broader",
+        "note": "Any current rating."
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "5",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any blue IEC 60309 socket."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "5",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any blue IEC 60309 socket."
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "s309-1P-32A",
+        "match": "exact",
+        "variants": ["socket-outlet"]
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "s309-1P-32A",
+        "match": "exact",
+        "variants": ["socket-outlet"]
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [
+      {
+        "value": "IEC60309AC1PhaseBlue",
+        "match": "broader",
+        "note": "Any current rating."
+      }
+    ],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "abb-232bu6",
+      "title": "232BU6 inlet 32 A 2P+E 6h datasheet",
+      "publisher": "ABB",
+      "type": "manufacturer",
+      "url": "https://www.farnell.com/datasheets/1825413.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scame-218-3233",
+      "title": "OPTIMA plug 32 A 2P+E 6h (218.3233) datasheet",
+      "publisher": "Scame",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/c8f2/A700000015998336.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-iec-60309",
+      "title": "IEC 60309",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/IEC_60309",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the colour code, the clock system and the pin diameters."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "OpenStreetMap socket:cee_blue is documented for 16 A only and is not mapped.",
+      "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+      "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
+    ]
+  }
+}

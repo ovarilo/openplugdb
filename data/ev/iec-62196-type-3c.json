@@ -1,0 +1,355 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iec-62196-type-3c",
+  "name": "IEC 62196 Type 3C",
+  "aliases": ["Type 3C", "Type 3", "EV Plug Alliance"],
+  "category": "ev",
+  "subcategory": "ac-charging",
+  "description": "AC charging plug and socket-outlet with seven contacts and shutters, promoted by the EV Plug Alliance (Schneider Electric, Legrand and Scame). It was installed on French charging stations before Type 2 became the European interface.",
+  "status": "obsolete",
+  "regions": ["europe"],
+  "countries": ["FR"],
+  "standards": [
+    {
+      "id": "iec-62196-2",
+      "designation": "IEC 62196-2",
+      "edition": "4.0 (2025)",
+      "title": "Plugs, socket-outlets, vehicle connectors and vehicle inlets – Conductive charging of electric vehicles – Part 2: Dimensional compatibility requirements for AC pin and contact-tube accessories",
+      "scope": "Configuration type 3 (standard sheets 2-IIIa to 2-IIId)",
+      "url": "https://webstore.iec.ch/en/publication/86317"
+    }
+  ],
+  "relations": [
+    {
+      "type": "superseded_by",
+      "family": "iec-62196-type-2",
+      "note": "The European Commission selected Type 2 as the common AC interface in January 2013."
+    }
+  ],
+  "variants": [
+    {
+      "id": "plug",
+      "name": "Type 3C plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "male"
+        },
+        {
+          "id": "PP",
+          "label": "PP",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["On the charging cable, station side."],
+      "electricalProfiles": ["ac-1ph", "ac-3ph"],
+      "matesWith": [
+        {
+          "family": "iec-62196-type-3c",
+          "variant": "socket-outlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "socket-outlet",
+      "name": "Type 3C socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "female"
+        },
+        {
+          "id": "PP",
+          "label": "PP",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["Mechanical shutters protect the contacts from accidental contact."],
+      "electricalProfiles": ["ac-1ph", "ac-3ph"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph",
+      "name": "AC single-phase",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 32
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Schneider Electric gives 32 A for the seven-pin connector.",
+        "Single-phase charging uses contacts L1 and N."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "N": "neutral",
+        "PE": "protective_earth",
+        "CP": "control_pilot",
+        "PP": "proximity_pilot"
+      },
+      "standardRef": "iec-62196-2",
+      "jurisdiction": null,
+      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ac-3ph",
+      "name": "AC three-phase",
+      "currentType": "ac",
+      "supply": "three_phase",
+      "phases": 3,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 480,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 32
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "N": "neutral",
+        "PE": "protective_earth",
+        "CP": "control_pilot",
+        "L2": "line",
+        "L3": "line",
+        "PP": "proximity_pilot"
+      },
+      "standardRef": "iec-62196-2",
+      "jurisdiction": null,
+      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "IEC_62196_T3C",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.2.1": [
+      {
+        "value": "IEC_62196_T3C",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "IEC_62196_T3C",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [
+      {
+        "value": "26",
+        "match": "exact"
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:type3c",
+        "match": "exact",
+        "variants": ["socket-outlet"]
+      }
+    ],
+    "datex2-3": [
+      {
+        "value": "iec62196T3C",
+        "match": "exact"
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "iec62196T3C",
+        "match": "exact"
+      }
+    ],
+    "oicp-2.3": [
+      {
+        "value": "Type 3 Outlet",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Type 3A or 3C."
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "10",
+        "match": "narrower",
+        "variants": ["socket-outlet"],
+        "note": "Three-phase only."
+      },
+      {
+        "value": "17",
+        "match": "narrower",
+        "variants": ["socket-outlet"],
+        "note": "Single-phase only."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "10",
+        "match": "exact",
+        "variants": ["socket-outlet"]
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "sType3",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Type 3A or 3C."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "sType3",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Type 3A or 3C."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [
+      {
+        "value": "IEC62196Type3",
+        "match": "broader",
+        "note": "Type 3A or 3C."
+      }
+    ],
+    "here": [
+      {
+        "value": "32",
+        "match": "exact"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "iec-62196-2-2025-sample",
+      "title": "IEC 62196-2:2025 sample: clause 6, table 202 and standard sheet list",
+      "publisher": "IEC (via iTeh Standards)",
+      "type": "standard",
+      "url": "https://cdn.standards.iteh.ai/samples/iec/iec-62196-2-2025/51dfebd365b4454e9fcf88aa3ec324cc/iec-62196-2-2025.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
+    },
+    {
+      "id": "schneider-ev-connection",
+      "title": "Connection system for EV charging stations (in French), comparison of connector types 1, 2 and 3",
+      "publisher": "Schneider Electric (via Éduscol STI)",
+      "type": "manufacturer",
+      "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/928/928-systeme-raccordement-borne-de-recharge.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 3 with seven pins, single- or three-phase, 32 A, 500 V, with shutters; it does not use the name 3C."
+    },
+    {
+      "id": "wikipedia-type-3",
+      "title": "Type 3 connector",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Type_3_connector",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the names 3A and 3C, the part genders and the history."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with seven contacts.",
+      "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 500 V in the Schneider Electric document. The IEC values are kept.",
+      "The vehicle side (vehicle connector and inlet) is not modelled: the reviewed sources do not describe it.",
+      "Standard sheet 2-IIIb (32 A, 250 V, single-phase, two pilot contacts, no L2 or L3) is not modelled.",
+      "Contact 7 is named \"PP or CS\" in IEC 62196-2; it is recorded as PP.",
+      "The standard sheets were not reviewed, so the keying is null.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "Frequency is not stated by the cited sources."
+    ]
+  }
+}

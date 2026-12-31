@@ -1,0 +1,221 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iec-60320-c15-c16",
+  "name": "IEC 60320 C15/C16",
+  "aliases": ["C15", "C16", "Hot-condition coupler"],
+  "category": "appliance",
+  "subcategory": "appliance-coupler",
+  "description": "Earthed appliance coupler rated 10 A for hot conditions, up to a pin temperature of 120 °C; used on kettles and some network equipment. The C15 connector also fits the C14 inlet.",
+  "status": "current",
+  "regions": ["worldwide"],
+  "countries": [],
+  "standards": [
+    {
+      "id": "iec-60320-1",
+      "designation": "IEC 60320-1",
+      "edition": "4.0 (2021)",
+      "title": "Appliance couplers for household and similar general purposes – Part 1: General requirements",
+      "scope": "General requirements, ratings up to 250 V and 16 A"
+    },
+    {
+      "id": "iec-60320-3",
+      "designation": "IEC 60320-3",
+      "edition": "2014 + AMD1:2018",
+      "title": "Appliance couplers for household and similar general purposes – Part 3: Standard sheets and gauges",
+      "scope": "Standard sheets C15 and C16; edition as referenced by IEC 60320-1:2021"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "iec-60320-c13-c14",
+      "note": "Another coupler of the same standard."
+    }
+  ],
+  "variants": [
+    {
+      "id": "c15-connector",
+      "name": "C15 connector",
+      "role": "cable_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "L/N",
+          "gender": "female"
+        },
+        {
+          "id": "P2",
+          "label": "L/N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["iec", "ul-csa"],
+      "matesWith": [
+        {
+          "family": "iec-60320-c15-c16",
+          "variant": "c16-inlet"
+        },
+        {
+          "family": "iec-60320-c13-c14",
+          "variant": "c14-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "c16-inlet",
+      "name": "C16 appliance inlet",
+      "role": "appliance_inlet",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "L/N",
+          "gender": "male"
+        },
+        {
+          "id": "P2",
+          "label": "L/N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["iec", "ul-csa"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "iec",
+      "name": "AC, IEC rating",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 10
+      },
+      "frequencyHz": [50],
+      "maxPowerKw": null,
+      "conditions": ["Maximum pin temperature 120 °C."],
+      "contactFunctions": {
+        "P1": "line_or_neutral",
+        "P2": "line_or_neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "iec-60320-1",
+      "jurisdiction": "IEC",
+      "sourceRefs": ["schurter-6110-3", "wikipedia-iec-60320"],
+      "confidence": "high"
+    },
+    {
+      "id": "ul-csa",
+      "name": "AC, UL/CSA rating",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 15
+      },
+      "frequencyHz": [60],
+      "maxPowerKw": null,
+      "conditions": ["North American rating given by one manufacturer datasheet."],
+      "contactFunctions": {
+        "P1": "line_or_neutral",
+        "P2": "line_or_neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": null,
+      "jurisdiction": "UL/CSA",
+      "sourceRefs": ["schurter-6110-3"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "schurter-6110-3",
+      "title": "6110-3 C16 appliance inlet datasheet",
+      "publisher": "Schurter",
+      "type": "manufacturer",
+      "url": "https://www.schurter.com/en/datasheet/6110-3",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "iec-60320-1-2021-preview",
+      "title": "IEC 60320-1:2021 (edition 4.0) preview: scope and normative references",
+      "publisher": "IEC (via VDE Verlag)",
+      "type": "standard",
+      "url": "https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec60320-1%7Bed4.0.CMV%7Den.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-iec-60320",
+      "title": "IEC 60320",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/IEC_60320",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for genders, polarisation and uses."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The IEC 60320-3 standard sheets were not reviewed.",
+      "No source assigns line and neutral on the mating face, so the poles are labelled L/N.",
+      "The C15A/C16A version for 155 °C is not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

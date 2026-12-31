@@ -55,7 +55,8 @@ A variant is one physical part. **Role and contact gender are independent**:
   contacts (male pins, female earth hole); a GB/T vehicle inlet would be an inlet with female contacts.
 - `contacts[]`: each contact has a stable position `id` (`L1`, `PE`, `DC+`…), a `label`, a `gender`
   (`male`, `female`, or `sexless` for surface contacts such as Schuko earthing clips) and an optional
-  `form`. `null` when the contact set is not documented.
+  `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
+  has no contacts.
 - `matesWith[]`: counterparts this part physically mates with. Each relation is stored **once**, in
   one direction; the reverse is derived (`matedBy` in the JSON export). Relations can cross families
   (CCS2 inlet ↔ Type 2 vehicle connector). Mating is physical only: it says nothing about electrical
@@ -130,6 +131,14 @@ optional `variants` restriction and a `note`. Allowed values live in `mappings/<
 
 `match` compares the external value with the family (or the listed variants): `broader` when the value
 covers more than the family, `narrower` when it covers only part of its use, such as one voltage.
+`exact` means that the value identifies the same physical interface. It does not import the ratings
+that the external name suggests: ratings always come from `electricalProfiles`.
+
+**63 A and 64.** OCPI (`IEC_60309_2_three_64`), DATEX II (`iec60309x2three64`) and eMIP (`36`, and
+`30` in the footprint list) name a 64 A size of the red IEC 60309 connector. The reviewed sources
+only have 16, 32, 63 and 125 A sizes, so these values are aliases of `iec-60309-63a-3p-n-e-6h`,
+mapped as `exact` with a note. When importing, read the rating as 63 A; when exporting, write the
+external value unchanged. `tests/coverage.test.ts` checks both directions.
 
 Converting in the two directions does not follow the same rule:
 

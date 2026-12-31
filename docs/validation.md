@@ -37,6 +37,11 @@ exporter and the site cannot read the data differently.
 
 Unknown (`null`) values are never reported: only contradictions and dangling references are.
 
+The command ends with the coverage of the OCPI 2.3.0 connector types: how many are mapped exactly,
+only approximately (`broader`, `narrower`, `partial`), or not at all, and mapped values missing from
+`mappings/ocpi-2.3.0.json`. The unit tests fail when a listed value is unmapped, when an unlisted
+value is mapped, or when the list of approximate values changes.
+
 ## `bun run export` and `bun run export:check`
 
 `export` writes `dist-data/connectors.json` and `dist-data/connectors.csv` (see

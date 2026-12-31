@@ -1,0 +1,282 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "is-17017-2-7",
+  "name": "LECCS (IS 17017-2-7, Type 7)",
+  "aliases": ["LECCS", "Type 7", "Light Electric Combined Charging System", "Ather connector"],
+  "category": "ev",
+  "subcategory": "ac-dc-charging-light-ev",
+  "description": "Indian vehicle coupler for electric two- and three-wheelers that combines AC and DC charging in one inlet. Designed by Ather Energy and published by the Bureau of Indian Standards in 2023.",
+  "status": "current",
+  "regions": ["asia"],
+  "countries": ["IN"],
+  "standards": [
+    {
+      "id": "is-17017-2-7",
+      "designation": "IS 17017 (Part 2/Sec 7)",
+      "edition": "2023",
+      "title": "Electric Vehicle Conductive Charging System – Part 2: Plugs, Socket-Outlets, Vehicle Connectors and Vehicle Inlets – Section 7: Dimensional Compatibility and Interchangeability Requirements for a.c., d.c. and a.c./d.c. Pin and Contact-Tube Vehicle Couplers",
+      "scope": "Whole coupler (tables 701 to 703, standard sheets 7A to 7C)"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "iec-62196-6",
+      "note": "DC-only coupler for the same kind of vehicles, a separate standard."
+    }
+  ],
+  "variants": [
+    {
+      "id": "vehicle-inlet",
+      "name": "LECCS vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "female"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "female"
+        },
+        {
+          "id": "L",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "female"
+        },
+        {
+          "id": "PP",
+          "label": "PP",
+          "gender": "female"
+        },
+        {
+          "id": "CAN+",
+          "label": "CAN+",
+          "gender": "female"
+        },
+        {
+          "id": "CAN-",
+          "label": "CAN−",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["The latch is on the vehicle inlet."],
+      "electricalProfiles": ["ac-1ph", "dc"],
+      "matesWith": [
+        {
+          "family": "is-17017-2-7",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "LECCS vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "male"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "male"
+        },
+        {
+          "id": "L",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "male"
+        },
+        {
+          "id": "PP",
+          "label": "PP",
+          "gender": "male"
+        },
+        {
+          "id": "CAN+",
+          "label": "CAN+",
+          "gender": "male"
+        },
+        {
+          "id": "CAN-",
+          "label": "CAN−",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [
+        "On an AC-only connector DC+ and DC− are optional; on a DC-only connector L1 and N are optional."
+      ],
+      "electricalProfiles": ["ac-1ph", "dc"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph",
+      "name": "AC single-phase",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "max",
+        "value": 240,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 32
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["CP, PP and CAN contacts are rated 30 V, 2 A."],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth",
+        "CP": "control_pilot",
+        "PP": "proximity_pilot",
+        "CAN+": "communication",
+        "CAN-": "communication"
+      },
+      "standardRef": "is-17017-2-7",
+      "jurisdiction": "IS",
+      "sourceRefs": ["is-17017-2-7-text"],
+      "confidence": "high"
+    },
+    {
+      "id": "dc",
+      "name": "DC",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "max",
+        "value": 120,
+        "reference": "dc"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 100
+      },
+      "maxPowerKw": null,
+      "conditions": ["CP, PP and CAN contacts are rated 30 V, 2 A."],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CP": "control_pilot",
+        "PP": "proximity_pilot",
+        "CAN+": "communication",
+        "CAN-": "communication"
+      },
+      "standardRef": "is-17017-2-7",
+      "jurisdiction": "IS",
+      "sourceRefs": ["is-17017-2-7-text"],
+      "confidence": "high"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [
+      {
+        "value": "socket:type7",
+        "match": "exact"
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [
+      {
+        "value": "cLECCS",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "is-17017-2-7-text",
+      "title": "IS 17017 (Part 2/Sec 7):2023",
+      "publisher": "Bureau of Indian Standards",
+      "type": "standard",
+      "url": "https://services.bis.gov.in/tmp/1734851980.pdf",
+      "accessed": "2026-12-31",
+      "note": "Ratings and tables 701 to 703; facts only."
+    },
+    {
+      "id": "wikipedia-type-7",
+      "title": "Type 7 connector",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Type_7_connector",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the names, the genders and the position of the latch."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "Contact genders (female inlet, male connector) rest on Wikipedia; the text of the standard reviewed does not state them.",
+      "Standard sheets 7A to 7C (dimensions) were not reviewed.",
+      "Frequency is not stated by the standard text reviewed.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

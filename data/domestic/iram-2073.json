@@ -1,0 +1,315 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iram-2073",
+  "name": "IRAM 2073 (Type I, Argentina)",
+  "aliases": ["IRAM 2073", "Argentine type I"],
+  "category": "domestic",
+  "subcategory": "household",
+  "description": "Argentine earthed plug and socket-outlet with the type I layout, in a 10 A and a larger 20 A size. The live and neutral positions are the reverse of the Australian and Chinese ones.",
+  "status": "current",
+  "regions": ["south_america"],
+  "countries": ["AR"],
+  "standards": [
+    {
+      "id": "iram-2073",
+      "designation": "IRAM 2073",
+      "edition": null,
+      "title": null,
+      "scope": "Earthed plugs, 10 A and 20 A"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "as-nzs-3112",
+      "note": "Same 10 A layout with live and neutral reversed."
+    }
+  ],
+  "variants": [
+    {
+      "id": "10a-plug",
+      "name": "10 A plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+      "mechanicalNotes": [
+        "Live and neutral pins 6.25 × 1.55 mm, 18.2 mm long, 7.92 mm from the centre; earth pin 21.4 mm long."
+      ],
+      "electricalProfiles": ["ac-1ph-10a"],
+      "matesWith": [
+        {
+          "family": "iram-2073",
+          "variant": "10a-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "10a-socket",
+      "name": "10 A socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-10a"],
+      "matesWith": [],
+      "visuals": []
+    },
+    {
+      "id": "20a-plug",
+      "name": "20 A plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+      "mechanicalNotes": [
+        "Live and neutral pins 8.0 × 1.9 mm, 17.8 mm long, 9.53 mm from the centre; earth pin 21.8 mm long."
+      ],
+      "electricalProfiles": ["ac-1ph-20a"],
+      "matesWith": [
+        {
+          "family": "iram-2073",
+          "variant": "20a-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "20a-socket",
+      "name": "20 A socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-20a"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph-10a",
+      "name": "AC single-phase, 10 A",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 10
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "With the earth pin down, the live pin is on the right, the reverse of Australia and China."
+      ],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": null,
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ac-1ph-20a",
+      "name": "AC single-phase, 20 A",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 20
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "With the earth pin down, the live pin is on the right, the reverse of Australia and China."
+      ],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": null,
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      },
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["20a-socket"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["10a-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      },
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["20a-socket"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["10a-socket", "20a-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["10a-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": [
+      {
+        "value": "15",
+        "match": "exact",
+        "note": "Deprecated by HERE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-ac-plugs",
+      "title": "AC power plugs and sockets",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for ratings, dimensions and compatibility."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The 10 A and 20 A plugs do not fit each other's socket-outlets.",
+      "The unearthed plug of IRAM 2063 is not modelled.",
+      "Everything rests on a single secondary source; the national standards were not reviewed.",
+      "Frequency is not stated for the configuration.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
+    ]
+  }
+}

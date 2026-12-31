@@ -29,7 +29,7 @@
       "designation": "GB/T 20234.4",
       "edition": "2023",
       "title": "Connection set for conductive charging of electric vehicles – Part 4: High power DC charging coupler",
-      "scope": "Separate, newer high-power DC coupler (ChaoJi), not part of this family and not modelled yet."
+      "scope": "Separate, newer high-power DC coupler (ChaoJi), not part of this family (see chaoji)."
     }
   ],
   "relations": [],
@@ -246,7 +246,7 @@
       "Conflict: Wikipedia gives the auxiliary supply A+/A− as 12 V, 10 A, while GB/T 20234.3-2015 Table 2 gives 0 to 30 V, 20 A. The standard value is kept.",
       "Contact genders (male vehicle connector, female vehicle inlet) rest on Wikipedia and on the 2023 foreword, which mentions the CC2 contact sleeve of the vehicle inlet; the Chinese original text was not checked.",
       "The inlet face drawing relies on a single manufacturer source (Phoenix Contact 1271833, a 2015-edition product). The vehicle connector face is not drawn: no source depicting it was reviewed.",
-      "GB/T 20234.4-2023 (high-power DC coupler, ChaoJi) is a separate interface, not modelled yet.",
+      "GB/T 20234.4-2023 (high-power DC coupler, ChaoJi) is a separate interface, modelled as the chaoji family.",
       "The CC1/CC2 resistor coding and the control guidance circuit (GB/T 18487.1) are not recorded.",
       "The EVicons plug-gbt-dc icon (0.11.0) is not attached: its outline has a flat top edge, while the inlet face recorded here (keying and front view) has none; the contact layout matches."
     ]

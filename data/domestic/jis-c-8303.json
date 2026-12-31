@@ -1,0 +1,280 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "jis-c-8303",
+  "name": "JIS C 8303 (Japan, Types A and B)",
+  "aliases": ["JIS C 8303", "Japanese plug"],
+  "category": "domestic",
+  "subcategory": "household",
+  "description": "Japanese household plugs and socket-outlets rated 15 A, 125 V: a two-blade unearthed version that looks like NEMA 1-15 and a less common earthed version similar to NEMA 5-15.",
+  "status": "current",
+  "regions": ["asia"],
+  "countries": ["JP"],
+  "standards": [
+    {
+      "id": "jis-c-8303",
+      "designation": "JIS C 8303",
+      "edition": null,
+      "title": null,
+      "scope": "Two-blade (class II) and earthed (class I) plugs and socket-outlets"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "nema-1-15",
+      "note": "Same blade layout as the two-blade version; the housing dimensions and approval rules differ."
+    },
+    {
+      "type": "related",
+      "family": "nema-5-15",
+      "note": "Similar to the earthed version."
+    }
+  ],
+  "variants": [
+    {
+      "id": "2-pin-plug",
+      "name": "Two-blade plug (class II)",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [
+        {
+          "family": "jis-c-8303",
+          "variant": "2-pin-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "2-pin-socket",
+      "name": "Two-slot socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [],
+      "visuals": []
+    },
+    {
+      "id": "earthed-plug",
+      "name": "Earthed plug (class I)",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-earthed"],
+      "matesWith": [
+        {
+          "family": "jis-c-8303",
+          "variant": "earthed-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "earthed-socket",
+      "name": "Earthed socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "L",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph-earthed"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph",
+      "name": "AC single-phase, unearthed",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": false,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 125,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 15
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral"
+      },
+      "standardRef": "jis-c-8303",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ac-1ph-earthed",
+      "name": "AC single-phase, earthed",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 125,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 15
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "jis-c-8303",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-ac-plugs"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["2-pin-socket", "earthed-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhMax16A",
+        "match": "broader",
+        "variants": ["2-pin-socket", "earthed-socket"],
+        "note": "Catch-all for single-phase sockets up to 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["2-pin-socket", "earthed-socket"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [
+      {
+        "value": "StandardHouseholdCountrySpecific",
+        "match": "broader",
+        "variants": ["2-pin-socket", "earthed-socket"],
+        "note": "The usual household socket of the country, whatever its type."
+      }
+    ],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "wikipedia-ac-plugs",
+      "title": "AC power plugs and sockets",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for ratings, dimensions and compatibility."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "Everything rests on a single secondary source; JIS C 8303 was not reviewed.",
+      "Mating with NEMA parts is not recorded: the housing dimensions differ and no reviewed source confirms the fit.",
+      "The 200 V and 20 A Japanese configurations are not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "The type A and type B values of OCPI, DATEX II and eMIP are not mapped here: they identify NEMA 1-15 and NEMA 5-15, and a value that identifies one family is not listed by another."
+    ]
+  }
+}

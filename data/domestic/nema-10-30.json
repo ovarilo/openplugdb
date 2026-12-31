@@ -1,0 +1,240 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "nema-10-30",
+  "name": "NEMA 10-30",
+  "aliases": ["10-30P", "10-30R"],
+  "category": "domestic",
+  "subcategory": "power-outlet",
+  "description": "North American 3-pole, 3-wire plug and receptacle rated 30 A, 125/250 V, with neutral but without ground. Found on older dryer circuits.",
+  "status": "obsolete",
+  "regions": ["north_america"],
+  "countries": ["US", "CA", "MX"],
+  "standards": [
+    {
+      "id": "nema-wd-6",
+      "designation": "ANSI/NEMA WD 6",
+      "edition": "2021",
+      "title": "Wiring Devices – Dimensional Specifications",
+      "scope": "Configuration 10-30"
+    }
+  ],
+  "relations": [
+    {
+      "type": "superseded_by",
+      "family": "nema-14-30",
+      "note": "Adds a ground contact."
+    }
+  ],
+  "variants": [
+    {
+      "id": "10-30p-plug",
+      "name": "NEMA 10-30P plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Hot 1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "Hot 2",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "Neutral",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-split-phase"],
+      "matesWith": [
+        {
+          "family": "nema-10-30",
+          "variant": "10-30r-receptacle"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "10-30r-receptacle",
+      "name": "NEMA 10-30R receptacle",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Hot 1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "Hot 2",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "Neutral",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-split-phase"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-split-phase",
+      "name": "AC split-phase",
+      "currentType": "ac",
+      "supply": "split_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": false,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 30
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral.",
+        "The contacts are described for a split-phase supply."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "N": "neutral"
+      },
+      "standardRef": "nema-wd-6",
+      "jurisdiction": "NEMA",
+      "sourceRefs": ["leviton-5207", "wikipedia-nema"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [
+      {
+        "value": "NEMA_10_30",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "NEMA_10_30",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "48",
+        "match": "narrower",
+        "variants": ["10-30r-receptacle"],
+        "note": "Split-phase supply only."
+      },
+      {
+        "value": "49",
+        "match": "narrower",
+        "variants": ["10-30r-receptacle"],
+        "note": "Two-phase supply only."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "40",
+        "match": "exact",
+        "variants": ["10-30r-receptacle"]
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["10-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["10-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["10-30r-receptacle"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "60",
+        "match": "exact",
+        "variants": ["10-30r-receptacle"]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "leviton-5207",
+      "title": "5207 receptacle 30 A 125/250 V 10-30R",
+      "publisher": "Leviton",
+      "type": "manufacturer",
+      "url": "https://leviton.com/products/5207-s10",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-nema",
+      "title": "NEMA connector",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/NEMA_connector",
+      "accessed": "2026-12-31",
+      "note": "Secondary source."
+    },
+    {
+      "id": "hubbell-nema-chart",
+      "title": "NEMA configuration charts",
+      "publisher": "Hubbell Wiring Device-Kellems",
+      "type": "manufacturer",
+      "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
+      "accessed": "2026-12-31",
+      "note": "Used to confirm the number of poles and wires and the ratings."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
+      "Frequency is not stated by the cited sources.",
+      "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series.",
+      "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+    ]
+  }
+}

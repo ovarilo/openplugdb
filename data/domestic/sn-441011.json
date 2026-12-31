@@ -140,7 +140,7 @@
       "maxPowerKw": null,
       "conditions": [
         "Values come from secondary sources citing SEV 1011:2009; SN 441011 was not reviewed.",
-        "Single-phase plugs also fit the three-phase Type 15 socket (not modelled)."
+        "Single-phase plugs also fit the three-phase Type 15 socket (family sn-441011-three-phase)."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "sn-441011-2019",
@@ -339,7 +339,7 @@
       "Ratings and dimensions rely on secondary sources citing SEV 1011:2009; the SN 441011 parts were not reviewed.",
       "Line on the right looking into a T13 socket with the earth hole down relies on a single secondary source (Wikipedia); the drawing follows it.",
       "The Type 13 socket also accepts the Europlug (Type C, CEE 7/16); the mating is stored on the 'europlug' family.",
-      "Unearthed plugs (T11, T21), the obsolete flush T12 socket and the three-phase T15/T25 types are not modelled.",
+      "Unearthed plugs (T11, T21) and the obsolete flush T12 socket are not modelled; the three-phase T15 and T25 types are the sn-441011-three-phase family.",
       "IEC 60906-1 (Type N) derives from this design but is not compatible: reversed polarity and a 3 mm earth offset."
     ]
   }

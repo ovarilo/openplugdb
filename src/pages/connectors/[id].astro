@@ -219,6 +219,8 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
                   <dd>
                     {v.contacts === null ? (
                       'unknown'
+                    ) : v.contacts.length === 0 ? (
+                      'none'
                     ) : (
                       <ul class="contacts">
                         {v.contacts.map((c) => (
