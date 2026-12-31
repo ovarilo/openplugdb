@@ -140,6 +140,19 @@ only have 16, 32, 63 and 125 A sizes, so these values are aliases of `iec-60309-
 mapped as `exact` with a note. When importing, read the rating as 63 A; when exporting, write the
 external value unchanged. `tests/coverage.test.ts` checks both directions.
 
+Converting in the two directions does not follow the same rule:
+
+| `match`    | Reading an external value                                                    | Writing an external value                                   |
+| ---------- | ---------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| `exact`    | identifies the family, or the listed variants                                | use it                                                      |
+| `narrower` | identifies the family; the value also says more (see `note`), do not drop it | only if the restriction in `note` is true for the connector |
+| `broader`  | never identifies the family, even when only one family lists the value       | allowed, but information is lost                            |
+| `partial`  | never identifies the family                                                  | only after reading `note`, and when nothing better exists   |
+
+So an importer collects every family that lists the value, keeps `exact` and `narrower` matches as an
+identity, and keeps the others as candidates only. A value listed by several families is never `exact`
+or `narrower` (`tests/mappings.test.ts` checks it).
+
 eMIP has two numberings that must not be mixed. `ConnectorTypeValue` (static data) often adds a phase
 count or a voltage to the connector, hence its `narrower` matches. `ConnectorTypeFootprint` (charge
 detail records) names the physical interface only, which is what a family and its variants describe;
@@ -147,7 +160,7 @@ phases and voltages are in `electricalProfiles`.
 
 Values that do not name one connector are left unmapped: OCPP `cTesla`, NOBIL 40 and Google `EV_CONNECTOR_TYPE_TESLA`
 do not say which connector they are. Catch-all values (`Other1PhMax16A`, wall outlet, household socket) are mapped as
-`broader`: use them to export, never to identify a socket.
+`broader`.
 
 OpenConditions has no list of its own here: it reuses the OCPI connector types, so use `ocpi-2.3.0`.
 

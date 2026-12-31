@@ -1337,7 +1337,8 @@
             "match": "exact",
             "variants": [
               "bs-1363-socket"
-            ]
+            ],
+            "note": "Misnomer in OCPP: the identifier says BS 1361, but the specification describes the value as the UK 13 A domestic socket, which is BS 1363."
           }
         ],
         "ocpp-2.1": [
@@ -1346,7 +1347,8 @@
             "match": "exact",
             "variants": [
               "bs-1363-socket"
-            ]
+            ],
+            "note": "Misnomer in OCPP: the identifier says BS 1361, but the specification describes the value as the UK 13 A domestic socket, which is BS 1363."
           }
         ],
         "irve-2.3.0": [],
