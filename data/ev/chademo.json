@@ -437,7 +437,7 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The sheet names the positions of the connector only.",
+      "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The drawings show this position as a dashed circle: whether a contact is fitted is not confirmed. The sheet names the positions of the connector only.",
       "Protective earth conflict: table 301 gives no PE position for configuration AA, while secondary pinouts describe a frame-ground contact; protectiveEarth is left null.",
       "Both faces are drawn from those sheets, whose title gives 200 A and 600 V DC, an older rating than the one recorded from IEC 62196-3:2022. The inlet is drawn without contact names, as on its sheet; they are not deduced from the connector.",
       "Protocol versions 1.0 (2012) and 1.1 have no ratings in the reviewed Association pages and are not modelled; 0.9 relies on Wikipedia (confidence medium).",

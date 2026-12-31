@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
   <title id="title">NEMA 10-30P plug (male), neutral at the top, mating face</title>
-  <desc id="desc">Schematic front view looking at the blades, with the neutral at the top. L-shaped neutral blade at the top; the two hot blades below it in a V, L1 left and L2 right. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow hot blades 23.4 mm between centres at 45°, 12.7 mm by 2.5 mm, and an L of about 8 mm by 8.5 mm. The body outline is not to scale. L1 and L2 are the X and Y terminals of the cited chart. The distance of the neutral is taken from the straight neutral of the 10-50.</desc>
+  <desc id="desc">Schematic front view looking at the blades, with the neutral at the top. L-shaped neutral blade at the top; the two hot blades below it in a V, L1 left and L2 right. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow hot blades 23.4 mm between centres at 45°, 12.7 mm by 2.5 mm, and an L of about 8 mm by 8.5 mm. The body outline is not to scale. L1 and L2 are the X and Y terminals of the cited chart. The distance of the neutral is approximate, taken from the straight neutral of the 10-50.</desc>
   <g fill="none" stroke="#1c2430" stroke-width="3">
     <circle cx="100" cy="97" r="80"/>
   </g>

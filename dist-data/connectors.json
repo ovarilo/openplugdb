@@ -5495,7 +5495,7 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The sheet names the positions of the connector only.",
+          "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The drawings show this position as a dashed circle: whether a contact is fitted is not confirmed. The sheet names the positions of the connector only.",
           "Protective earth conflict: table 301 gives no PE position for configuration AA, while secondary pinouts describe a frame-ground contact; protectiveEarth is left null.",
           "Both faces are drawn from those sheets, whose title gives 200 A and 600 V DC, an older rating than the one recorded from IEC 62196-3:2022. The inlet is drawn without contact names, as on its sheet; they are not deduced from the connector.",
           "Protocol versions 1.0 (2012) and 1.1 have no ratings in the reviewed Association pages and are not modelled; 0.9 relies on Wikipedia (confidence medium).",
@@ -17469,7 +17469,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions, except the distance of the L-shaped neutral, taken from the 10-50. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions, except the distance of the L-shaped neutral, approximate and taken from the 10-50. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series."
@@ -19627,7 +19627,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, L1 on the left of the plug and on the right of the receptacle, so that contacts with the same label mate.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -19936,7 +19936,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, L1 on the left of the plug and on the right of the receptacle, so that contacts with the same label mate.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -20269,7 +20269,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, L1 on the left of the plug and on the right of the receptacle, so that contacts with the same label mate.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -20602,7 +20602,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, L1 on the left of the plug and on the right of the receptacle, so that contacts with the same label mate.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]

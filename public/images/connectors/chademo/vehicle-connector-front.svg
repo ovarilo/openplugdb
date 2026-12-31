@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
   <title id="title">CHAdeMO vehicle connector (male), mating face</title>
-  <desc id="desc">Schematic front view looking at the pins, coding shoulders at the top. DC+ pin left and DC− pin right, 30 mm apart, each in a tube. Upper group: IM top, CP right, CP2 bottom; the left position is not assigned on the standard sheet. Lower group: CS top, COM2 left, COM1 right, CP3 bottom. Filled circles are pins (male contacts); the thin lines from the labels point to the signal pins. Positions follow standard sheet 3-Ib; the signal pins are enlarged and the latch tabs at the top and bottom are approximate.</desc>
+  <desc id="desc">Schematic front view looking at the pins, coding shoulders at the top. DC+ pin left and DC− pin right, 30 mm apart, each in a tube. Upper group: IM top, CP right, CP2 bottom; the dashed circle on the left is a position without a name on the standard sheet, which may be empty. Lower group: CS top, COM2 left, COM1 right, CP3 bottom. Filled circles are pins (male contacts); the thin lines from the labels point to the signal pins. Positions follow standard sheet 3-Ib; the signal pins are enlarged and the latch tabs at the top and bottom are approximate.</desc>
   <g fill="none" stroke="#1c2430" stroke-width="3">
     <path d="M53.8 36.4 A77 77 0 0 1 89 21.8 V14.6 H111 V21.8 A77 77 0 0 1 146.2 36.4 L152.2 36.4 A80.7 80.7 0 0 1 160.1 44.1 L157.5 46.8 A77 77 0 0 1 111 174.2 V181.4 H89 V174.2 A77 77 0 0 1 42.5 46.8 L39.9 44.1 A80.7 80.7 0 0 1 47.8 36.4 Z"/>
   </g>
@@ -9,6 +9,7 @@
     <circle cx="100" cy="138.7" r="22.7"/>
     <circle cx="133" cy="98" r="26.7"/>
     <circle cx="100" cy="57.3" r="22.7"/>
+    <circle cx="86.8" cy="57.3" r="4" stroke-dasharray="2 1.5"/>
     <path d="M100 44.1 L126 40.3"/>
     <path d="M113.2 57.3 L126 54.3"/>
     <path d="M100 70.5 L74 63.3"/>
@@ -27,7 +28,6 @@
     <circle cx="100" cy="44.1" r="2.2"/>
     <circle cx="100" cy="70.5" r="2.2"/>
     <circle cx="113.2" cy="57.3" r="2.2"/>
-    <circle cx="86.8" cy="57.3" r="2.2"/>
   </g>
   <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
     <text x="67" y="116">DC+</text>

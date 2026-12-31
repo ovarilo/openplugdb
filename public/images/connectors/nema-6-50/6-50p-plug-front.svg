@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
   <title id="title">NEMA 6-50P plug (male), ground pin down, mating face</title>
-  <desc id="desc">Schematic front view looking at the blades, with the ground pin down. Wide vertical hot blade left, narrow vertical hot blade right, ground pin below. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow blades 25.4 mm between centres, 12.7 mm and 8 mm by 2.5 mm, and a 7.9 mm ground contact 20.6 mm from the blade line. The body outline is not to scale; the ground pin is simplified to a circle. The two hot contacts are not told apart by the cited chart: L1 is placed on the left.</desc>
+  <desc id="desc">Schematic front view looking at the blades, with the ground pin down. Wide vertical hot blade left, narrow vertical hot blade right, ground pin below. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow blades 25.4 mm between centres, 12.7 mm and 8 mm by 2.5 mm, and a 7.9 mm ground contact 20.6 mm from the blade line. The body outline is not to scale; the ground pin is simplified to a circle. The cited chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, the same for the plug and the receptacle, so that contacts with the same label mate.</desc>
   <g fill="none" stroke="#1c2430" stroke-width="3">
     <circle cx="100" cy="97" r="80"/>
   </g>

@@ -36,16 +36,17 @@ connector page shows icons in their own "Icons" block). See [Icons](#icons) belo
 
 ## Style
 
-| Element            | Rendering                                                                                                 |
-| ------------------ | --------------------------------------------------------------------------------------------------------- |
-| Outline            | stroke `#1c2430`, width 3, no fill                                                                        |
-| Male contact (pin) | filled circle `#1c2430`, white label inside when it fits                                                  |
-| Female contact     | ring (stroke `#1c2430`, width 3), dark label inside when it fits                                          |
-| Sexless contact    | filled bar (e.g. Schuko earthing clips)                                                                   |
-| Labels             | `system-ui, sans-serif`, 10 px bold; small contacts labelled outside, with a 1 px leader line when needed |
-| Secondary outline  | stroke width 1 (inner edges, insulating tubes)                                                            |
-| Caption            | "MATING FACE · MALE/FEMALE/MIXED", 9 px, `#5a6472`, at the bottom                                         |
-| Canvas             | `viewBox` 200 wide, no `width`/`height`, transparent background                                           |
+| Element             | Rendering                                                                                                 |
+| ------------------- | --------------------------------------------------------------------------------------------------------- |
+| Outline             | stroke `#1c2430`, width 3, no fill                                                                        |
+| Male contact (pin)  | filled circle `#1c2430`, white label inside when it fits                                                  |
+| Female contact      | ring (stroke `#1c2430`, width 3), dark label inside when it fits                                          |
+| Sexless contact     | filled bar (e.g. Schuko earthing clips)                                                                   |
+| Unassigned position | dashed circle, 1 px stroke: a position without a name, which may be empty                                 |
+| Labels              | `system-ui, sans-serif`, 10 px bold; small contacts labelled outside, with a 1 px leader line when needed |
+| Secondary outline   | stroke width 1 (inner edges, insulating tubes)                                                            |
+| Caption             | "MATING FACE · MALE/FEMALE/MIXED", 9 px, `#5a6472`, at the bottom                                         |
+| Canvas              | `viewBox` 200 wide, no `width`/`height`, transparent background                                           |
 
 Contact labels use the ids of the variant (`L1`, `N`, `PE`, `CP`, `PP`, `DC+`, `DC−`…). Unassigned
 positions use `L/N`. A face that carries male and female contacts together (`contactGender: mixed`,

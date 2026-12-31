@@ -277,7 +277,7 @@
     "lastVerified": "2026-12-31",
     "notes": [
       "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-      "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
+      "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, L1 on the left of the plug and on the right of the receptacle, so that contacts with the same label mate.",
       "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
       "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
     ]
