@@ -202,9 +202,10 @@
           "examples": [
             "male",
             "female",
-            "sexless"
+            "sexless",
+            "unknown"
           ],
-          "description": "Pin (male), sleeve/receptacle (female), or sexless for flat or spring contacts that mate by surface contact (e.g. Schuko earthing clips and strips)."
+          "description": "Pin (male), sleeve/receptacle (female), or sexless for flat or spring contacts that mate by surface contact (e.g. Schuko earthing clips and strips). 'unknown' when the contact is documented but not its gender."
         },
         "form": {
           "type": "string",
@@ -362,8 +363,10 @@
           "examples": [
             "line_to_neutral",
             "line_to_line",
+            "pole_to_pole",
             "dc"
-          ]
+          ],
+          "description": "pole_to_pole: single-phase only, voltage between the two power poles when the second one can be a line or the neutral."
         }
       }
     },

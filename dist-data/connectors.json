@@ -2,7 +2,7 @@
   "name": "OpenPlugDB",
   "schemaVersion": "1.0.0",
   "datasetVersion": "0.2.0",
-  "datasetRevision": "7156ecf6d8416358f287937d09e84c01ca07f1f0435505be1575927136718654",
+  "datasetRevision": "71c83ed4052d501e5e07c2037bab64ada88993639b62a9d48236f37637ff5d75",
   "license": "CC0-1.0",
   "schema": "https://openplugdb.org/schemas/export/v1/connectors.schema.json",
   "families": [
@@ -881,7 +881,7 @@
       ],
       "category": "ev",
       "subcategory": "ac-charging",
-      "description": "Conductive vehicle coupler of the first modern North American electric vehicles, such as the Ford Ranger EV and the Honda EV Plus. SAE J1772 used it from 1996 and dropped it for the round Type 1 connector in 2009.",
+      "description": "Conductive vehicle coupler of the first modern North American electric vehicles, such as the Ford Ranger EV and the Honda EV Plus. SAE J1772 described it from 1996 and dropped it for the round Type 1 connector in 2009.",
       "status": "obsolete",
       "regions": [
         "north_america"
@@ -912,9 +912,32 @@
           "name": "Avcon vehicle inlet",
           "role": "vehicle_inlet",
           "contactGender": "unknown",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "L1",
+              "label": "L1",
+              "gender": "unknown"
+            },
+            {
+              "id": "L2-N",
+              "label": "L2/N",
+              "gender": "unknown"
+            },
+            {
+              "id": "PE",
+              "label": "Ground",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "Control pilot",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Three serial data contacts are optional on the standard (AC) inlet; they are not recorded."
+          ],
           "electricalProfiles": [
             "ac"
           ],
@@ -932,10 +955,33 @@
           "name": "Avcon vehicle connector",
           "role": "vehicle_connector",
           "contactGender": "unknown",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "L1",
+              "label": "L1",
+              "gender": "unknown"
+            },
+            {
+              "id": "L2-N",
+              "label": "L2/N",
+              "gender": "unknown"
+            },
+            {
+              "id": "PE",
+              "label": "Ground",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "Control pilot",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
           "mechanicalNotes": [
-            "Six contacts in the 2001 edition of SAE J1772; the 1996 version had eleven, two of them for DC."
+            "Pressure type contacts; the ground makes first and breaks last, the control pilot makes last and breaks first (SAE J1772, sections 8.6 and 8.7.5).",
+            "A latch prevents accidental decoupling (section 8.2.5).",
+            "Three serial data contacts are optional on the standard (AC) connector; they are not recorded."
           ],
           "electricalProfiles": [
             "ac"
@@ -958,21 +1004,39 @@
           "supply": "single_phase",
           "phases": 1,
           "neutral": null,
-          "protectiveEarth": null,
-          "voltage": null,
-          "current": null,
-          "frequencyHz": null,
+          "protectiveEarth": true,
+          "voltage": {
+            "qualifier": "rated",
+            "value": 300,
+            "reference": "pole_to_pole"
+          },
+          "current": {
+            "qualifier": "rated",
+            "value": 40
+          },
+          "frequencyHz": [
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "Voltage and current are unknown. Wikipedia mentions about 6 kW from a 208–240 V, 40 A circuit, without a source."
+            "Rating of the AC power contacts: 40 A, 300 V AC between the two poles (SAE J1772, table 8).",
+            "AC level 2 uses 208 to 240 V single-phase at 32 A continuous on a 40 A breaker, and AC level 1 uses 120 V at 12 A (table 1).",
+            "The second power contact is L2 or N, depending on the supply.",
+            "The control pilot contact is rated 15 A, 60 V DC."
           ],
-          "contactFunctions": null,
+          "contactFunctions": {
+            "L1": "line",
+            "L2-N": "line_or_neutral",
+            "PE": "protective_earth",
+            "CP": "control_pilot"
+          },
           "standardRef": "sae-j1772-2001",
           "jurisdiction": null,
           "sourceRefs": [
-            "wikipedia-avcon"
+            "sae-j1772-2001-08",
+            "carb-isor-2001"
           ],
-          "confidence": "low"
+          "confidence": "medium"
         }
       ],
       "mappings": {
@@ -1042,13 +1106,22 @@
       },
       "sources": [
         {
-          "id": "wikipedia-avcon",
-          "title": "Avcon",
-          "publisher": "Wikipedia",
-          "type": "encyclopedia",
-          "url": "https://en.wikipedia.org/wiki/Avcon",
+          "id": "sae-j1772-2001-08",
+          "title": "SAE J1772, text of August 2001 before publication: sections 4, 5 and 8, tables 1, 2 and 6 to 9",
+          "publisher": "SAE International (copy hosted by a third party)",
+          "type": "standard",
+          "url": "https://citroen-ami.it/wp-content/uploads/2021/01/finalsaej1772.pdf",
           "accessed": "2026-12-31",
-          "note": "Secondary source."
+          "note": "Marked \"REV. MONTH01\" and \"Revised 2001-August\". The published edition is dated November 2001 and was not compared. The California Air Resources Board used to host a file of the same name. Facts only."
+        },
+        {
+          "id": "carb-isor-2001",
+          "title": "Staff report on standardising battery electric vehicle charging, 2001 (pages 21 to 26)",
+          "publisher": "California Air Resources Board",
+          "type": "regulation",
+          "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/charger/isor.pdf",
+          "accessed": "2026-12-31",
+          "note": "States that the revised SAE J1772 moves the Avcon butt and pin connector into its main body; confirms the level 1 and 2 figures and that no high-power version was on sale."
         },
         {
           "id": "sae-j1772-200111",
@@ -1058,15 +1131,27 @@
           "url": "https://saemobilus.sae.org/content/J1772_200111",
           "accessed": "2026-12-31",
           "note": "Listing only: designation, date and title, seen in search results."
+        },
+        {
+          "id": "wikipedia-avcon",
+          "title": "Avcon",
+          "publisher": "Wikipedia",
+          "type": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Avcon",
+          "accessed": "2026-12-31",
+          "note": "Secondary source for the history and the vehicles."
         }
       ],
       "verification": {
-        "status": "incomplete",
+        "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "SAE J1772:2001 was not reviewed: ratings, contact names, genders and layout are unknown.",
-          "The 1996 version with DC contacts is not modelled.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "The values come from the August 2001 text of SAE J1772, not from the published November 2001 edition.",
+          "SAE J1772 does not name Avcon in the text reviewed; the link rests on the staff report of the California Air Resources Board.",
+          "The DC configuration (two more contacts, rated 400 A and 600 V DC in table 8) is not modelled: the staff report says that no high-power version was on sale.",
+          "Wikipedia gives six contacts for the 2001 edition; the text reviewed has nine positions, four of them required for AC. The text is kept.",
+          "Contact genders are unknown: the text only speaks of pressure type contacts, and the staff report of a butt and pin connector.",
+          "No face is drawn: the figures of the standard were not reviewed."
         ]
       }
     },
@@ -5591,46 +5676,48 @@
           "id": "vehicle-inlet",
           "name": "ChaoJi vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
+          "contactGender": "unknown",
           "contacts": [
             {
               "id": "DC+",
               "label": "DC+",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "DC-",
               "label": "DC−",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "PE",
               "label": "PE",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "CC1",
               "label": "CC1",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "CC2",
               "label": "CC2",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "S+",
               "label": "S+",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "S-",
               "label": "S−",
-              "gender": "female"
+              "gender": "unknown"
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "The locking mechanism is on the vehicle side."
+          ],
           "electricalProfiles": [
             "dc-gb-t",
             "dc-iec"
@@ -5648,42 +5735,42 @@
           "id": "vehicle-connector",
           "name": "ChaoJi vehicle connector",
           "role": "vehicle_connector",
-          "contactGender": "male",
+          "contactGender": "unknown",
           "contacts": [
             {
               "id": "DC+",
               "label": "DC+",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "DC-",
               "label": "DC−",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "PE",
               "label": "PE",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "CC1",
               "label": "CC1",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "CC2",
               "label": "CC2",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "S+",
               "label": "S+",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "S-",
               "label": "S−",
-              "gender": "male"
+              "gender": "unknown"
             }
           ],
           "keying": null,
@@ -5911,15 +5998,24 @@
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/ChaoJi",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the contact names and genders."
+          "note": "Secondary source; says that the inlet is female, citing a 2019 CHAdeMO presentation that could not be opened."
+        },
+        {
+          "id": "worldstandards-chaoji",
+          "title": "ChaoJi (CHAdeMO 3.1)",
+          "publisher": "WorldStandards",
+          "type": "reference_database",
+          "url": "https://www.worldstandards.eu/cars/connector-types/chaoji/",
+          "accessed": "2026-12-31",
+          "note": "Secondary source for the female inlet and the lock on the vehicle side."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Contact genders (female inlet, male connector) rest on Wikipedia only.",
-          "Table 3 of GB/T 20234.4-2023 (contact ratings) was not reviewed.",
+          "Contact genders are unknown. Wikipedia and WorldStandards call the inlet female, but Wikipedia says the same of the Type 6 and Type 7 inlets, whose standards draw pins on the inlet. The standards text reviewed for ChaoJi does not state the genders.",
+          "Table 3 of GB/T 20234.4-2023 (contact ratings) and Annex AA.43 of IEC 62196-3:2026 (contacts of configuration GG) were not reviewed.",
           "Ultra-ChaoJi, a larger coupler under development, is a different interface and is not modelled.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
@@ -12946,7 +13042,7 @@
           "designation": "IS 17017 (Part 2/Sec 6)",
           "edition": "2021",
           "title": "Electric Vehicle Conductive Charging System – Part 2, Section 6: Dimensional compatibility requirements for DC pin and contact-tube vehicle couplers intended to be used for DC EV supply equipment where protection relies on electrical separation",
-          "scope": "Indian standard for the same coupler; not reviewed"
+          "scope": "Indian standard for the coupler, prepared from the committee draft (CDV) of IEC 62196-6 (table 601, standard sheets)"
         }
       ],
       "relations": [
@@ -12961,62 +13057,6 @@
           "id": "vehicle-inlet",
           "name": "Light EV DC vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
-          "contacts": [
-            {
-              "id": "DC+",
-              "label": "DC+",
-              "gender": "female"
-            },
-            {
-              "id": "DC-",
-              "label": "DC−",
-              "gender": "female"
-            },
-            {
-              "id": "CP",
-              "label": "CPW",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-H",
-              "label": "CAN HI",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-L",
-              "label": "CAN LO",
-              "gender": "female"
-            },
-            {
-              "id": "AUX+",
-              "label": "+12 V",
-              "gender": "female"
-            },
-            {
-              "id": "AUX-",
-              "label": "0 V",
-              "gender": "female"
-            }
-          ],
-          "keying": null,
-          "mechanicalNotes": [],
-          "electricalProfiles": [
-            "dc"
-          ],
-          "matesWith": [
-            {
-              "family": "iec-62196-6",
-              "variant": "vehicle-connector"
-            }
-          ],
-          "visuals": [],
-          "matedBy": []
-        },
-        {
-          "id": "vehicle-connector",
-          "name": "Light EV DC vehicle connector",
-          "role": "vehicle_connector",
           "contactGender": "male",
           "contacts": [
             {
@@ -13055,9 +13095,67 @@
               "gender": "male"
             }
           ],
-          "keying": null,
+          "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
           "mechanicalNotes": [
-            "The latching device is on the vehicle connector."
+            "Recessed pins with an insulating cap on the power contacts (standard sheet 6-a of IS 17017-2-6)."
+          ],
+          "electricalProfiles": [
+            "dc"
+          ],
+          "matesWith": [
+            {
+              "family": "iec-62196-6",
+              "variant": "vehicle-connector"
+            }
+          ],
+          "visuals": [],
+          "matedBy": []
+        },
+        {
+          "id": "vehicle-connector",
+          "name": "Light EV DC vehicle connector",
+          "role": "vehicle_connector",
+          "contactGender": "female",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "female"
+            },
+            {
+              "id": "CP",
+              "label": "CPW",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-H",
+              "label": "CAN HI",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-L",
+              "label": "CAN LO",
+              "gender": "female"
+            },
+            {
+              "id": "AUX+",
+              "label": "+12 V",
+              "gender": "female"
+            },
+            {
+              "id": "AUX-",
+              "label": "0 V",
+              "gender": "female"
+            }
+          ],
+          "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
+          "mechanicalNotes": [
+            "The latching device is on the vehicle connector (IEC 62196-6 clause 14.601)."
           ],
           "electricalProfiles": [
             "dc"
@@ -13091,7 +13189,7 @@
           },
           "maxPowerKw": null,
           "conditions": [
-            "Cable assemblies are rated 16, 20, 50, 70 or 100 A.",
+            "Cable assemblies are rated 16, 20, 50, 70 or 100 A (clause 5.2.1).",
             "Signal, communication and auxiliary contacts are rated 30 V, 2 A.",
             "The 12 V auxiliary supply contacts have no function in the OpenPlugDB vocabulary and are left out of contactFunctions.",
             "There is no protective earth contact: protection relies on electrical separation."
@@ -13107,7 +13205,9 @@
           "jurisdiction": "IEC",
           "sourceRefs": [
             "iec-62196-6-sample",
-            "iec-62196-6-abstract"
+            "iec-62196-6-abstract",
+            "is-17017-2-6-text",
+            "amphenol-lev"
           ],
           "confidence": "high"
         }
@@ -13146,7 +13246,8 @@
           "publisher": "IEC (via iTeh Standards)",
           "type": "standard",
           "url": "https://cdn.standards.iteh.ai/samples/101847/e00202b4235b426991f3b382cb55eebd/IEC-62196-6-2022.pdf",
-          "accessed": "2026-12-31"
+          "accessed": "2026-12-31",
+          "note": "Clauses 5 and 14.601, table 601; the standard sheets are not in the sample."
         },
         {
           "id": "iec-62196-6-abstract",
@@ -13155,6 +13256,15 @@
           "type": "standard_abstract",
           "url": "https://webstore.iec.ch/en/publication/62552",
           "accessed": "2026-12-31"
+        },
+        {
+          "id": "is-17017-2-6-text",
+          "title": "IS 17017 (Part 2/Sec 6):2021: foreword, table 601 and standard sheets 6-a and 6-b",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
+          "type": "standard",
+          "url": "https://archive.org/details/gov.in.is.17017.2.6.2021",
+          "accessed": "2026-12-31",
+          "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. The sheets show the pins on the inlet and the contact tubes on the connector. Facts only."
         },
         {
           "id": "bis-is-17017-2-6",
@@ -13166,24 +13276,33 @@
           "note": "Title and year; the page lists the standard as indigenous, without an IEC equivalent."
         },
         {
+          "id": "amphenol-lev",
+          "title": "LEV charging connectors and inlet, datasheet",
+          "publisher": "Amphenol Communications Solutions",
+          "type": "manufacturer",
+          "url": "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/power/pwr-lev-charging-connectors-inlet.pdf",
+          "accessed": "2026-12-31",
+          "note": "Type 6 under both IS 17017-2-6 and IEC 62196-6: two power and five signal contacts, 120 V, 20 to 100 A."
+        },
+        {
           "id": "wikipedia-type-6",
           "title": "Type 6 connector",
           "publisher": "Wikipedia",
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/Type_6_connector",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the genders and for the link between IS 17017-2-6 and IEC 62196-6."
+          "note": "Secondary source for the name Type 6; its contact genders and list of contacts contradict the standard and are not used."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The link between IS 17017-2-6 and IEC 62196-6 rests on Wikipedia; the BIS page names no IEC equivalent, although the titles match.",
-          "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of IEC 62196-6 is kept.",
-          "Contact genders (female inlet, male connector) rest on Wikipedia.",
+          "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared, so the family stays partial.",
+          "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
           "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "The inlet has the pins and the connector the contact tubes, as drawn on the standard sheets of IS 17017-2-6. Wikipedia states the opposite, without a citation.",
+          "No face is drawn yet: standard sheets 6-a and 6-b of IS 17017-2-6 give the layout and dimensions."
         ]
       }
     },
@@ -14619,10 +14738,14 @@
             "qualifier": "rated",
             "value": 16
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "Rating of standard sheet 2-IIIa: 16 A, 250 V single-phase, one pilot contact."
+            "Rating of standard sheet 2-IIIa: 16 A, 250 V single-phase, one pilot contact.",
+            "Scame, which designed the connector, gives 16 A, 200 to 250 V, 50/60 Hz for Type 3A."
           ],
           "contactFunctions": {
             "L1": "line",
@@ -14634,9 +14757,10 @@
           "jurisdiction": null,
           "sourceRefs": [
             "iec-62196-2-2025-sample",
-            "wikipedia-type-3"
+            "scame-ev-catalogue",
+            "scame-200-01644"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -14790,6 +14914,24 @@
           "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
         },
         {
+          "id": "scame-ev-catalogue",
+          "title": "Scame electric vehicle charging catalogue (pages 17, 18 and 26)",
+          "publisher": "Scame (via Dijkman)",
+          "type": "manufacturer",
+          "url": "https://www.dijkman.com/files/content/scame-ev-stekkers-20190520091453.pdf",
+          "accessed": "2026-12-31",
+          "note": "Type 3A: 16 A, 200-250 V AC, 50-60 Hz, contacts L, N, PE and CP."
+        },
+        {
+          "id": "scame-200-01644",
+          "title": "Type 3A connector 200.01644, product page",
+          "publisher": "Scame",
+          "type": "manufacturer",
+          "url": "https://www.scame.com/web/scame-global/p/200.01644",
+          "accessed": "2026-12-31",
+          "note": "Names Type 3A under EN IEC 62196-2: 16 A, 230 V, 50/60 Hz."
+        },
+        {
           "id": "wikipedia-type-3",
           "title": "Type 3 connector",
           "publisher": "Wikipedia",
@@ -14803,12 +14945,12 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "IEC 62196-2 does not use the name 3A in the sample reviewed: sheet 2-IIIa is taken as Type 3A because both are 16 A single-phase with a single pilot contact.",
+          "IEC 62196-2 does not use the name 3A in the sample reviewed. Sheet 2-IIIa is taken as Type 3A because Scame sells its Type 3A under IEC 62196-2 with the same rating and contacts: 16 A single-phase, one pilot contact.",
           "IEC 62196-2 also gives these ratings for a Type 3 vehicle connector; the vehicle side is not modelled, as the reviewed sources do not describe it.",
           "Status left unknown: Wikipedia calls the type superseded, but IEC 62196-2:2025 still specifies configuration type 3.",
           "Keying and contact layout come from the standard sheets, which were not reviewed.",
           "No face is drawn: no reviewed source shows this mating face in enough detail.",
-          "Frequency is not stated by the cited sources."
+          "Part genders (male plug, female socket-outlet) rest on Wikipedia."
         ]
       }
     },
@@ -14988,7 +15130,7 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Schneider Electric gives 32 A for the seven-pin connector.",
+            "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Scame and Schneider Electric give 32 A at most for the seven-contact connector.",
             "Single-phase charging uses contacts L1 and N."
           ],
           "contactFunctions": {
@@ -15002,6 +15144,7 @@
           "jurisdiction": null,
           "sourceRefs": [
             "iec-62196-2-2025-sample",
+            "scame-ev-catalogue",
             "schneider-ev-connection"
           ],
           "confidence": "medium"
@@ -15026,7 +15169,7 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
+            "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A. Scame sells Type 3C for 16 to 32 A, and Schneider Electric gives 32 A: the 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
           ],
           "contactFunctions": {
             "L1": "line",
@@ -15041,6 +15184,7 @@
           "jurisdiction": null,
           "sourceRefs": [
             "iec-62196-2-2025-sample",
+            "scame-ev-catalogue",
             "schneider-ev-connection"
           ],
           "confidence": "medium"
@@ -15208,6 +15352,15 @@
           "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
         },
         {
+          "id": "scame-ev-catalogue",
+          "title": "Scame electric vehicle charging catalogue (pages 25 and 26)",
+          "publisher": "Scame (via Dijkman)",
+          "type": "manufacturer",
+          "url": "https://www.dijkman.com/files/content/scame-ev-stekkers-20190520091453.pdf",
+          "accessed": "2026-12-31",
+          "note": "Type 3C: 16 to 32 A, 400 V AC, contacts 3P+N+PE+CP+PP."
+        },
+        {
           "id": "schneider-ev-connection",
           "title": "Connection system for EV charging stations (in French), comparison of connector types 1, 2 and 3",
           "publisher": "Schneider Electric (via Éduscol STI)",
@@ -15230,14 +15383,15 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with seven contacts.",
-          "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 500 V in the Schneider Electric document. The IEC values are kept.",
+          "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with the seven contacts that Scame lists for Type 3C. Their currents differ (63 A for the sheet, 32 A for the parts sold).",
+          "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 400 V in the Scame catalogue, 500 V in the Schneider Electric document. The IEC values are kept.",
           "The vehicle side (vehicle connector and inlet) is not modelled: the reviewed sources do not describe it.",
           "Standard sheet 2-IIIb (32 A, 250 V, single-phase, two pilot contacts, no L2 or L3) is not modelled.",
           "Contact 7 is named \"PP or CS\" in IEC 62196-2; it is recorded as PP.",
           "The standard sheets were not reviewed, so the keying is null.",
           "No face is drawn: no reviewed source shows this mating face in enough detail.",
-          "Frequency is not stated by the cited sources."
+          "Frequency is not stated by the cited sources.",
+          "Part genders (male plug, female socket-outlet) rest on Wikipedia."
         ]
       }
     },
@@ -15777,75 +15931,6 @@
           "id": "vehicle-inlet",
           "name": "LECCS vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
-          "contacts": [
-            {
-              "id": "DC+",
-              "label": "DC+",
-              "gender": "female"
-            },
-            {
-              "id": "DC-",
-              "label": "DC−",
-              "gender": "female"
-            },
-            {
-              "id": "L",
-              "label": "L1",
-              "gender": "female"
-            },
-            {
-              "id": "N",
-              "label": "N",
-              "gender": "female"
-            },
-            {
-              "id": "PE",
-              "label": "PE",
-              "gender": "female"
-            },
-            {
-              "id": "CP",
-              "label": "CP",
-              "gender": "female"
-            },
-            {
-              "id": "PP",
-              "label": "PP",
-              "gender": "female"
-            },
-            {
-              "id": "CAN+",
-              "label": "CAN+",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-",
-              "label": "CAN−",
-              "gender": "female"
-            }
-          ],
-          "keying": null,
-          "mechanicalNotes": [
-            "The latch is on the vehicle inlet."
-          ],
-          "electricalProfiles": [
-            "ac-1ph",
-            "dc"
-          ],
-          "matesWith": [
-            {
-              "family": "is-17017-2-7",
-              "variant": "vehicle-connector"
-            }
-          ],
-          "visuals": [],
-          "matedBy": []
-        },
-        {
-          "id": "vehicle-connector",
-          "name": "LECCS vehicle connector",
-          "role": "vehicle_connector",
           "contactGender": "male",
           "contacts": [
             {
@@ -15894,7 +15979,77 @@
               "gender": "male"
             }
           ],
-          "keying": null,
+          "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
+          "mechanicalNotes": [
+            "The latching means are on the vehicle inlet (standard sheet 7A).",
+            "Recessed pins; the DC contacts have an insulating cap (standard sheet 7A)."
+          ],
+          "electricalProfiles": [
+            "ac-1ph",
+            "dc"
+          ],
+          "matesWith": [
+            {
+              "family": "is-17017-2-7",
+              "variant": "vehicle-connector"
+            }
+          ],
+          "visuals": [],
+          "matedBy": []
+        },
+        {
+          "id": "vehicle-connector",
+          "name": "LECCS vehicle connector",
+          "role": "vehicle_connector",
+          "contactGender": "female",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "female"
+            },
+            {
+              "id": "L",
+              "label": "L1",
+              "gender": "female"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "female"
+            },
+            {
+              "id": "PE",
+              "label": "PE",
+              "gender": "female"
+            },
+            {
+              "id": "CP",
+              "label": "CP",
+              "gender": "female"
+            },
+            {
+              "id": "PP",
+              "label": "PP",
+              "gender": "female"
+            },
+            {
+              "id": "CAN+",
+              "label": "CAN+",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-",
+              "label": "CAN−",
+              "gender": "female"
+            }
+          ],
+          "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
           "mechanicalNotes": [
             "On an AC-only connector DC+ and DC− are optional; on a DC-only connector L1 and N are optional."
           ],
@@ -16029,11 +16184,11 @@
         {
           "id": "is-17017-2-7-text",
           "title": "IS 17017 (Part 2/Sec 7):2023",
-          "publisher": "Bureau of Indian Standards",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
           "type": "standard",
-          "url": "https://services.bis.gov.in/tmp/1734851980.pdf",
+          "url": "https://archive.org/details/gov.in.is.17017.2.7.2023",
           "accessed": "2026-12-31",
-          "note": "Ratings and tables 701 to 703; facts only."
+          "note": "Ratings, tables 701 to 703 and standard sheets 7A and 7B, which show the pins on the inlet and the contact tubes on the connector; facts only."
         },
         {
           "id": "wikipedia-type-7",
@@ -16042,17 +16197,16 @@
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/Type_7_connector",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the names, the genders and the position of the latch."
+          "note": "Secondary source for the names; its contact genders contradict the standard and are not used."
         }
       ],
       "verification": {
-        "status": "partial",
+        "status": "verified",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Contact genders (female inlet, male connector) rest on Wikipedia; the text of the standard reviewed does not state them.",
-          "Standard sheets 7A to 7C (dimensions) were not reviewed.",
+          "The inlet has the pins and the connector the contact tubes, as drawn on standard sheets 7A and 7B. Wikipedia states the opposite, without a citation.",
           "Frequency is not stated by the standard text reviewed.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "No face is drawn yet: standard sheets 7A and 7B give the layout and dimensions."
         ]
       }
     },
@@ -16638,7 +16792,43 @@
           "name": "MCS vehicle inlet",
           "role": "vehicle_inlet",
           "contactGender": "male",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "male"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "male"
+            },
+            {
+              "id": "PE",
+              "label": "PE",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "CP",
+              "gender": "unknown"
+            },
+            {
+              "id": "PP",
+              "label": "PP",
+              "gender": "unknown"
+            },
+            {
+              "id": "PHY1",
+              "label": "PHY1",
+              "gender": "unknown"
+            },
+            {
+              "id": "PHY2",
+              "label": "PHY2",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
           "mechanicalNotes": [
             "The DC contacts of the configuration HH inlet are pins: IEC TS 63379 Annex C specifies DC pins for the vehicle inlet reference device.",
@@ -16662,7 +16852,43 @@
           "name": "MCS vehicle connector",
           "role": "vehicle_connector",
           "contactGender": "female",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "female"
+            },
+            {
+              "id": "PE",
+              "label": "PE",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "CP",
+              "gender": "unknown"
+            },
+            {
+              "id": "PP",
+              "label": "PP",
+              "gender": "unknown"
+            },
+            {
+              "id": "PHY1",
+              "label": "PHY1",
+              "gender": "unknown"
+            },
+            {
+              "id": "PHY2",
+              "label": "PHY2",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
           "mechanicalNotes": [
             "Tethered to the charger; the cable assembly may use thermal transport (active cooling) and thermal sensing.",
@@ -16706,13 +16932,18 @@
             "Configuration HH has inlet reference devices for 1000, 1500, 2000, 2500 and 3000 A (IEC TS 63379 Annex C).",
             "Charging communication uses 10BASE-T1S single-pair Ethernet on dedicated contacts and ISO 15118-20 only (CharIN recommendation)."
           ],
-          "contactFunctions": null,
+          "contactFunctions": {
+            "DC+": "dc_positive",
+            "DC-": "dc_negative",
+            "PE": "protective_earth"
+          },
           "standardRef": "iec-ts-63379-2026",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-ts-63379-2026-abstract",
             "iec-ts-63379-2026-preview",
-            "charin-mcs-2-0"
+            "charin-mcs-2-0",
+            "nrel-mcs-4th-event"
           ],
           "confidence": "high"
         }
@@ -16800,6 +17031,24 @@
       },
       "sources": [
         {
+          "id": "nrel-mcs-4th-event",
+          "title": "CharIN Megawatt Charging System: 4th Event Summary Report, NREL/TP-5400-89238 (2024-05), pages 1, 25 and 26",
+          "publisher": "National Renewable Energy Laboratory",
+          "type": "other",
+          "url": "https://nrel.gov/docs/fy24osti/89238.pdf",
+          "accessed": "2026-12-31",
+          "note": "Names the seven contacts of the prototypes tested and gives the connector socket terminals."
+        },
+        {
+          "id": "chargebyte-ccy",
+          "title": "Charge Control Y, hardware documentation: MCS pins",
+          "publisher": "chargebyte",
+          "type": "manufacturer",
+          "url": "https://docs.chargebyte.com/projects/everest-charge-control-y/en/everest_charge_control_y_0.0.3/hardware.html",
+          "accessed": "2026-12-31",
+          "note": "Names the signals 10BASE-T1S P and N, Charge Enable (CE) and Insertion Detection (ID)."
+        },
+        {
           "id": "iec-ts-63379-2026-abstract",
           "title": "IEC TS 63379:2026 (edition 1.0) publication page and abstract",
           "publisher": "IEC Webstore",
@@ -16835,11 +17084,12 @@
         }
       ],
       "verification": {
-        "status": "incomplete",
-        "lastVerified": "2026-11-08",
+        "status": "partial",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "The contact set and contact functions are not recorded: IEC TS 63379 Table 2 (interface overview) and the standard sheets were not reviewed. Secondary sources describe seven contacts (DC+, DC−, PE and four signal or communication contacts) without a primary confirmation of their names.",
-          "Contact genders are inferred from the IEC TS 63379 table of contents (DC pins in the configuration HH vehicle inlet reference device); the genders of the signal and PE contacts are not confirmed.",
+          "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The high confidence of the DC profile covers its ratings, not the contacts.",
+          "No function is recorded for CP, PP, PHY1 and PHY2: these are the labels of the NREL prototypes, and no normative source for their functions was reviewed. chargebyte names four signals 10BASE-T1S P, 10BASE-T1S N, CE and ID; which contact carries which is not confirmed.",
+          "The DC contacts are pins on the inlet (IEC TS 63379 Annex C) and sockets on the connector (NREL report); the genders of the signal and PE contacts are not confirmed.",
           "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
           "No face is drawn: no source depicting the mating faces was reviewed.",
           "Open Charge Map has no MCS connection type in the pinned reference data.",
@@ -21172,11 +21422,19 @@
       "countries": [],
       "standards": [
         {
-          "id": "sae-j3105",
+          "id": "sae-j3105-2020",
           "designation": "SAE J3105",
           "edition": "2020-01",
           "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
-          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection"
+          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection (edition of the recorded ratings)"
+        },
+        {
+          "id": "sae-j3105-2023",
+          "designation": "SAE J3105",
+          "edition": "2023-05",
+          "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
+          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection (current edition, ratings not reviewed)",
+          "url": "https://saemobilus.sae.org/content/j3105_202305"
         },
         {
           "id": "en-50696",
@@ -21291,8 +21549,8 @@
           "name": "DC, SAE J3105 level 1",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -21306,20 +21564,19 @@
           "maxPowerKw": {
             "value": 350,
             "sourceRefs": [
-              "wikipedia-j3105"
+              "epri-j3105-2020"
             ]
           },
-          "conditions": [],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "conditions": [
+            "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
+          ],
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
-            "wikipedia-j3105"
+            "epri-j3105-2020"
           ],
           "confidence": "medium"
         },
@@ -21328,8 +21585,8 @@
           "name": "DC, SAE J3105 level 2",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -21343,20 +21600,19 @@
           "maxPowerKw": {
             "value": 1200,
             "sourceRefs": [
-              "wikipedia-j3105"
+              "epri-j3105-2020"
             ]
           },
-          "conditions": [],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "conditions": [
+            "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
+          ],
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
-            "wikipedia-j3105"
+            "epri-j3105-2020"
           ],
           "confidence": "medium"
         },
@@ -21375,8 +21631,9 @@
           "current": null,
           "maxPowerKw": null,
           "conditions": [
-            "EN 50696 leaves the continuous current to the vehicle and the application.",
-            "EN 50696 also describes three-contact systems without a control pilot; they are not modelled."
+            "EN 50696 leaves the continuous current to the vehicle and the application (clause 4.1.3).",
+            "The coupler withstands a short-circuit of 12 000 000 A²s and a 30 kA peak (clause 4.1.4).",
+            "EN 50696 also describes three-contact systems without a control pilot (Annex KK); they are not modelled."
           ],
           "contactFunctions": {
             "DC+": "dc_positive",
@@ -21493,13 +21750,31 @@
       },
       "sources": [
         {
-          "id": "wikipedia-j3105",
-          "title": "SAE J3105",
-          "publisher": "Wikipedia",
-          "type": "encyclopedia",
-          "url": "https://en.wikipedia.org/wiki/SAE_J3105",
+          "id": "epri-j3105-2020",
+          "title": "SAE J3105 review, March 2020 (slides 2, 6 and 8 to 10)",
+          "publisher": "EPRI (Mark Kosowski)",
+          "type": "other",
+          "url": "https://assets.ctfassets.net/ucu418cgcnau/1Ktt4o78uHGFrzVB7p7BjK/416abbf7851dd964c1663ab69c082bcc/05_SAE_J3105_Review_Kosowski.pdf",
           "accessed": "2026-12-31",
-          "note": "Secondary source citing SAE J3105 for the ratings, contacts and variants."
+          "note": "Presentation of the 2020-01 edition: voltage range, the two power levels and the three supplements. It does not state the number of contacts."
+        },
+        {
+          "id": "sae-j3105-202305",
+          "title": "J3105_202305, publication page and scope",
+          "publisher": "SAE International",
+          "type": "standard_abstract",
+          "url": "https://saemobilus.sae.org/content/j3105_202305",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revised in May 2023; new editions stay backward compatible. The page gives no rating."
+        },
+        {
+          "id": "sae-j3105-2-202305",
+          "title": "J3105/2_202305, publication page",
+          "publisher": "SAE International",
+          "type": "standard_abstract",
+          "url": "https://saemobilus.sae.org/content/J3105/2_202305",
+          "accessed": "2026-12-31",
+          "note": "Interface supplement; the page gives no rating."
         },
         {
           "id": "en-50696-sample",
@@ -21525,7 +21800,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
-          "SAE J3105 and its supplements were not reviewed; the ratings come from Wikipedia.",
+          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation of the 2020-01 edition. The four contacts of the variants are those of EN 50696 (clause 4.1.1); no contact function is recorded for the SAE profiles.",
           "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
@@ -21552,11 +21827,19 @@
       "countries": [],
       "standards": [
         {
-          "id": "sae-j3105",
+          "id": "sae-j3105-2020",
           "designation": "SAE J3105",
           "edition": "2020-01",
           "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
-          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection"
+          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection (edition of the recorded ratings)"
+        },
+        {
+          "id": "sae-j3105-2023",
+          "designation": "SAE J3105",
+          "edition": "2023-05",
+          "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
+          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection (current edition, ratings not reviewed)",
+          "url": "https://saemobilus.sae.org/content/j3105_202305"
         },
         {
           "id": "en-50696",
@@ -21671,8 +21954,8 @@
           "name": "DC, SAE J3105 level 1",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -21686,20 +21969,19 @@
           "maxPowerKw": {
             "value": 350,
             "sourceRefs": [
-              "wikipedia-j3105"
+              "epri-j3105-2020"
             ]
           },
-          "conditions": [],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "conditions": [
+            "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
+          ],
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
-            "wikipedia-j3105"
+            "epri-j3105-2020"
           ],
           "confidence": "medium"
         },
@@ -21708,8 +21990,8 @@
           "name": "DC, SAE J3105 level 2",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -21723,20 +22005,19 @@
           "maxPowerKw": {
             "value": 1200,
             "sourceRefs": [
-              "wikipedia-j3105"
+              "epri-j3105-2020"
             ]
           },
-          "conditions": [],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "conditions": [
+            "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
+          ],
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
-            "wikipedia-j3105"
+            "epri-j3105-2020"
           ],
           "confidence": "medium"
         },
@@ -21755,8 +22036,9 @@
           "current": null,
           "maxPowerKw": null,
           "conditions": [
-            "EN 50696 leaves the continuous current to the vehicle and the application.",
-            "EN 50696 also describes three-contact systems without a control pilot; they are not modelled."
+            "EN 50696 leaves the continuous current to the vehicle and the application (clause 4.1.3).",
+            "The coupler withstands a short-circuit of 12 000 000 A²s and a 30 kA peak (clause 4.1.4).",
+            "EN 50696 also describes three-contact systems without a control pilot (Annex KK); they are not modelled."
           ],
           "contactFunctions": {
             "DC+": "dc_positive",
@@ -21882,13 +22164,31 @@
       },
       "sources": [
         {
-          "id": "wikipedia-j3105",
-          "title": "SAE J3105",
-          "publisher": "Wikipedia",
-          "type": "encyclopedia",
-          "url": "https://en.wikipedia.org/wiki/SAE_J3105",
+          "id": "epri-j3105-2020",
+          "title": "SAE J3105 review, March 2020 (slides 2, 6 and 8 to 10)",
+          "publisher": "EPRI (Mark Kosowski)",
+          "type": "other",
+          "url": "https://assets.ctfassets.net/ucu418cgcnau/1Ktt4o78uHGFrzVB7p7BjK/416abbf7851dd964c1663ab69c082bcc/05_SAE_J3105_Review_Kosowski.pdf",
           "accessed": "2026-12-31",
-          "note": "Secondary source citing SAE J3105 for the ratings, contacts and variants."
+          "note": "Presentation of the 2020-01 edition: voltage range, the two power levels and the three supplements. It does not state the number of contacts."
+        },
+        {
+          "id": "sae-j3105-202305",
+          "title": "J3105_202305, publication page and scope",
+          "publisher": "SAE International",
+          "type": "standard_abstract",
+          "url": "https://saemobilus.sae.org/content/j3105_202305",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revised in May 2023; new editions stay backward compatible. The page gives no rating."
+        },
+        {
+          "id": "sae-j3105-1-202305",
+          "title": "J3105/1_202305, publication page",
+          "publisher": "SAE International",
+          "type": "standard_abstract",
+          "url": "https://saemobilus.sae.org/content/J3105/1_202305",
+          "accessed": "2026-12-31",
+          "note": "Interface supplement; the page gives no rating."
         },
         {
           "id": "en-50696-sample",
@@ -21914,7 +22214,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
-          "SAE J3105 and its supplements were not reviewed; the ratings come from Wikipedia.",
+          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation of the 2020-01 edition. The four contacts of the variants are those of EN 50696 (clause 4.1.1); no contact function is recorded for the SAE profiles.",
           "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
           "EN 50696 Annex A describes several contact layouts (in-line and parallel bars, contact dome); the family does not separate them.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
@@ -24104,7 +24404,28 @@
           "name": "Tesla Roadster vehicle inlet",
           "role": "vehicle_inlet",
           "contactGender": "unknown",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "L1",
+              "label": "Power 1",
+              "gender": "unknown"
+            },
+            {
+              "id": "L2-N",
+              "label": "Power 2",
+              "gender": "unknown"
+            },
+            {
+              "id": "PE",
+              "label": "Ground",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "Pilot",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
           "mechanicalNotes": [],
           "electricalProfiles": [
@@ -24124,10 +24445,30 @@
           "name": "Tesla Roadster vehicle connector",
           "role": "vehicle_connector",
           "contactGender": "unknown",
-          "contacts": null,
+          "contacts": [
+            {
+              "id": "L1",
+              "label": "Power 1",
+              "gender": "unknown"
+            },
+            {
+              "id": "L2-N",
+              "label": "Power 2",
+              "gender": "unknown"
+            },
+            {
+              "id": "PE",
+              "label": "Ground",
+              "gender": "unknown"
+            },
+            {
+              "id": "CP",
+              "label": "Pilot",
+              "gender": "unknown"
+            }
+          ],
           "keying": null,
           "mechanicalNotes": [
-            "Four contacts: two for power, one for ground and one for the pilot signal.",
             "Held by a collar turned clockwise and a locking tab; releasing the lock interrupts the pilot signal, which stops charging."
           ],
           "electricalProfiles": [
@@ -24157,13 +24498,21 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "No rating of the connector itself was found. Example: the Tesla High Power Connector charges at 12 to 70 A from a 120 V or 240 V supply."
+            "No rating of the connector itself was found. Example: the Tesla High Power Connector takes a 208 to 240 V, 60 Hz single-phase supply and charges at up to 70 A.",
+            "The Tesla Mobile Connector charges at up to 15 A from 120 V, or 30 A from 240 V."
           ],
-          "contactFunctions": null,
+          "contactFunctions": {
+            "L1": "line",
+            "L2-N": "line_or_neutral",
+            "PE": "protective_earth",
+            "CP": "control_pilot"
+          },
           "standardRef": null,
           "jurisdiction": null,
           "sourceRefs": [
+            "tesla-roadster-hpc-installation",
             "tesla-roadster-hpc-manual",
+            "tesla-roadster-mobile-manual",
             "saxton-roadster"
           ],
           "confidence": "low"
@@ -24267,6 +24616,15 @@
       },
       "sources": [
         {
+          "id": "tesla-roadster-hpc-installation",
+          "title": "Roadster 2008 High Power Connector installation manual (pages 3, 4, 8 and 11)",
+          "publisher": "Tesla",
+          "type": "manufacturer",
+          "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_High_Power_Wall_Connector_Installation_Guide.pdf",
+          "accessed": "2026-12-31",
+          "note": "Supply voltage, frequency, two line terminals, ground bar and pilot connection of the wall unit."
+        },
+        {
           "id": "tesla-roadster-hpc-manual",
           "title": "Roadster 2008 High Power Wall Connector user manual",
           "publisher": "Tesla",
@@ -24274,6 +24632,14 @@
           "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_High_Power_Wall_Connector_Users_Manual.pdf",
           "accessed": "2026-12-31",
           "note": "Charging currents and locking procedure."
+        },
+        {
+          "id": "tesla-roadster-mobile-manual",
+          "title": "Roadster 2008 Mobile Connector user manual",
+          "publisher": "Tesla",
+          "type": "manufacturer",
+          "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_Mobile_Connector_Users_Manual.pdf",
+          "accessed": "2026-12-31"
         },
         {
           "id": "saxton-roadster",
@@ -24289,8 +24655,8 @@
         "status": "incomplete",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The contacts are null because no source gives their gender or position; their number and use come from one owner's blog.",
-          "Voltage and current are null: the manual rates the wall unit, not the connector.",
+          "The number and use of the four contacts come from one owner's blog; the wiring of Tesla's wall unit (two lines, ground, pilot) agrees. Their position and gender are unknown: the Tesla manuals do not describe them.",
+          "Voltage, current and frequency are null: the manuals rate the charging equipment, not the connector.",
           "HERE 26, 27 and 28 (deprecated Tesla wall and mobile connectors) may refer to this connector but do not say so; they are not mapped.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]

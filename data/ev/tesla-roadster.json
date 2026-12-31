@@ -23,7 +23,28 @@
       "name": "Tesla Roadster vehicle inlet",
       "role": "vehicle_inlet",
       "contactGender": "unknown",
-      "contacts": null,
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Power 1",
+          "gender": "unknown"
+        },
+        {
+          "id": "L2-N",
+          "label": "Power 2",
+          "gender": "unknown"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "unknown"
+        },
+        {
+          "id": "CP",
+          "label": "Pilot",
+          "gender": "unknown"
+        }
+      ],
       "keying": null,
       "mechanicalNotes": [],
       "electricalProfiles": ["ac"],
@@ -40,10 +61,30 @@
       "name": "Tesla Roadster vehicle connector",
       "role": "vehicle_connector",
       "contactGender": "unknown",
-      "contacts": null,
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Power 1",
+          "gender": "unknown"
+        },
+        {
+          "id": "L2-N",
+          "label": "Power 2",
+          "gender": "unknown"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "unknown"
+        },
+        {
+          "id": "CP",
+          "label": "Pilot",
+          "gender": "unknown"
+        }
+      ],
       "keying": null,
       "mechanicalNotes": [
-        "Four contacts: two for power, one for ground and one for the pilot signal.",
         "Held by a collar turned clockwise and a locking tab; releasing the lock interrupts the pilot signal, which stops charging."
       ],
       "electricalProfiles": ["ac"],
@@ -65,12 +106,23 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "No rating of the connector itself was found. Example: the Tesla High Power Connector charges at 12 to 70 A from a 120 V or 240 V supply."
+        "No rating of the connector itself was found. Example: the Tesla High Power Connector takes a 208 to 240 V, 60 Hz single-phase supply and charges at up to 70 A.",
+        "The Tesla Mobile Connector charges at up to 15 A from 120 V, or 30 A from 240 V."
       ],
-      "contactFunctions": null,
+      "contactFunctions": {
+        "L1": "line",
+        "L2-N": "line_or_neutral",
+        "PE": "protective_earth",
+        "CP": "control_pilot"
+      },
       "standardRef": null,
       "jurisdiction": null,
-      "sourceRefs": ["tesla-roadster-hpc-manual", "saxton-roadster"],
+      "sourceRefs": [
+        "tesla-roadster-hpc-installation",
+        "tesla-roadster-hpc-manual",
+        "tesla-roadster-mobile-manual",
+        "saxton-roadster"
+      ],
       "confidence": "low"
     }
   ],
@@ -148,6 +200,15 @@
   },
   "sources": [
     {
+      "id": "tesla-roadster-hpc-installation",
+      "title": "Roadster 2008 High Power Connector installation manual (pages 3, 4, 8 and 11)",
+      "publisher": "Tesla",
+      "type": "manufacturer",
+      "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_High_Power_Wall_Connector_Installation_Guide.pdf",
+      "accessed": "2026-12-31",
+      "note": "Supply voltage, frequency, two line terminals, ground bar and pilot connection of the wall unit."
+    },
+    {
       "id": "tesla-roadster-hpc-manual",
       "title": "Roadster 2008 High Power Wall Connector user manual",
       "publisher": "Tesla",
@@ -155,6 +216,14 @@
       "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_High_Power_Wall_Connector_Users_Manual.pdf",
       "accessed": "2026-12-31",
       "note": "Charging currents and locking procedure."
+    },
+    {
+      "id": "tesla-roadster-mobile-manual",
+      "title": "Roadster 2008 Mobile Connector user manual",
+      "publisher": "Tesla",
+      "type": "manufacturer",
+      "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_Mobile_Connector_Users_Manual.pdf",
+      "accessed": "2026-12-31"
     },
     {
       "id": "saxton-roadster",
@@ -170,8 +239,8 @@
     "status": "incomplete",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The contacts are null because no source gives their gender or position; their number and use come from one owner's blog.",
-      "Voltage and current are null: the manual rates the wall unit, not the connector.",
+      "The number and use of the four contacts come from one owner's blog; the wiring of Tesla's wall unit (two lines, ground, pilot) agrees. Their position and gender are unknown: the Tesla manuals do not describe them.",
+      "Voltage, current and frequency are null: the manuals rate the charging equipment, not the connector.",
       "HERE 26, 27 and 28 (deprecated Tesla wall and mobile connectors) may refer to this connector but do not say so; they are not mapped.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
     ]

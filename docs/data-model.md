@@ -54,8 +54,8 @@ A variant is one physical part. **Role and contact gender are independent**:
 - `contactGender`: `male`, `female`, `mixed`, `unknown`. A CEE 7/7 plug is a `plug` with `mixed`
   contacts (male pins, female earth hole); a GB/T vehicle inlet would be an inlet with female contacts.
 - `contacts[]`: each contact has a stable position `id` (`L1`, `PE`, `DC+`…), a `label`, a `gender`
-  (`male`, `female`, or `sexless` for surface contacts such as Schuko earthing clips) and an optional
-  `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
+  (`male`, `female`, `sexless` for surface contacts such as Schuko earthing clips, or `unknown` when the
+  contact is documented but not its gender) and an optional `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
   has no contacts.
 - `matesWith[]`: counterparts this part physically mates with. Each relation is stored **once**, in
   one direction; the reverse is derived (`matedBy` in the JSON export). Relations can cross families
@@ -72,7 +72,7 @@ Profiles are declared once per family and referenced by the variants that suppor
 | `currentType`, `supply`       | `ac`/`dc`; `single_phase`, `split_phase`, `three_phase`, `dc`                                                                                                                                                                |
 | `phases`, `frequencyHz`       | required for AC (nullable), forbidden for DC                                                                                                                                                                                 |
 | `neutral`, `protectiveEarth`  | booleans or `null`                                                                                                                                                                                                           |
-| `voltage`                     | `qualifier` (`rated`, `max`, `range`), `value` or `min`/`max`, `reference` (`line_to_neutral`, `line_to_line`, `dc`)                                                                                                         |
+| `voltage`                     | `qualifier` (`rated`, `max`, `range`), `value` or `min`/`max`, `reference` (`line_to_neutral`, `line_to_line`, `pole_to_pole` for a single-phase rating whose second pole can be a line or the neutral, `dc`)                |
 | `current`                     | same qualifiers, in amperes                                                                                                                                                                                                  |
 | `maxPowerKw`                  | only when a cited source states it, with its own `sourceRefs`; never computed                                                                                                                                                |
 | `cooling`                     | only when the rating depends on cooling                                                                                                                                                                                      |

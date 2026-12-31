@@ -122,10 +122,11 @@
         "qualifier": "rated",
         "value": 16
       },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [
-        "Rating of standard sheet 2-IIIa: 16 A, 250 V single-phase, one pilot contact."
+        "Rating of standard sheet 2-IIIa: 16 A, 250 V single-phase, one pilot contact.",
+        "Scame, which designed the connector, gives 16 A, 200 to 250 V, 50/60 Hz for Type 3A."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -135,8 +136,8 @@
       },
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
-      "sourceRefs": ["iec-62196-2-2025-sample", "wikipedia-type-3"],
-      "confidence": "medium"
+      "sourceRefs": ["iec-62196-2-2025-sample", "scame-ev-catalogue", "scame-200-01644"],
+      "confidence": "high"
     }
   ],
   "mappings": {
@@ -250,6 +251,24 @@
       "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
     },
     {
+      "id": "scame-ev-catalogue",
+      "title": "Scame electric vehicle charging catalogue (pages 17, 18 and 26)",
+      "publisher": "Scame (via Dijkman)",
+      "type": "manufacturer",
+      "url": "https://www.dijkman.com/files/content/scame-ev-stekkers-20190520091453.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 3A: 16 A, 200-250 V AC, 50-60 Hz, contacts L, N, PE and CP."
+    },
+    {
+      "id": "scame-200-01644",
+      "title": "Type 3A connector 200.01644, product page",
+      "publisher": "Scame",
+      "type": "manufacturer",
+      "url": "https://www.scame.com/web/scame-global/p/200.01644",
+      "accessed": "2026-12-31",
+      "note": "Names Type 3A under EN IEC 62196-2: 16 A, 230 V, 50/60 Hz."
+    },
+    {
       "id": "wikipedia-type-3",
       "title": "Type 3 connector",
       "publisher": "Wikipedia",
@@ -263,12 +282,12 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "IEC 62196-2 does not use the name 3A in the sample reviewed: sheet 2-IIIa is taken as Type 3A because both are 16 A single-phase with a single pilot contact.",
+      "IEC 62196-2 does not use the name 3A in the sample reviewed. Sheet 2-IIIa is taken as Type 3A because Scame sells its Type 3A under IEC 62196-2 with the same rating and contacts: 16 A single-phase, one pilot contact.",
       "IEC 62196-2 also gives these ratings for a Type 3 vehicle connector; the vehicle side is not modelled, as the reviewed sources do not describe it.",
       "Status left unknown: Wikipedia calls the type superseded, but IEC 62196-2:2025 still specifies configuration type 3.",
       "Keying and contact layout come from the standard sheets, which were not reviewed.",
       "No face is drawn: no reviewed source shows this mating face in enough detail.",
-      "Frequency is not stated by the cited sources."
+      "Part genders (male plug, female socket-outlet) rest on Wikipedia."
     ]
   }
 }
