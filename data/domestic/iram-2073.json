@@ -13,9 +13,16 @@
     {
       "id": "iram-2073",
       "designation": "IRAM 2073",
-      "edition": null,
-      "title": null,
-      "scope": "Earthed plugs, 10 A and 20 A"
+      "edition": "2009",
+      "title": "Fichas bipolares con toma de tierra para usos domiciliarios y similares, de 10 A y 20 A, 250 V de corriente alterna",
+      "scope": "Earthed plugs, 10 A and 20 A; edition listed by IRAM, text not reviewed"
+    },
+    {
+      "id": "iram-2071",
+      "designation": "IRAM 2071",
+      "edition": "2009",
+      "title": "Tomacorrientes bipolares con toma de tierra para uso en instalaciones fijas domiciliarias, de 10 A y 20 A, 250 V de corriente alterna",
+      "scope": "Earthed socket-outlets for fixed installations, 10 A and 20 A; edition listed by IRAM, text not reviewed"
     }
   ],
   "relations": [
@@ -51,7 +58,7 @@
       ],
       "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
       "mechanicalNotes": [
-        "Live and neutral pins 6.25 × 1.55 mm, 18.2 mm long, 7.92 mm from the centre; earth pin 21.4 mm long."
+        "Live and neutral pins 6.25 × 1.55 mm, 18.2 ± 0.2 mm long, 7.92 mm from the centre; earth pin 21.4 ± 0.2 mm long."
       ],
       "electricalProfiles": ["ac-1ph-10a"],
       "matesWith": [
@@ -114,7 +121,7 @@
           "form": "earth_pin"
         }
       ],
-      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+      "keying": "Flat live and neutral pins set in a V, vertical flat earth pin. The wider pins do not enter a 10 A socket-outlet.",
       "mechanicalNotes": [
         "Live and neutral pins 8.0 × 1.9 mm, 17.8 mm long, 9.53 mm from the centre; earth pin 21.8 mm long."
       ],
@@ -185,10 +192,10 @@
         "N": "neutral",
         "PE": "protective_earth"
       },
-      "standardRef": null,
+      "standardRef": "iram-2073",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
-      "confidence": "medium"
+      "sourceRefs": ["iram-panorama", "icc-cs09-22", "wikipedia-ac-plugs"],
+      "confidence": "high"
     },
     {
       "id": "ac-1ph-20a",
@@ -217,10 +224,10 @@
         "N": "neutral",
         "PE": "protective_earth"
       },
-      "standardRef": null,
+      "standardRef": "iram-2073",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
-      "confidence": "medium"
+      "sourceRefs": ["iram-panorama", "scame-137-6426", "jeluz-20a", "wikipedia-ac-plugs"],
+      "confidence": "high"
     }
   ],
   "mappings": {
@@ -291,6 +298,60 @@
   },
   "sources": [
     {
+      "id": "iram-panorama",
+      "title": "Panorama del sistema de conexión temporal de baja tensión",
+      "publisher": "IRAM, in Ingeniería Eléctrica (Editores SRL)",
+      "type": "standard_abstract",
+      "url": "https://editores-srl.com.ar/sites/default/files/ie345_iram_panorama_del_sistema_de_conexion_temporal_de_baja_tension.pdf",
+      "accessed": "2026-12-31",
+      "note": "Titles, editions and ratings of IRAM 2063, 2071 and 2073:2009, listed by the standards body."
+    },
+    {
+      "id": "capo-recomendaciones",
+      "title": "Recomendaciones (ac9)",
+      "publisher": "Editores SRL",
+      "type": "other",
+      "url": "https://editores-srl.com.ar/sites/default/files/ac9_capo_recomendaciones.pdf",
+      "accessed": "2026-12-31",
+      "note": "States that the 20 A IRAM 2073 plug does not enter the 10 A IRAM 2071 socket-outlet."
+    },
+    {
+      "id": "interpower-ar-au-cn",
+      "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+      "publisher": "Interpower",
+      "type": "manufacturer",
+      "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+      "accessed": "2026-12-31",
+      "note": "10 A pin lengths with tolerances; live and neutral reversed."
+    },
+    {
+      "id": "icc-cs09-22",
+      "title": "Catalog CS09, page 22: Argentine power cords",
+      "publisher": "International Configurations",
+      "type": "manufacturer",
+      "url": "https://internationalconfigurations.com/docs/Catalog_CS09/CS09_22.pdf",
+      "accessed": "2026-12-31",
+      "note": "Cites IRAM 2073:1996; line and neutral reversed from the Australian and Chinese plugs."
+    },
+    {
+      "id": "scame-137-6426",
+      "title": "Protecta socket-outlet, Argentinian standard, 20 A (137.6426)",
+      "publisher": "Scame",
+      "type": "manufacturer",
+      "url": "https://www.scame.com/web/scame-global/p/137.6426",
+      "accessed": "2026-12-31",
+      "note": "20 A, 250 V, IRAM 2071."
+    },
+    {
+      "id": "jeluz-20a",
+      "title": "Fichas eléctricas de 20 A",
+      "publisher": "Jeluz",
+      "type": "manufacturer",
+      "url": "https://editores-srl.com.ar/sites/default/files/jeluz_20231215_fichas_electricas_de_20a.pdf",
+      "accessed": "2026-12-31",
+      "note": "20 A, 250 V AC plug to IRAM 2073."
+    },
+    {
       "id": "wikipedia-ac-plugs",
       "title": "AC power plugs and sockets",
       "publisher": "Wikipedia",
@@ -304,9 +365,10 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The 10 A and 20 A plugs do not fit each other's socket-outlets.",
+      "Voltage and current come from the titles of IRAM 2073:2009 and IRAM 2071:2009, as listed by IRAM; the texts were not reviewed, and whether 2009 is still the current edition was not checked.",
+      "The 10 A pin lengths and the reversed polarity are confirmed by manufacturers; the pin sections, the 20 A dimensions and the side of the live pin rely on a secondary source.",
+      "The 10 A and 20 A plugs do not fit each other's socket-outlets: a trade publication confirms it for the 20 A plug, a secondary source for both.",
       "The unearthed plug of IRAM 2063 is not modelled.",
-      "Everything rests on a single secondary source; the national standards were not reviewed.",
       "Frequency is not stated for the configuration.",
       "No face is drawn: no reviewed source shows this mating face in enough detail.",
       "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."

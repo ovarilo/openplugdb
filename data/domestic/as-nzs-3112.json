@@ -49,7 +49,13 @@
       "electricalProfiles": ["ac-1ph-10a"],
       "matesWith": [
         { "family": "as-nzs-3112", "variant": "10a-socket" },
-        { "family": "as-nzs-3112", "variant": "15a-socket" }
+        { "family": "as-nzs-3112", "variant": "15a-socket" },
+        {
+          "family": "gb-1002",
+          "variant": "10a-socket",
+          "note": "Physical fit reported by Interpower, which advises against it.",
+          "compatibility": "physical_only"
+        }
       ],
       "visuals": []
     },
@@ -141,13 +147,19 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "The 10 A rating comes from secondary sources; the AS/NZS 3112 text was not reviewed.",
-        "The cited sources give the nominal supply (230 V, 240 V in Western Australia), not a rated voltage of the configuration."
+        "The 10 A rating is confirmed by a manufacturer datasheet; the AS/NZS 3112 text was not reviewed.",
+        "The cited sources give the nominal supply (230 V, 240 V in Western Australia), not a rated voltage of the configuration.",
+        "Product example: a Clipsal 10 A socket-outlet is rated 250 V AC, 50 Hz."
       ],
       "contactFunctions": { "A": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "as-nzs-3112-2017",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs", "wikipedia-as-nzs-3112", "osm-wiki-socket"],
+      "sourceRefs": [
+        "clipsal-56so310",
+        "wikipedia-ac-plugs",
+        "wikipedia-as-nzs-3112",
+        "osm-wiki-socket"
+      ],
       "confidence": "medium"
     },
     {
@@ -163,12 +175,18 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "The 15 A rating comes from secondary sources; the AS/NZS 3112 text was not reviewed."
+        "The 15 A rating is confirmed by a manufacturer datasheet; the AS/NZS 3112 text was not reviewed.",
+        "Product example: a Clipsal 15 A socket-outlet is rated 250 V AC, 50 Hz."
       ],
       "contactFunctions": { "A": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "as-nzs-3112-2017",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs", "wikipedia-as-nzs-3112", "osm-wiki-socket"],
+      "sourceRefs": [
+        "clipsal-413-15",
+        "wikipedia-ac-plugs",
+        "wikipedia-as-nzs-3112",
+        "osm-wiki-socket"
+      ],
       "confidence": "medium"
     }
   ],
@@ -322,16 +340,42 @@
       "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
       "accessed": "2026-11-08",
       "note": "Key name and the 10 A / 15 A ratings only; wiki text (CC BY-SA 2.0) not reproduced."
+    },
+    {
+      "id": "clipsal-56so310",
+      "title": "56SO310 surface socket-outlet 10 A datasheet",
+      "publisher": "Clipsal",
+      "type": "manufacturer",
+      "url": "https://assets.cef.co.uk/downloads/pdg/clipsal_56so310-cg_datasheet/clipsal_56so310-cg_datasheet.pdf",
+      "accessed": "2026-12-31",
+      "note": "10 A, 250 V AC, 50 Hz, AS/NZS 3112."
+    },
+    {
+      "id": "clipsal-413-15",
+      "title": "413/15 surface socket-outlet 15 A datasheet",
+      "publisher": "Clipsal",
+      "type": "manufacturer",
+      "url": "https://assets.cef.co.uk/downloads/pdg/clipsal_413-15-we_datasheet/clipsal_413-15-we_datasheet.pdf",
+      "accessed": "2026-12-31",
+      "note": "15 A, 250 V AC, 50 Hz, AS/NZS 3112."
+    },
+    {
+      "id": "interpower-ar-au-cn",
+      "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+      "publisher": "Interpower",
+      "type": "manufacturer",
+      "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+      "accessed": "2026-12-31",
+      "note": "An Australian plug fits the Chinese socket-outlet; line and neutral are reversed in Argentina."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "Ratings and dimensions rely on secondary sources citing AS/NZS 3112:2017; neither the 2017 nor the current 2025 edition was reviewed.",
-      "Rated voltage is not stated by the cited sources (they give the nominal supply only), so it is null.",
-      "Frequency is not stated for the configuration (the sources give 50 Hz as the supply frequency of the countries).",
-      "Active/neutral sides conflict between two secondary sources: one puts the active on the left looking into the socket with the earth down, the other says the top-right pin is active. The drawing therefore labels both blade slots L/N.",
+      "Current ratings are confirmed by manufacturer datasheets; the dimensions rely on secondary sources citing AS/NZS 3112:2017. Neither the 2017 nor the current 2025 edition was reviewed.",
+      "Rated voltage and frequency are not stated by a normative source and are null; products are marked 250 V, 50 Hz.",
+      "Active/neutral sides conflict between two secondary sources: one puts the active on the left looking into the socket with the earth down, the other says the top-right pin is active. GB 1002-2024 puts live on the left in that position and Interpower describes Argentina, not China, as reversed from Australia, which supports the first; no AS/NZS text confirms it, so the drawing keeps L/N on both slots.",
       "The 20 A, 25 A and 32 A variants (wider pins, L- or U-shaped earth pin) are not modelled yet.",
       "Argentina (IRAM 2073) and China (GB 1002) use a near-identical layout with different pin lengths and, in Argentina, reversed polarity; they are the iram-2073 and gb-1002 families."
     ]

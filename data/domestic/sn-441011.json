@@ -139,13 +139,13 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Values come from secondary sources citing SEV 1011:2009; SN 441011 was not reviewed.",
+        "The ESTI sheet on SN 441011-1:2019 rates T12 and T13 250 V, 10 A; the 50 Hz comes from secondary sources and the standard text was not reviewed.",
         "Single-phase plugs also fit the three-phase Type 15 socket (family sn-441011-three-phase)."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "sn-441011-2019",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-sn-441011", "osm-wiki-socket"],
+      "sourceRefs": ["esti-info-sn-441011", "wikipedia-sn-441011", "osm-wiki-socket"],
       "confidence": "medium"
     },
     {
@@ -161,12 +161,18 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Values come from secondary sources citing SEV 1011:2009; SN 441011 was not reviewed."
+        "The ESTI sheet on SN 441011-1:2019 rates T23 250 V, 16 A; the 50 Hz comes from secondary sources and the standard text was not reviewed.",
+        "Product example: the ABB M1011-T23 socket-outlet is marked 250 V, 16 A, 50/60 Hz."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "sn-441011-2019",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-sn-441011", "osm-wiki-socket"],
+      "sourceRefs": [
+        "esti-info-sn-441011",
+        "abb-m1011-t23",
+        "wikipedia-sn-441011",
+        "osm-wiki-socket"
+      ],
       "confidence": "medium"
     }
   ],
@@ -330,16 +336,34 @@
       "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
       "accessed": "2026-11-08",
       "note": "Key names and the T13 10 A / T23 16 A ratings only; wiki text (CC BY-SA 2.0) not reproduced."
+    },
+    {
+      "id": "esti-info-sn-441011",
+      "title": "CH-Stecker-System SN 441011 IP 20 (SN 441011-1_2019), information sheet",
+      "publisher": "Swiss Federal Inspectorate for Heavy Current Installations (ESTI)",
+      "type": "regulation",
+      "url": "https://www.esti.admin.ch/inhalte/Info_SN_441011_de-fr-it-en.pdf",
+      "accessed": "2026-12-31",
+      "note": "Sheet dated 2025-09-28. Poles, voltage and current of types 11 to 25; the pin dimensions are not stated."
+    },
+    {
+      "id": "abb-m1011-t23",
+      "title": "M1011-T23 modular socket-outlet datasheet",
+      "publisher": "ABB",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/a4b4/A700000016239186.pdf",
+      "accessed": "2026-12-31",
+      "note": "Declares SN 441011-1:2019 and IEC 60884-1."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "Ratings and dimensions rely on secondary sources citing SEV 1011:2009; the SN 441011 parts were not reviewed.",
+      "Voltage and current are confirmed by the ESTI information sheet on SN 441011-1:2019; the frequency and all dimensions still rely on secondary sources, as the SN 441011 parts were not reviewed.",
+      "Unearthed plugs (T11, T21) and the flush T12 socket, not allowed in new installations since 2016-12-31 (ESTI), are not modelled; the three-phase T15 and T25 types are the sn-441011-three-phase family.",
       "Line on the right looking into a T13 socket with the earth hole down relies on a single secondary source (Wikipedia); the drawing follows it.",
       "The Type 13 socket also accepts the Europlug (Type C, CEE 7/16); the mating is stored on the 'europlug' family.",
-      "Unearthed plugs (T11, T21) and the obsolete flush T12 socket are not modelled; the three-phase T15 and T25 types are the sn-441011-three-phase family.",
       "IEC 60906-1 (Type N) derives from this design but is not compatible: reversed polarity and a 3 mm earth offset."
     ]
   }

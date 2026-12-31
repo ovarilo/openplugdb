@@ -11,11 +11,18 @@
   "countries": [],
   "standards": [
     {
-      "id": "iec-60309-2",
+      "id": "iec-60309-2-2012",
+      "designation": "IEC 60309-2",
+      "edition": "4.2 (2012)",
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+      "scope": "Standard sheets for the 32 A 2P+E configurations; edition read, source of the ratings and dimensions"
+    },
+    {
+      "id": "iec-60309-2-2021",
       "designation": "IEC 60309-2",
       "edition": "5.0 (2021)",
       "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-      "scope": "Standard sheets for the 32 A 2P+E configurations"
+      "scope": "Current edition; not reviewed"
     },
     {
       "id": "iec-60309-1",
@@ -94,7 +101,7 @@
         }
       ],
       "keying": "Earth contact at 6 h, aligned with the major keyway.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["Contacts equally spaced (120°) on a 25.0 mm pitch circle."],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [],
       "visuals": [
@@ -195,15 +202,18 @@
       },
       "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": ["The poles are not assigned to line and neutral by the reviewed sources."],
+      "conditions": [
+        "The poles are not assigned to line and neutral by the reviewed sources.",
+        "Series I rating of IEC 60309-2; the same size is rated 30 A in series II."
+      ],
       "contactFunctions": {
         "P1": "line_or_neutral",
         "P2": "line_or_neutral",
         "PE": "protective_earth"
       },
-      "standardRef": "iec-60309-2",
+      "standardRef": "iec-60309-2-2012",
       "jurisdiction": null,
-      "sourceRefs": ["abb-232bu6", "scame-218-3233"],
+      "sourceRefs": ["iec-60309-2-2012-text", "abb-232bu6", "scame-218-3233"],
       "confidence": "high"
     }
   ],
@@ -306,14 +316,24 @@
       "url": "https://en.wikipedia.org/wiki/IEC_60309",
       "accessed": "2026-12-31",
       "note": "Secondary source for the colour code, the clock system and the pin diameters."
+    },
+    {
+      "id": "iec-60309-2-2012-text",
+      "title": "IEC 60309-2 edition 4.2 (2012-05)",
+      "publisher": "International Electrotechnical Commission (IEC)",
+      "type": "standard",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+      "accessed": "2026-12-31",
+      "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
+      "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
+      "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
       "OpenStreetMap socket:cee_blue is documented for 16 A only and is not mapped.",
-      "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
       "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
     ]
   }
