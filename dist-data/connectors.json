@@ -12503,10 +12503,10 @@
         }
       ],
       "verification": {
-        "status": "verified",
+        "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared.",
+          "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared, so the family stays partial.",
           "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
           "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
           "The inlet has the pins and the connector the contact tubes, as drawn on the standard sheets of IS 17017-2-6. Wikipedia states the opposite, without a citation.",
