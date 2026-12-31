@@ -11,11 +11,18 @@
   "countries": [],
   "standards": [
     {
-      "id": "iec-60309-2",
+      "id": "iec-60309-2-2012",
+      "designation": "IEC 60309-2",
+      "edition": "4.2 (2012)",
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+      "scope": "Standard sheets for the 16 A 3P+N+E configurations; edition read, source of the ratings and dimensions"
+    },
+    {
+      "id": "iec-60309-2-2021",
       "designation": "IEC 60309-2",
       "edition": "5.0 (2021)",
       "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-      "scope": "Standard sheets for the 16 A 3P+N+E configurations"
+      "scope": "Current edition; not reviewed"
     },
     {
       "id": "iec-60309-1",
@@ -46,7 +53,7 @@
         { "id": "PE", "label": "PE", "gender": "male", "form": "earth_pin" }
       ],
       "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the other pins.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["Line and neutral pins 5 mm in diameter, earth pin 7 mm."],
       "electricalProfiles": ["ac-3ph"],
       "matesWith": [
         { "family": "iec-60309-16a-3p-n-e-6h", "variant": "socket-outlet" },
@@ -67,7 +74,10 @@
         { "id": "PE", "label": "PE", "gender": "female" }
       ],
       "keying": "Earth contact at 6 h, aligned with the major keyway.",
-      "mechanicalNotes": ["Enclosures exist in IP44 and IP66/IP67 versions."],
+      "mechanicalNotes": [
+        "Contacts equally spaced (72°) on a 26.5 mm pitch circle.",
+        "Enclosures exist in IP44 and IP66/IP67 versions."
+      ],
       "electricalProfiles": ["ac-3ph"],
       "matesWith": [],
       "visuals": [
@@ -158,7 +168,8 @@
       "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [
-        "346–415 V is the rating of the 3P+N+E version; the 3P+E version without neutral is rated 380–415 V."
+        "346–415 V is the rating of the 3P+N+E version; the 3P+E version without neutral is rated 380–415 V.",
+        "Series I rating of IEC 60309-2; the same size is rated 20 A in series II."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -167,9 +178,9 @@
         "N": "neutral",
         "PE": "protective_earth"
       },
-      "standardRef": "iec-60309-2",
+      "standardRef": "iec-60309-2-2012",
       "jurisdiction": null,
-      "sourceRefs": ["abb-416-c6", "wikipedia-iec-60309"],
+      "sourceRefs": ["iec-60309-2-2012-text", "abb-416-c6", "wikipedia-iec-60309"],
       "confidence": "high"
     }
   ],
@@ -261,15 +272,25 @@
       "url": "https://www.mennekes.org/industry/knowledge/for-electrical-engineers/protective-conductor-contact-clock-position-and-plug-colours/",
       "accessed": "2026-11-08",
       "note": "Front-view figures of the socket contact arrangement, including a 6 h 3P+N+E example; facts only, no image reused."
+    },
+    {
+      "id": "iec-60309-2-2012-text",
+      "title": "IEC 60309-2 edition 4.2 (2012-05)",
+      "publisher": "International Electrotechnical Commission (IEC)",
+      "type": "standard",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+      "accessed": "2026-12-31",
+      "note": "Copy published by Public.Resource.Org: tables 101 and 104, clauses 7.5 and 8.2, standard sheets 2-I to 2-III. Superseded by edition 5.0 (2021)."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
-      "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
-      "The IEC 60309-2 standard sheets were not reviewed; ratings come from a manufacturer datasheet."
+      "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
+      "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
+      "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
+      "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring)."
     ]
   }
 }

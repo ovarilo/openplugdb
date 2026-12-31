@@ -156,14 +156,19 @@
       "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [
-        "13 A comes from the BS 1363 part titles; the 250 V limit comes from a secondary source only.",
+        "13 A comes from the BS 1363 part titles; the 250 V limit comes from a secondary source and is confirmed by a manufacturer (MK Electric).",
         "50 Hz to 60 Hz is in the scope of the 2023 editions.",
         "A plug's marked rating can be lower: it follows the BS 1362 fuse fitted (3 A and 13 A are common). The fuse rating is not the interface rating."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "bs-1363-1",
       "jurisdiction": null,
-      "sourceRefs": ["bsi-bs-1363-1", "bsi-bs-1363-2023-changes", "wikipedia-bs-1363"],
+      "sourceRefs": [
+        "bsi-bs-1363-1",
+        "bsi-bs-1363-2023-changes",
+        "mk-logic-plus",
+        "wikipedia-bs-1363"
+      ],
       "confidence": "medium"
     }
   ],
@@ -257,13 +262,22 @@
       "url": "https://www.worldstandards.eu/electricity/plugs-and-sockets/g/",
       "accessed": "2026-11-08",
       "note": "Facts only (pin dimensions, fuses); no text or image reused."
+    },
+    {
+      "id": "mk-logic-plus",
+      "title": "Logic Plus technical data",
+      "publisher": "MK Electric",
+      "type": "manufacturer",
+      "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/LOGIC_PLUS_tech.pdf",
+      "accessed": "2026-12-31",
+      "note": "13 A socket-outlets to BS 1363-2, 250 V AC."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "The 250 V limit and all dimensions rely on secondary sources; the BS 1363 texts were not reviewed.",
+      "The 250 V limit relies on a secondary source and a manufacturer, all dimensions on secondary sources; the BS 1363 texts were not reviewed.",
       "Source conflict on the earth pin length: 22.3 mm (Wikipedia, citing BS 1363-1) against 22.7 mm (WorldStandards). Not stored as a value.",
       "The line and neutral positions of both faces rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
       "Fused connection units and adaptors (BS 1363-3, -4, -5) are not modelled."

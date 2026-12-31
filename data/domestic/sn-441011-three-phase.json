@@ -116,7 +116,9 @@
         }
       ],
       "keying": "Offset earth contact in the middle of the four others.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": [
+        "L1 and N are 19 mm apart with the earth offset 5 mm from their line, as on the single-phase types; L2 (13 mm from L1) and L3 (13 mm from N) are on the other side, 8 mm from the earth contact (secondary source)."
+      ],
       "electricalProfiles": ["ac-3ph-10a"],
       "matesWith": [
         {
@@ -206,7 +208,9 @@
         }
       ],
       "keying": "Offset earth contact in the middle of the four others.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": [
+        "L1 and N are 19 mm apart with the earth offset 5 mm from their line, as on the single-phase types; L2 (13 mm from L1) and L3 (13 mm from N) are on the other side, 8 mm from the earth contact (secondary source)."
+      ],
       "electricalProfiles": ["ac-3ph-16a"],
       "matesWith": [
         {
@@ -230,11 +234,7 @@
       "phases": 3,
       "neutral": true,
       "protectiveEarth": true,
-      "voltage": {
-        "qualifier": "rated",
-        "value": 440,
-        "reference": "line_to_line"
-      },
+      "voltage": null,
       "current": {
         "qualifier": "rated",
         "value": 10
@@ -242,7 +242,9 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+        "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
+        "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
+        "The 50 Hz comes from a secondary source."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -253,7 +255,7 @@
       },
       "standardRef": "sn-441011-2019",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-sn-441011"],
+      "sourceRefs": ["esti-info-sn-441011", "max-hauri-164706", "wikipedia-sn-441011"],
       "confidence": "medium"
     },
     {
@@ -264,11 +266,7 @@
       "phases": 3,
       "neutral": true,
       "protectiveEarth": true,
-      "voltage": {
-        "qualifier": "rated",
-        "value": 440,
-        "reference": "line_to_line"
-      },
+      "voltage": null,
       "current": {
         "qualifier": "rated",
         "value": 16
@@ -276,7 +274,9 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+        "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
+        "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
+        "The 50 Hz comes from a secondary source."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -287,7 +287,13 @@
       },
       "standardRef": "sn-441011-2019",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-sn-441011"],
+      "sourceRefs": [
+        "esti-info-sn-441011",
+        "max-hauri-164707",
+        "elbro-t25-plug",
+        "abb-m1011-t25",
+        "wikipedia-sn-441011"
+      ],
       "confidence": "medium"
     }
   ],
@@ -351,6 +357,60 @@
   },
   "sources": [
     {
+      "id": "esti-info-sn-441011",
+      "title": "CH-Stecker-System SN 441011 IP 20 (SN 441011-1_2019), information sheet",
+      "publisher": "Swiss Federal Inspectorate for Heavy Current Installations (ESTI)",
+      "type": "regulation",
+      "url": "https://www.esti.admin.ch/inhalte/Info_SN_441011_de-fr-it-en.pdf",
+      "accessed": "2026-12-31",
+      "note": "Sheet dated 2025-09-28. Poles, voltage and current of types 11 to 25; the pin dimensions are not stated."
+    },
+    {
+      "id": "max-hauri-164706",
+      "title": "Built-in socket-outlet type 15 IP55, article 164706",
+      "publisher": "Max Hauri AG",
+      "type": "manufacturer",
+      "url": "https://www.ottofischer.ch/pim/9d6fbc24-e261-44d9-bf43-cc9264ad0db8/164706.pdf",
+      "accessed": "2026-12-31",
+      "note": "Marked 10 A, 440 V, five poles."
+    },
+    {
+      "id": "max-hauri-164707",
+      "title": "Built-in socket-outlet type 25 IP55, article 164707",
+      "publisher": "Max Hauri AG",
+      "type": "manufacturer",
+      "url": "https://www.ottofischer.ch/pim/ee6e06e6-b233-4cf2-80ce-03090dafc8f6/164707.pdf",
+      "accessed": "2026-12-31",
+      "note": "Marked 16 A, 440 V, five poles."
+    },
+    {
+      "id": "elbro-t25-plug",
+      "title": "Plug T25 IP54, article 2117-01",
+      "publisher": "ELBRO AG",
+      "type": "manufacturer",
+      "url": "https://www.ottofischer.ch/out/media/1178_D_0356642.pdf",
+      "accessed": "2026-12-31",
+      "note": "Nominal voltage up to 250/440 V, 16 A; contacts marked L1, L2, L3, N, PE."
+    },
+    {
+      "id": "abb-m1011-t25",
+      "title": "M1011-T25 modular socket-outlet datasheet",
+      "publisher": "ABB",
+      "type": "manufacturer",
+      "url": "https://asset.conrad.com/media10/add/160267/c1/-/de/003118924DS00/karta-katalogowa-3118924-abb-2csm220715r0721-gniazdko-1-szt.pdf",
+      "accessed": "2026-12-31",
+      "note": "Declares SN 441011-1:2019 and IEC 60884-1."
+    },
+    {
+      "id": "plugsocketmuseum-swiss-3ph",
+      "title": "Switzerland: heavy-duty and three-phase plugs and sockets",
+      "publisher": "Museum of Plugs and Sockets",
+      "type": "other",
+      "url": "https://plugsocketmuseum.nl/Swiss_3hd.html",
+      "accessed": "2026-12-31",
+      "note": "Which plugs fit which socket-outlets; collection site."
+    },
+    {
       "id": "wikipedia-sn-441011",
       "title": "SN 441011",
       "publisher": "Wikipedia",
@@ -364,9 +424,10 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Everything rests on a single secondary source.",
-      "The positions of L1, L2 and L3 are not stated by the source.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The rated voltage is null: the ESTI sheet gives 250/400 V, product markings 250/440 V, and the standard text, which would settle it, was not reviewed.",
+      "Contact positions and pin dimensions rest on a single secondary source (Wikipedia).",
+      "Physical mating (a T15 plug fits T25 but not the reverse; single-phase plugs fit both) comes from secondary sources.",
+      "No face is drawn yet."
     ]
   }
 }

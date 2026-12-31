@@ -13,9 +13,10 @@
     {
       "id": "bs-546",
       "designation": "BS 546",
-      "edition": null,
-      "title": null,
-      "scope": "British round-pin system in 2, 5, 15 and 30 A sizes; the 15 A size is IEC type M; not reviewed"
+      "edition": "2025",
+      "title": "Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification",
+      "scope": "15 A size, IEC type M; scope read, supersedes BS 546:1950",
+      "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf"
     },
     {
       "id": "sans-164-1",
@@ -103,19 +104,23 @@
       "phases": 1,
       "neutral": true,
       "protectiveEarth": true,
-      "voltage": { "qualifier": "rated", "value": 250, "reference": "line_to_neutral" },
+      "voltage": {
+        "qualifier": "max",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
       "current": { "qualifier": "rated", "value": 15 },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [
         "Unfused plug: protection comes from the installation.",
-        "Values come from a secondary source; BS 546 was not reviewed."
+        "The scope of BS 546:2025 lists the 15 A size, for AC circuits up to 250 V and 50 Hz to 60 Hz."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "bs-546",
       "jurisdiction": "BS",
-      "sourceRefs": ["wikipedia-ac-plugs"],
-      "confidence": "medium"
+      "sourceRefs": ["bs-546-2025-preview", "mk-round-pin", "wikipedia-ac-plugs"],
+      "confidence": "high"
     },
     {
       "id": "sans-164-1-16a",
@@ -218,15 +223,33 @@
       "url": "https://plugsocketmuseum.nl/SouthAfrica1.html",
       "accessed": "2026-11-08",
       "note": "Facts only (SANS 164-1 pin dimensions, 16 A 250 V rating, shutters); no text or image reused."
+    },
+    {
+      "id": "bs-546-2025-preview",
+      "title": "BS 546:2025 Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification (preview)",
+      "publisher": "BSI",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf",
+      "accessed": "2026-12-31",
+      "note": "Scope: 2 A, 5 A, 15 A and 30 A, AC circuits up to 250 V RMS, 50 Hz to 60 Hz. In effect since 2025-06-30, supersedes BS 546:1950."
+    },
+    {
+      "id": "mk-round-pin",
+      "title": "Round pin socket-outlets, technical data",
+      "publisher": "MK Electric",
+      "type": "manufacturer",
+      "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/SocketsRnd.pdf",
+      "accessed": "2026-12-31",
+      "note": "2 A, 5 A and 15 A socket-outlets, 250 V AC, BS 546:1950."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
+      "The BS 546 rating comes from the scope of BS 546:2025; the SANS 164-1 rating and all dimensions rely on secondary sources, and the SANS 164-1 edition is not recorded.",
+      "Frequency is not stated for SANS 164-1.",
       "Type M designates the BS 546 15 A configuration; SANS 164-1 is the same plug re-rated 16 A in South Africa. Both ratings are kept as separate profiles.",
-      "Ratings and dimensions rely on secondary sources; BS 546 and SANS 164-1 were not reviewed, and their editions are not recorded.",
-      "Frequency is not stated by the cited sources.",
       "Which side carries the line is not stated by the cited sources: the drawing labels both holes L/N.",
       "The Indian IS 1293 16 A plug, a related design, is not linked.",
       "Other countries using Type M are not recorded."

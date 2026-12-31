@@ -13,16 +13,16 @@
     {
       "id": "gb-1002",
       "designation": "GB 1002",
-      "edition": null,
-      "title": null,
-      "scope": "Types and dimensions"
+      "edition": "2024",
+      "title": "家用和类似用途单相插头插座 型式、基本参数和尺寸 (Single-phase plugs and socket-outlets for household and similar purposes: types, basic parameters and dimensions)",
+      "scope": "Types and dimensions, 250 V, 50 Hz, up to 32 A; in force since 2025-08-01, replaces GB/T 1002-2021"
     },
     {
       "id": "gb-2099-1",
-      "designation": "GB 2099.1",
-      "edition": null,
+      "designation": "GB/T 2099.1",
+      "edition": "2021",
       "title": null,
-      "scope": "General requirements"
+      "scope": "General requirements; edition cited by GB 1002-2024, not reviewed"
     }
   ],
   "relations": [
@@ -63,7 +63,8 @@
       ],
       "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
       "mechanicalNotes": [
-        "Live and neutral pins 6.4 × 1.55 mm, 18 mm long, 7.9 mm from the centre; earth pin 21 mm long."
+        "Live and neutral pins 6.4 × 1.55 mm, 18 mm long, 7.9 mm from the centre; earth pin 21 mm long, 10.3 mm from the centre.",
+        "GB 1002-2024 requires insulating sleeves on the live and neutral pins."
       ],
       "electricalProfiles": ["ac-1ph-10a"],
       "matesWith": [
@@ -73,11 +74,15 @@
         },
         {
           "family": "as-nzs-3112",
-          "variant": "10a-socket"
+          "variant": "10a-socket",
+          "note": "Physical fit only, from a secondary source; the live and neutral sides are the same.",
+          "compatibility": "physical_only"
         },
         {
           "family": "iram-2073",
-          "variant": "10a-socket"
+          "variant": "10a-socket",
+          "note": "Physical fit only, from a secondary source; live and neutral are reversed.",
+          "compatibility": "physical_only"
         }
       ],
       "visuals": []
@@ -106,7 +111,7 @@
         }
       ],
       "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["Slots 7.3 × 2.0 mm: the 8.1 mm pins of the 16 A plug do not enter."],
       "electricalProfiles": ["ac-1ph-10a"],
       "matesWith": [],
       "visuals": []
@@ -136,7 +141,8 @@
       ],
       "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
       "mechanicalNotes": [
-        "Live and neutral pins 8.1 × 1.8 mm, 9.5 mm from the centre; earth pin 11.1 mm from the centre."
+        "Live and neutral pins 8.1 × 1.8 mm, 18 mm long, 9.5 mm from the centre; earth pin 21 mm long, 11.1 mm from the centre.",
+        "GB 1002-2024 requires insulating sleeves on the live and neutral pins."
       ],
       "electricalProfiles": ["ac-1ph-16a"],
       "matesWith": [
@@ -171,7 +177,7 @@
         }
       ],
       "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["Slots 9.0 × 2.4 mm."],
       "electricalProfiles": ["ac-1ph-16a"],
       "matesWith": [],
       "visuals": []
@@ -195,18 +201,20 @@
         "qualifier": "rated",
         "value": 10
       },
-      "frequencyHz": null,
+      "frequencyHz": [50],
       "maxPowerKw": null,
-      "conditions": ["Chinese socket-outlets are usually mounted with the earth on top."],
+      "conditions": [
+        "GB 1002-2024, clause 4.1.4: facing the socket-outlet with the earth on top, neutral is on the left and live on the right."
+      ],
       "contactFunctions": {
         "L": "line",
         "N": "neutral",
         "PE": "protective_earth"
       },
-      "standardRef": null,
+      "standardRef": "gb-1002",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
-      "confidence": "medium"
+      "sourceRefs": ["gb-1002-2024-text", "wto-gb-1002-draft", "wikipedia-ac-plugs"],
+      "confidence": "high"
     },
     {
       "id": "ac-1ph-16a",
@@ -225,18 +233,20 @@
         "qualifier": "rated",
         "value": 16
       },
-      "frequencyHz": null,
+      "frequencyHz": [50],
       "maxPowerKw": null,
-      "conditions": ["Chinese socket-outlets are usually mounted with the earth on top."],
+      "conditions": [
+        "GB 1002-2024, clause 4.1.4: facing the socket-outlet with the earth on top, neutral is on the left and live on the right."
+      ],
       "contactFunctions": {
         "L": "line",
         "N": "neutral",
         "PE": "protective_earth"
       },
-      "standardRef": null,
+      "standardRef": "gb-1002",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
-      "confidence": "medium"
+      "sourceRefs": ["gb-1002-2024-text", "wto-gb-1002-draft", "wikipedia-ac-plugs"],
+      "confidence": "high"
     }
   ],
   "mappings": {
@@ -302,6 +312,33 @@
   },
   "sources": [
     {
+      "id": "gb-1002-2024-text",
+      "title": "GB 1002-2024",
+      "publisher": "Standardization Administration of China (SAC)",
+      "type": "standard",
+      "url": "https://fong.azurewebsites.net/Travel-adapters/GB1002-2024.pdf",
+      "accessed": "2026-12-31",
+      "note": "Third-party copy of the published standard: clause 1, clause 4.1.4 and figures 3 to 6."
+    },
+    {
+      "id": "wto-gb-1002-draft",
+      "title": "GB 1002-20XX, draft notified to the WTO",
+      "publisher": "World Trade Organization (TBT notification, China)",
+      "type": "regulation",
+      "url": "https://members.wto.org/crnattachments/2024/TBT/CHN/24_02217_00_x.pdf",
+      "accessed": "2026-12-31",
+      "note": "Draft of the 2024 edition; same scope, and same 10 A and 16 A pin spacing."
+    },
+    {
+      "id": "interpower-ar-au-cn",
+      "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+      "publisher": "Interpower",
+      "type": "manufacturer",
+      "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+      "accessed": "2026-12-31",
+      "note": "Pin lengths; an Australian plug fits the Chinese socket-outlet."
+    },
+    {
       "id": "wikipedia-ac-plugs",
       "title": "AC power plugs and sockets",
       "publisher": "Wikipedia",
@@ -315,11 +352,12 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
+      "Ratings, polarity and dimensions were checked on a third-party copy of GB 1002-2024 (clause 4.1.4, figures 3 and 4).",
+      "GB 1002-2024 also defines a 32 A earthed plug and socket-outlet, not modelled yet.",
+      "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
       "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
       "The unearthed two-pin plugs of GB 1002 are not modelled.",
-      "Everything rests on a single secondary source; the national standards were not reviewed.",
-      "Frequency is not stated for the configuration.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail.",
+      "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
       "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
     ]
   }
