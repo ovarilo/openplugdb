@@ -23,7 +23,7 @@
       "designation": "IS 17017 (Part 2/Sec 6)",
       "edition": "2021",
       "title": "Electric Vehicle Conductive Charging System – Part 2, Section 6: Dimensional compatibility requirements for DC pin and contact-tube vehicle couplers intended to be used for DC EV supply equipment where protection relies on electrical separation",
-      "scope": "Indian standard for the same coupler; not reviewed"
+      "scope": "Indian standard for the coupler, prepared from the committee draft (CDV) of IEC 62196-6 (table 601, standard sheets)"
     }
   ],
   "relations": [
@@ -130,7 +130,9 @@
         }
       ],
       "keying": null,
-      "mechanicalNotes": ["The latching device is on the vehicle connector."],
+      "mechanicalNotes": [
+        "The latching device is on the vehicle connector (IEC 62196-6 clause 14.601)."
+      ],
       "electricalProfiles": ["dc"],
       "matesWith": [],
       "visuals": []
@@ -155,7 +157,7 @@
       },
       "maxPowerKw": null,
       "conditions": [
-        "Cable assemblies are rated 16, 20, 50, 70 or 100 A.",
+        "Cable assemblies are rated 16, 20, 50, 70 or 100 A (clause 5.2.1).",
         "Signal, communication and auxiliary contacts are rated 30 V, 2 A.",
         "The 12 V auxiliary supply contacts have no function in the OpenPlugDB vocabulary and are left out of contactFunctions.",
         "There is no protective earth contact: protection relies on electrical separation."
@@ -169,7 +171,12 @@
       },
       "standardRef": "iec-62196-6",
       "jurisdiction": "IEC",
-      "sourceRefs": ["iec-62196-6-sample", "iec-62196-6-abstract"],
+      "sourceRefs": [
+        "iec-62196-6-sample",
+        "iec-62196-6-abstract",
+        "is-17017-2-6-text",
+        "amphenol-lev"
+      ],
       "confidence": "high"
     }
   ],
@@ -205,7 +212,8 @@
       "publisher": "IEC (via iTeh Standards)",
       "type": "standard",
       "url": "https://cdn.standards.iteh.ai/samples/101847/e00202b4235b426991f3b382cb55eebd/IEC-62196-6-2022.pdf",
-      "accessed": "2026-12-31"
+      "accessed": "2026-12-31",
+      "note": "Clauses 5 and 14.601, table 601; the standard sheets are not in the sample."
     },
     {
       "id": "iec-62196-6-abstract",
@@ -214,6 +222,15 @@
       "type": "standard_abstract",
       "url": "https://webstore.iec.ch/en/publication/62552",
       "accessed": "2026-12-31"
+    },
+    {
+      "id": "is-17017-2-6-text",
+      "title": "IS 17017 (Part 2/Sec 6):2021: foreword and table 601",
+      "publisher": "Bureau of Indian Standards (via Internet Archive)",
+      "type": "standard",
+      "url": "https://archive.org/details/gov.in.is.17017.2.6.2021",
+      "accessed": "2026-12-31",
+      "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. Facts only."
     },
     {
       "id": "bis-is-17017-2-6",
@@ -225,21 +242,30 @@
       "note": "Title and year; the page lists the standard as indigenous, without an IEC equivalent."
     },
     {
+      "id": "amphenol-lev",
+      "title": "LEV charging connectors and inlet, datasheet",
+      "publisher": "Amphenol Communications Solutions",
+      "type": "manufacturer",
+      "url": "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/power/pwr-lev-charging-connectors-inlet.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 6 under both IS 17017-2-6 and IEC 62196-6: two power and five signal contacts, 120 V, 20 to 100 A."
+    },
+    {
       "id": "wikipedia-type-6",
       "title": "Type 6 connector",
       "publisher": "Wikipedia",
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/Type_6_connector",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the genders and for the link between IS 17017-2-6 and IEC 62196-6."
+      "note": "Secondary source for the genders, which the page states without a citation."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The link between IS 17017-2-6 and IEC 62196-6 rests on Wikipedia; the BIS page names no IEC equivalent, although the titles match.",
-      "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of IEC 62196-6 is kept.",
+      "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared.",
+      "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
       "Contact genders (female inlet, male connector) rest on Wikipedia.",
       "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."

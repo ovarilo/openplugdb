@@ -150,7 +150,7 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Schneider Electric gives 32 A for the seven-pin connector.",
+        "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Scame and Schneider Electric give 32 A at most for the seven-contact connector.",
         "Single-phase charging uses contacts L1 and N."
       ],
       "contactFunctions": {
@@ -162,7 +162,7 @@
       },
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
-      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
+      "sourceRefs": ["iec-62196-2-2025-sample", "scame-ev-catalogue", "schneider-ev-connection"],
       "confidence": "medium"
     },
     {
@@ -185,7 +185,7 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
+        "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A. Scame sells Type 3C for 16 to 32 A, and Schneider Electric gives 32 A: the 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -198,7 +198,7 @@
       },
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
-      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
+      "sourceRefs": ["iec-62196-2-2025-sample", "scame-ev-catalogue", "schneider-ev-connection"],
       "confidence": "medium"
     }
   ],
@@ -320,6 +320,15 @@
       "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
     },
     {
+      "id": "scame-ev-catalogue",
+      "title": "Scame electric vehicle charging catalogue (pages 25 and 26)",
+      "publisher": "Scame (via Dijkman)",
+      "type": "manufacturer",
+      "url": "https://www.dijkman.com/files/content/scame-ev-stekkers-20190520091453.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 3C: 16 to 32 A, 400 V AC, contacts 3P+N+PE+CP+PP."
+    },
+    {
       "id": "schneider-ev-connection",
       "title": "Connection system for EV charging stations (in French), comparison of connector types 1, 2 and 3",
       "publisher": "Schneider Electric (via Éduscol STI)",
@@ -342,14 +351,15 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with seven contacts.",
-      "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 500 V in the Schneider Electric document. The IEC values are kept.",
+      "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with the seven contacts that Scame lists for Type 3C. Their currents differ (63 A for the sheet, 32 A for the parts sold).",
+      "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 400 V in the Scame catalogue, 500 V in the Schneider Electric document. The IEC values are kept.",
       "The vehicle side (vehicle connector and inlet) is not modelled: the reviewed sources do not describe it.",
       "Standard sheet 2-IIIb (32 A, 250 V, single-phase, two pilot contacts, no L2 or L3) is not modelled.",
       "Contact 7 is named \"PP or CS\" in IEC 62196-2; it is recorded as PP.",
       "The standard sheets were not reviewed, so the keying is null.",
       "No face is drawn: no reviewed source shows this mating face in enough detail.",
-      "Frequency is not stated by the cited sources."
+      "Frequency is not stated by the cited sources.",
+      "Part genders (male plug, female socket-outlet) rest on Wikipedia."
     ]
   }
 }

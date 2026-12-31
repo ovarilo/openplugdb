@@ -48,7 +48,7 @@ export interface Relation {
 export interface Contact {
   id: string;
   label: string;
-  gender: 'male' | 'female' | 'sexless';
+  gender: 'male' | 'female' | 'sexless' | 'unknown';
   form?: 'pin' | 'sleeve' | 'side_clip' | 'earth_pin' | 'earth_hole';
   note?: string;
 }

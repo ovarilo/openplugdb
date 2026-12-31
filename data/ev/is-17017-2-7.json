@@ -79,7 +79,7 @@
         }
       ],
       "keying": null,
-      "mechanicalNotes": ["The latch is on the vehicle inlet."],
+      "mechanicalNotes": ["The latching means are on the vehicle inlet (standard sheet 7A)."],
       "electricalProfiles": ["ac-1ph", "dc"],
       "matesWith": [
         {
@@ -257,7 +257,7 @@
       "type": "standard",
       "url": "https://services.bis.gov.in/tmp/1734851980.pdf",
       "accessed": "2026-12-31",
-      "note": "Ratings and tables 701 to 703; facts only."
+      "note": "Ratings, tables 701 to 703 and the keys of standard sheets 7A to 7C; facts only."
     },
     {
       "id": "wikipedia-type-7",
@@ -266,7 +266,7 @@
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/Type_7_connector",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the names, the genders and the position of the latch."
+      "note": "Secondary source for the names and the genders; the page states the genders without a citation."
     }
   ],
   "verification": {

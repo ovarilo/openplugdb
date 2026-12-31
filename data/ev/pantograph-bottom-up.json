@@ -13,9 +13,10 @@
     {
       "id": "sae-j3105",
       "designation": "SAE J3105",
-      "edition": "2020-01",
+      "edition": "2023-05",
       "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
-      "scope": "Supplement J3105/2, vehicle-mounted pantograph connection"
+      "scope": "Supplement J3105/2, vehicle-mounted pantograph connection",
+      "url": "https://saemobilus.sae.org/content/j3105_202305"
     },
     {
       "id": "en-50696",
@@ -125,9 +126,12 @@
       },
       "maxPowerKw": {
         "value": 350,
-        "sourceRefs": ["wikipedia-j3105"]
+        "sourceRefs": ["epri-j3105-2020"]
       },
-      "conditions": [],
+      "conditions": [
+        "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+        "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+      ],
       "contactFunctions": {
         "DC+": "dc_positive",
         "DC-": "dc_negative",
@@ -136,7 +140,7 @@
       },
       "standardRef": "sae-j3105",
       "jurisdiction": "SAE",
-      "sourceRefs": ["wikipedia-j3105"],
+      "sourceRefs": ["epri-j3105-2020"],
       "confidence": "medium"
     },
     {
@@ -158,9 +162,12 @@
       },
       "maxPowerKw": {
         "value": 1200,
-        "sourceRefs": ["wikipedia-j3105"]
+        "sourceRefs": ["epri-j3105-2020"]
       },
-      "conditions": [],
+      "conditions": [
+        "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
+        "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+      ],
       "contactFunctions": {
         "DC+": "dc_positive",
         "DC-": "dc_negative",
@@ -169,7 +176,7 @@
       },
       "standardRef": "sae-j3105",
       "jurisdiction": "SAE",
-      "sourceRefs": ["wikipedia-j3105"],
+      "sourceRefs": ["epri-j3105-2020"],
       "confidence": "medium"
     },
     {
@@ -187,8 +194,9 @@
       "current": null,
       "maxPowerKw": null,
       "conditions": [
-        "EN 50696 leaves the continuous current to the vehicle and the application.",
-        "EN 50696 also describes three-contact systems without a control pilot; they are not modelled."
+        "EN 50696 leaves the continuous current to the vehicle and the application (clause 4.1.3).",
+        "The coupler withstands a short-circuit of 12 000 000 A²s and a 30 kA peak (clause 4.1.4).",
+        "EN 50696 also describes three-contact systems without a control pilot (Annex KK); they are not modelled."
       ],
       "contactFunctions": {
         "DC+": "dc_positive",
@@ -279,13 +287,31 @@
   },
   "sources": [
     {
-      "id": "wikipedia-j3105",
-      "title": "SAE J3105",
-      "publisher": "Wikipedia",
-      "type": "encyclopedia",
-      "url": "https://en.wikipedia.org/wiki/SAE_J3105",
+      "id": "epri-j3105-2020",
+      "title": "SAE J3105 review, March 2020 (slides 2, 6 and 8 to 10)",
+      "publisher": "EPRI (Mark Kosowski)",
+      "type": "other",
+      "url": "https://assets.ctfassets.net/ucu418cgcnau/1Ktt4o78uHGFrzVB7p7BjK/416abbf7851dd964c1663ab69c082bcc/05_SAE_J3105_Review_Kosowski.pdf",
       "accessed": "2026-12-31",
-      "note": "Secondary source citing SAE J3105 for the ratings, contacts and variants."
+      "note": "Presentation of the 2020-01 edition: voltage range, the two power levels and the three supplements. It does not state the number of contacts."
+    },
+    {
+      "id": "sae-j3105-202305",
+      "title": "J3105_202305, publication page and scope",
+      "publisher": "SAE International",
+      "type": "standard_abstract",
+      "url": "https://saemobilus.sae.org/content/j3105_202305",
+      "accessed": "2026-12-31",
+      "note": "Current edition, revised in May 2023; new editions stay backward compatible. The page gives no rating."
+    },
+    {
+      "id": "sae-j3105-2-202305",
+      "title": "J3105/2_202305, publication page",
+      "publisher": "SAE International",
+      "type": "standard_abstract",
+      "url": "https://saemobilus.sae.org/content/J3105/2_202305",
+      "accessed": "2026-12-31",
+      "note": "Interface supplement; the page gives no rating."
     },
     {
       "id": "en-50696-sample",
@@ -311,7 +337,7 @@
     "lastVerified": "2026-12-31",
     "notes": [
       "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
-      "SAE J3105 and its supplements were not reviewed; the ratings come from Wikipedia.",
+      "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation, and the four contacts are those of EN 50696 (clause 4.1.1), applied to the SAE profiles as well.",
       "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
     ]

@@ -41,7 +41,15 @@
       "name": "MCS vehicle inlet",
       "role": "vehicle_inlet",
       "contactGender": "male",
-      "contacts": null,
+      "contacts": [
+        { "id": "DC+", "label": "DC+", "gender": "male" },
+        { "id": "DC-", "label": "DC−", "gender": "male" },
+        { "id": "PE", "label": "PE", "gender": "unknown" },
+        { "id": "CP", "label": "CP", "gender": "unknown" },
+        { "id": "PP", "label": "PP", "gender": "unknown" },
+        { "id": "PHY1", "label": "PHY1", "gender": "unknown" },
+        { "id": "PHY2", "label": "PHY2", "gender": "unknown" }
+      ],
       "keying": null,
       "mechanicalNotes": [
         "The DC contacts of the configuration HH inlet are pins: IEC TS 63379 Annex C specifies DC pins for the vehicle inlet reference device.",
@@ -57,7 +65,15 @@
       "name": "MCS vehicle connector",
       "role": "vehicle_connector",
       "contactGender": "female",
-      "contacts": null,
+      "contacts": [
+        { "id": "DC+", "label": "DC+", "gender": "female" },
+        { "id": "DC-", "label": "DC−", "gender": "female" },
+        { "id": "PE", "label": "PE", "gender": "unknown" },
+        { "id": "CP", "label": "CP", "gender": "unknown" },
+        { "id": "PP", "label": "PP", "gender": "unknown" },
+        { "id": "PHY1", "label": "PHY1", "gender": "unknown" },
+        { "id": "PHY2", "label": "PHY2", "gender": "unknown" }
+      ],
       "keying": null,
       "mechanicalNotes": [
         "Tethered to the charger; the cable assembly may use thermal transport (active cooling) and thermal sensing.",
@@ -86,10 +102,23 @@
         "Configuration HH has inlet reference devices for 1000, 1500, 2000, 2500 and 3000 A (IEC TS 63379 Annex C).",
         "Charging communication uses 10BASE-T1S single-pair Ethernet on dedicated contacts and ISO 15118-20 only (CharIN recommendation)."
       ],
-      "contactFunctions": null,
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CP": "control_pilot",
+        "PP": "proximity_pilot",
+        "PHY1": "communication",
+        "PHY2": "communication"
+      },
       "standardRef": "iec-ts-63379-2026",
       "jurisdiction": null,
-      "sourceRefs": ["iec-ts-63379-2026-abstract", "iec-ts-63379-2026-preview", "charin-mcs-2-0"],
+      "sourceRefs": [
+        "iec-ts-63379-2026-abstract",
+        "iec-ts-63379-2026-preview",
+        "charin-mcs-2-0",
+        "nrel-mcs-4th-event"
+      ],
       "confidence": "high"
     }
   ],
@@ -127,6 +156,24 @@
   },
   "sources": [
     {
+      "id": "nrel-mcs-4th-event",
+      "title": "CharIN Megawatt Charging System: 4th Event Summary Report, NREL/TP-5400-89238 (2024-05), pages 1, 25 and 26",
+      "publisher": "National Renewable Energy Laboratory",
+      "type": "other",
+      "url": "https://nrel.gov/docs/fy24osti/89238.pdf",
+      "accessed": "2026-12-31",
+      "note": "Names the seven contacts of the prototypes tested and gives the connector socket terminals."
+    },
+    {
+      "id": "chargebyte-ccy",
+      "title": "Charge Control Y, hardware documentation: MCS pins",
+      "publisher": "chargebyte",
+      "type": "manufacturer",
+      "url": "https://docs.chargebyte.com/projects/everest-charge-control-y/en/everest_charge_control_y_0.0.3/hardware.html",
+      "accessed": "2026-12-31",
+      "note": "Names the signals 10BASE-T1S P and N, Charge Enable (CE) and Insertion Detection (ID)."
+    },
+    {
       "id": "iec-ts-63379-2026-abstract",
       "title": "IEC TS 63379:2026 (edition 1.0) publication page and abstract",
       "publisher": "IEC Webstore",
@@ -162,11 +209,12 @@
     }
   ],
   "verification": {
-    "status": "incomplete",
-    "lastVerified": "2026-11-08",
+    "status": "partial",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "The contact set and contact functions are not recorded: IEC TS 63379 Table 2 (interface overview) and the standard sheets were not reviewed. Secondary sources describe seven contacts (DC+, DC−, PE and four signal or communication contacts) without a primary confirmation of their names.",
-      "Contact genders are inferred from the IEC TS 63379 table of contents (DC pins in the configuration HH vehicle inlet reference device); the genders of the signal and PE contacts are not confirmed.",
+      "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The confidence of the DC profile covers its ratings.",
+      "chargebyte names the control contacts CE and ID, where NREL has CP and PP; the pairing (CE with CP, ID with PP) is inferred from their functions.",
+      "The DC contacts are pins on the inlet (IEC TS 63379 Annex C) and sockets on the connector (NREL report); the genders of the signal and PE contacts are not confirmed.",
       "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
       "No face is drawn: no source depicting the mating faces was reviewed.",
       "Open Charge Map has no MCS connection type in the pinned reference data.",

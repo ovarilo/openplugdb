@@ -138,8 +138,8 @@
           "description": "Marking or common name of the contact position."
         },
         "gender": {
-          "enum": ["male", "female", "sexless"],
-          "description": "Pin (male), sleeve/receptacle (female), or sexless for flat or spring contacts that mate by surface contact (e.g. Schuko earthing clips and strips)."
+          "enum": ["male", "female", "sexless", "unknown"],
+          "description": "Pin (male), sleeve/receptacle (female), or sexless for flat or spring contacts that mate by surface contact (e.g. Schuko earthing clips and strips). 'unknown' when the contact is documented but not its gender."
         },
         "form": {
           "enum": ["pin", "sleeve", "side_clip", "earth_pin", "earth_hole"],

@@ -54,8 +54,8 @@ A variant is one physical part. **Role and contact gender are independent**:
 - `contactGender`: `male`, `female`, `mixed`, `unknown`. A CEE 7/7 plug is a `plug` with `mixed`
   contacts (male pins, female earth hole); a GB/T vehicle inlet would be an inlet with female contacts.
 - `contacts[]`: each contact has a stable position `id` (`L1`, `PE`, `DC+`…), a `label`, a `gender`
-  (`male`, `female`, or `sexless` for surface contacts such as Schuko earthing clips) and an optional
-  `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
+  (`male`, `female`, `sexless` for surface contacts such as Schuko earthing clips, or `unknown` when the
+  contact is documented but not its gender) and an optional `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
   has no contacts.
 - `matesWith[]`: counterparts this part physically mates with. Each relation is stored **once**, in
   one direction; the reverse is derived (`matedBy` in the JSON export). Relations can cross families
