@@ -76,7 +76,7 @@ export function matingIndex(families: ConnectorFamily[]): Map<string, VariantRef
       const self = { family: family.id, variant: variant.id };
       for (const ref of variant.matesWith) {
         add(variantKey(self), ref);
-        add(variantKey(ref), ref.note === undefined ? self : { ...self, note: ref.note });
+        add(variantKey(ref), { ...ref, ...self });
       }
     }
   }

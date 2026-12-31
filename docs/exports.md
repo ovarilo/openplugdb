@@ -200,25 +200,33 @@ gets one row whose profile columns are empty. Family columns are repeated on eac
 
 Columns:
 
-| Column                                                                                          | Source                                   |
-| ----------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| `family_id`, `family_name`, `category`, `subcategory`, `status`                                 | family                                   |
-| `aliases`, `standards`, `regions`, `countries`                                                  | family, multi-valued                     |
-| `variant_id`, `variant_name`, `role`, `contact_gender`                                          | variant                                  |
-| `contacts`                                                                                      | contact ids, `unknown` if not documented |
-| `mates_with`                                                                                    | derived, both directions                 |
-| `profile_id`, `profile_name`, `current_type`, `supply`, `phases`, `neutral`, `protective_earth` | profile                                  |
-| `voltage_qualifier`, `voltage_v`, `voltage_reference`                                           | profile voltage                          |
-| `current_qualifier`, `current_a`                                                                | profile current                          |
-| `frequency_hz`, `max_power_kw`, `cooling`, `jurisdiction`, `confidence`                         | profile                                  |
-| `ocpi_2_1_1`, `ocpi_2_2_1`, `ocpi_2_3_0`, `openchargemap`, `openstreetmap`                      | mappings                                 |
-| `datex2_3`, `datex2_afir_3_7`, `oicp_2_3`, `emip_0_7_4`, `emip_0_7_4_footprint`                 | mappings                                 |
-| `ocpp_2_0_1`, `ocpp_2_1`, `irve_2_3_0`, `afdc`, `nobil`, `google_places`, `tomtom`, `here`      | mappings                                 |
-| `verification_status`, `last_verified`                                                          | family verification                      |
+| Column                                                                                          | Source                                                               |
+| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `family_id`, `family_name`, `category`, `subcategory`, `status`                                 | family                                                               |
+| `aliases`, `standards`, `regions`, `countries`                                                  | family, multi-valued                                                 |
+| `variant_id`, `variant_name`, `role`, `contact_gender`                                          | variant                                                              |
+| `contacts`                                                                                      | contact ids, `unknown` if not documented                             |
+| `mates_with`                                                                                    | derived, both directions; physical fit, not electrical compatibility |
+| `mates_physical_only`                                                                           | subset of `mates_with` that must not be read as interchangeable      |
+| `profile_id`, `profile_name`, `current_type`, `supply`, `phases`, `neutral`, `protective_earth` | profile                                                              |
+| `voltage_qualifier`, `voltage_v`, `voltage_reference`                                           | profile voltage                                                      |
+| `current_qualifier`, `current_a`                                                                | profile current                                                      |
+| `frequency_hz`, `max_power_kw`, `cooling`, `jurisdiction`, `rating_standard`, `confidence`      | profile                                                              |
+| `ocpi_2_1_1`, `ocpi_2_2_1`, `ocpi_2_3_0`, `openchargemap`, `openstreetmap`                      | mappings                                                             |
+| `datex2_3`, `datex2_afir_3_7`, `oicp_2_3`, `emip_0_7_4`, `emip_0_7_4_footprint`                 | mappings                                                             |
+| `ocpp_2_0_1`, `ocpp_2_1`, `irve_2_3_0`, `afdc`, `nobil`, `google_places`, `tomtom`, `here`      | mappings                                                             |
+| `verification_status`, `last_verified`                                                          | family verification                                                  |
 
 The CSV has no version and is not part of the JSON contract. Read the columns by header name, not by position: a
 release can insert a column anywhere, next to the related ones. Adding a column is not a breaking change;
 renaming or removing one is, and it is announced in the pull request that does it.
+
+`mates_with` says that two parts fit, not that they can be used together. `mates_physical_only` repeats the
+ones whose sources warn against the use or report the fit only (`compatibility` in the JSON); the others
+were not assessed. `rating_standard` is the standard and edition that the rating refers to, while
+`standards` also lists newer editions that were not reviewed. Sources and `confidence` tell whether its
+text was read. An `unknown` voltage can hide a conflict
+between sources, explained in the `conditions` of the JSON.
 
 Mapping cells hold the values only. They lose `match`, `inbound`, `outbound`, `context` and the notes, so an
 ambiguous, deprecated or approximate value looks like an exact one: convert between systems with

@@ -311,6 +311,13 @@
               "variant": {
                 "$ref": "#/$defs/slug"
               },
+              "compatibility": {
+                "type": "string",
+                "examples": [
+                  "physical_only"
+                ],
+                "description": "The parts fit, but the sources warn against the use or report the fit only, e.g. reversed polarity. Absent: electrical compatibility not assessed. Never a statement that the use is safe."
+              },
               "note": {
                 "type": "string"
               }
@@ -338,6 +345,13 @@
               },
               "variant": {
                 "$ref": "#/$defs/slug"
+              },
+              "compatibility": {
+                "type": "string",
+                "examples": [
+                  "physical_only"
+                ],
+                "description": "The parts fit, but the sources warn against the use or report the fit only, e.g. reversed polarity. Absent: electrical compatibility not assessed. Never a statement that the use is safe."
               },
               "note": {
                 "type": "string"

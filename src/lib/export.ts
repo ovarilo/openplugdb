@@ -7,6 +7,7 @@ import {
   type ElectricalProfile,
   type MappingSystem,
   type Quantity,
+  type Standard,
   type Variant,
   type VariantRef,
 } from './model.ts';
@@ -138,6 +139,7 @@ export const CSV_COLUMNS = [
   'contact_gender',
   'contacts',
   'mates_with',
+  'mates_physical_only',
   'profile_id',
   'profile_name',
   'current_type',
@@ -154,6 +156,7 @@ export const CSV_COLUMNS = [
   'max_power_kw',
   'cooling',
   'jurisdiction',
+  'rating_standard',
   'confidence',
   'ocpi_2_1_1',
   'ocpi_2_2_1',
@@ -188,6 +191,9 @@ export function csvCell(value: Cell): string {
   return /[",\n\r]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
 }
 
+const standardLabel = (s: Standard) =>
+  s.edition ? `${s.designation} / ${s.edition}` : s.designation;
+
 const join = (values: string[] | null | undefined): Cell =>
   values === null ? null : values === undefined ? undefined : values.join(MULTI);
 
@@ -208,8 +214,9 @@ function mappingCell(family: ConnectorFamily, system: MappingSystem, variant: Va
 const PROFILE_COLUMN_COUNT =
   CSV_COLUMNS.indexOf('confidence') - CSV_COLUMNS.indexOf('profile_id') + 1;
 
-function profileCells(p: ElectricalProfile | undefined): Cell[] {
+function profileCells(family: ConnectorFamily, p: ElectricalProfile | undefined): Cell[] {
   if (!p) return Array.from({ length: PROFILE_COLUMN_COUNT }, () => undefined);
+  const standard = family.standards.find((s) => s.id === p.standardRef);
   return [
     p.id,
     p.name,
@@ -227,6 +234,7 @@ function profileCells(p: ElectricalProfile | undefined): Cell[] {
     p.maxPowerKw === null ? undefined : p.maxPowerKw.value,
     p.cooling,
     p.jurisdiction ?? undefined,
+    standard ? standardLabel(standard) : null,
     p.confidence,
   ];
 }
@@ -241,10 +249,9 @@ export function buildCsv(dataset: Dataset): string {
   const lines = [CSV_COLUMNS.join(',')];
 
   for (const f of families) {
-    const standards = f.standards.map((s) =>
-      s.edition ? `${s.designation} / ${s.edition}` : s.designation,
-    );
+    const standards = f.standards.map(standardLabel);
     for (const v of f.variants) {
+      const mates = matings.get(`${f.id}/${v.id}`) ?? [];
       const profiles = v.electricalProfiles.map((id) =>
         f.electricalProfiles.find((p) => p.id === id),
       );
@@ -264,8 +271,9 @@ export function buildCsv(dataset: Dataset): string {
           v.role,
           v.contactGender,
           join(v.contacts?.map((c) => c.id) ?? null),
-          join((matings.get(`${f.id}/${v.id}`) ?? []).map(variantKey)),
-          ...profileCells(p),
+          join(mates.map(variantKey)),
+          join(mates.filter((m) => m.compatibility === 'physical_only').map(variantKey)),
+          ...profileCells(f, p),
           mappingCell(f, 'ocpi-2.1.1', v),
           mappingCell(f, 'ocpi-2.2.1', v),
           mappingCell(f, 'ocpi-2.3.0', v),

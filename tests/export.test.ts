@@ -104,6 +104,25 @@ describe('buildCsv', () => {
     expect(rows[2]![i]).toBe('test-plug/plug');
   });
 
+  it('flags physical-only matings in both directions', () => {
+    const f = family();
+    f.variants[0]!.matesWith[0]!.compatibility = 'physical_only';
+    const rows = parseCsv(buildCsv(dataset([f])));
+    const i = rows[0]!.indexOf('mates_physical_only');
+    expect(rows[1]![i]).toBe('test-plug/socket');
+    expect(rows[2]![i]).toBe('test-plug/plug');
+    const json = JSON.parse(buildJson(dataset([f]), meta));
+    expect(json.families[0].variants[1].matedBy[0].compatibility).toBe('physical_only');
+  });
+
+  it('writes the standard and edition that each rating comes from', () => {
+    const f = family();
+    f.standards.push({ ...f.standards[0]!, id: 'std-old', edition: '1.0 (2012)' });
+    f.electricalProfiles[0]!.standardRef = 'std-old';
+    const rows = parseCsv(buildCsv(dataset([f])));
+    expect(rows[1]![rows[0]!.indexOf('rating_standard')]).toBe('IEC 00000 / 1.0 (2012)');
+  });
+
   it('writes "unknown" for unknown values and an empty cell for not applicable ones', () => {
     const f = family();
     f.electricalProfiles[0]!.current = null;

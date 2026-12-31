@@ -257,6 +257,7 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
                     {mates.length === 0 ? (
                       <span class="muted">not documented</span>
                     ) : (
+                      <p class="muted small">Physical fit only. It does not mean that the parts are electrically compatible.</p>
                       <ul>
                         {mates.map((m) => (
                           <li>
@@ -264,6 +265,7 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
                               {variantName(m.family, m.variant)}
                             </a>
                             {m.family !== family.id && <span class="muted small"> ({findFamily(m.family)?.name})</span>}
+                            {m.compatibility === 'physical_only' && <span class="badge">not interchangeable</span>}
                             {m.note && <span class="muted small"> — {m.note}</span>}
                           </li>
                         ))}

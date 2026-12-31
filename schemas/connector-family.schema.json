@@ -210,6 +210,10 @@
             "properties": {
               "family": { "$ref": "#/$defs/slug" },
               "variant": { "$ref": "#/$defs/slug" },
+              "compatibility": {
+                "enum": ["physical_only"],
+                "description": "The parts fit, but the sources warn against the use or report the fit only, e.g. reversed polarity. Absent: electrical compatibility not assessed. Never a statement that the use is safe."
+              },
               "note": { "type": "string" }
             }
           }

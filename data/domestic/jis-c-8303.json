@@ -13,9 +13,9 @@
     {
       "id": "jis-c-8303",
       "designation": "JIS C 8303",
-      "edition": null,
-      "title": null,
-      "scope": "Two-blade (class II) and earthed (class I) plugs and socket-outlets"
+      "edition": "2007 (reconfirmed 2022)",
+      "title": "配線用差込接続器 (Plugs and receptacles for domestic and similar general use)",
+      "scope": "AC up to 250 V, 50/60 Hz; text not reviewed"
     }
   ],
   "relations": [
@@ -55,6 +55,11 @@
         {
           "family": "jis-c-8303",
           "variant": "2-pin-socket"
+        },
+        {
+          "family": "jis-c-8303",
+          "variant": "earthed-socket",
+          "note": "The earth hole stays unused."
         }
       ],
       "visuals": []
@@ -77,7 +82,9 @@
         }
       ],
       "keying": null,
-      "mechanicalNotes": [],
+      "mechanicalNotes": [
+        "Facing the socket-outlet, the neutral slot is on the left and 2 mm longer than the line slot."
+      ],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [],
       "visuals": []
@@ -140,7 +147,9 @@
         }
       ],
       "keying": null,
-      "mechanicalNotes": [],
+      "mechanicalNotes": [
+        "Facing the socket-outlet, the neutral slot is on the left and 2 mm longer than the line slot."
+      ],
       "electricalProfiles": ["ac-1ph-earthed"],
       "matesWith": [],
       "visuals": []
@@ -164,16 +173,18 @@
         "qualifier": "rated",
         "value": 15
       },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": ["The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."],
+      "conditions": [
+        "Accessory rating. The nominal supply is 100 V, at 50 Hz in the east of Japan and 60 Hz in the west."
+      ],
       "contactFunctions": {
         "L": "line",
         "N": "neutral"
       },
       "standardRef": "jis-c-8303",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
+      "sourceRefs": ["denzai-jis-c-8303", "wikipedia-ac-plugs"],
       "confidence": "medium"
     },
     {
@@ -193,9 +204,11 @@
         "qualifier": "rated",
         "value": 15
       },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": ["The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."],
+      "conditions": [
+        "Accessory rating. The nominal supply is 100 V, at 50 Hz in the east of Japan and 60 Hz in the west."
+      ],
       "contactFunctions": {
         "L": "line",
         "N": "neutral",
@@ -203,7 +216,12 @@
       },
       "standardRef": "jis-c-8303",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-ac-plugs"],
+      "sourceRefs": [
+        "panasonic-wk3001w",
+        "panasonic-wk3004w",
+        "denzai-jis-c-8303",
+        "wikipedia-ac-plugs"
+      ],
       "confidence": "medium"
     }
   ],
@@ -347,6 +365,42 @@
   },
   "sources": [
     {
+      "id": "panasonic-wk3001w",
+      "title": "WK3001W earthed socket-outlet specification",
+      "publisher": "Panasonic",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/0ccd/0900766b813ae908.pdf",
+      "accessed": "2026-12-31",
+      "note": "15 A, 125 V, two poles and earth, JIS C 8303."
+    },
+    {
+      "id": "panasonic-wk3004w",
+      "title": "WK3004W earthed double socket-outlet specification",
+      "publisher": "Panasonic",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/8b1c/0900766b813ae920.pdf",
+      "accessed": "2026-12-31",
+      "note": "15 A, 125 V, JIS C 8303; gives a retention force for earthed and for unearthed two-pole plugs."
+    },
+    {
+      "id": "panasonic-outlet-basics",
+      "title": "電気の基本：コンセント",
+      "publisher": "Panasonic",
+      "type": "manufacturer",
+      "url": "https://www2.panasonic.biz/jp/basics/electric/electricity/electrical-outlet/",
+      "accessed": "2026-12-31",
+      "note": "Neutral on the left, in a slot 2 mm longer, marked W; 100 V supply."
+    },
+    {
+      "id": "denzai-jis-c-8303",
+      "title": "コンセント・プラグの規格（JIS C 8303）とは",
+      "publisher": "Matsumoto Dengyo (Denzai Search)",
+      "type": "other",
+      "url": "https://denzaisearch.com/guide/jis-c8303-outlet-plug-standard/",
+      "accessed": "2026-12-31",
+      "note": "Edition, reconfirmation and scope of the standard, from its public preview."
+    },
+    {
       "id": "wikipedia-ac-plugs",
       "title": "AC power plugs and sockets",
       "publisher": "Wikipedia",
@@ -360,8 +414,9 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Everything rests on a single secondary source; JIS C 8303 was not reviewed.",
-      "Mating with NEMA parts is not recorded: the housing dimensions differ and no reviewed source confirms the fit.",
+      "JIS C 8303 was not reviewed: the JSA site that publishes its preview is closed until 2027-01-04. The earthed rating is confirmed by Panasonic specifications; the two-blade rating, the edition and the frequency come from secondary sources.",
+      "Mating with NEMA parts is not recorded: Interpower reports that Japanese plugs fit American socket-outlets, without saying which ones, and calls the Japanese dimensions tighter.",
+      "Many two-blade plugs are not polarised (two blades of the same width).",
       "The 200 V and 20 A Japanese configurations are not modelled.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
     ]
