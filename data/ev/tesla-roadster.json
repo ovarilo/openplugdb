@@ -1,0 +1,179 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "tesla-roadster",
+  "name": "Tesla Roadster connector",
+  "aliases": ["Tesla Connector R", "Tesla Roadster (2008)"],
+  "category": "ev",
+  "subcategory": "ac-charging",
+  "description": "Proprietary AC vehicle coupler of the first Tesla Roadster, made before SAE J1772 adopted the Type 1 connector. It is not the later Tesla connector standardised as SAE J3400.",
+  "status": "obsolete",
+  "regions": [],
+  "countries": [],
+  "standards": [],
+  "relations": [
+    {
+      "type": "related",
+      "family": "sae-j3400-nacs",
+      "note": "Later Tesla connector, of a different design."
+    }
+  ],
+  "variants": [
+    {
+      "id": "vehicle-inlet",
+      "name": "Tesla Roadster vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "unknown",
+      "contacts": null,
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac"],
+      "matesWith": [
+        {
+          "family": "tesla-roadster",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "Tesla Roadster vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "unknown",
+      "contacts": null,
+      "keying": null,
+      "mechanicalNotes": [
+        "Four contacts: two for power, one for ground and one for the pilot signal.",
+        "Held by a collar turned clockwise and a locking tab; releasing the lock interrupts the pilot signal, which stops charging."
+      ],
+      "electricalProfiles": ["ac"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac",
+      "name": "AC",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": true,
+      "voltage": null,
+      "current": null,
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "No rating of the connector itself was found. Example: the Tesla High Power Connector charges at 12 to 70 A from a 120 V or 240 V supply."
+      ],
+      "contactFunctions": null,
+      "standardRef": null,
+      "jurisdiction": null,
+      "sourceRefs": ["tesla-roadster-hpc-manual", "saxton-roadster"],
+      "confidence": "low"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "TESLA_R",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.2.1": [
+      {
+        "value": "TESLA_R",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "TESLA_R",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [
+      {
+        "value": "8",
+        "match": "exact"
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:tesla_roadster",
+        "match": "exact"
+      }
+    ],
+    "datex2-3": [
+      {
+        "value": "teslaR",
+        "match": "exact"
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "teslaR",
+        "match": "exact"
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "16",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "16",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "65",
+        "match": "exact"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "tesla-roadster-hpc-manual",
+      "title": "Roadster 2008 High Power Wall Connector user manual",
+      "publisher": "Tesla",
+      "type": "manufacturer",
+      "url": "https://service.tesla.com/docs/Roadster/Charging/Roadster_2008_High_Power_Wall_Connector_Users_Manual.pdf",
+      "accessed": "2026-12-31",
+      "note": "Charging currents and locking procedure."
+    },
+    {
+      "id": "saxton-roadster",
+      "title": "Tesla J1772 conversion",
+      "publisher": "Tom Saxton",
+      "type": "other",
+      "url": "https://saxton.org/tom_saxton/2011/01/tesla-j1772-conversion.html",
+      "accessed": "2026-12-31",
+      "note": "Blog of a Roadster owner; single source for the number of contacts."
+    }
+  ],
+  "verification": {
+    "status": "incomplete",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The contacts are null because no source gives their gender or position; their number and use come from one owner's blog.",
+      "Voltage and current are null: the manual rates the wall unit, not the connector.",
+      "HERE 26, 27 and 28 (deprecated Tesla wall and mobile connectors) may refer to this connector but do not say so; they are not mapped.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "sn-441011-three-phase",
+  "name": "SN 441011 three-phase (Swiss T15 and T25)",
+  "aliases": ["T15", "T25", "SEV 1011 T15", "SEV 1011 T25"],
+  "category": "domestic",
+  "subcategory": "household",
+  "description": "Swiss three-phase plug and socket-outlet with five contacts, in a 10 A series with round pins (T15) and a 16 A series with rectangular pins (T25). The socket-outlets also take the single-phase plugs of the same standard.",
+  "status": "current",
+  "regions": ["europe"],
+  "countries": ["CH", "LI"],
+  "standards": [
+    {
+      "id": "sn-441011-2019",
+      "designation": "SN 441011",
+      "edition": "2019",
+      "title": "Plugs and socket-outlets for household and similar purposes (Switzerland)",
+      "scope": "Current series; not reviewed",
+      "url": "https://connect.snv.ch/en/sn-sn-441011-1-2019"
+    },
+    {
+      "id": "sev-1011-2009",
+      "designation": "SEV 1011",
+      "edition": "2009",
+      "title": null,
+      "scope": "Previous Swiss standard, cited by the secondary source"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "sn-441011",
+      "note": "Single-phase types of the same standard; their plugs fit these socket-outlets."
+    }
+  ],
+  "variants": [
+    {
+      "id": "t15-plug",
+      "name": "Type 15 plug (10 A)",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Offset earth contact in the middle of the four others.",
+      "mechanicalNotes": ["Round pins 4 mm in diameter, 19 mm long."],
+      "electricalProfiles": ["ac-3ph-10a"],
+      "matesWith": [
+        {
+          "family": "sn-441011-three-phase",
+          "variant": "t15-socket"
+        },
+        {
+          "family": "sn-441011-three-phase",
+          "variant": "t25-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "t15-socket",
+      "name": "Type 15 socket-outlet (10 A)",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Offset earth contact in the middle of the four others.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-3ph-10a"],
+      "matesWith": [
+        {
+          "family": "sn-441011",
+          "variant": "t12-plug"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "t25-plug",
+      "name": "Type 25 plug (16 A)",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Offset earth contact in the middle of the four others.",
+      "mechanicalNotes": [
+        "Rectangular pins 4 × 5 mm, 19 mm long; they keep it out of 10 A socket-outlets."
+      ],
+      "electricalProfiles": ["ac-3ph-16a"],
+      "matesWith": [
+        {
+          "family": "sn-441011-three-phase",
+          "variant": "t25-socket"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "t25-socket",
+      "name": "Type 25 socket-outlet (16 A)",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Offset earth contact in the middle of the four others.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-3ph-16a"],
+      "matesWith": [
+        {
+          "family": "sn-441011",
+          "variant": "t12-plug"
+        },
+        {
+          "family": "sn-441011",
+          "variant": "t23-plug"
+        }
+      ],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-3ph-10a",
+      "name": "AC three-phase, 10 A",
+      "currentType": "ac",
+      "supply": "three_phase",
+      "phases": 3,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 440,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 10
+      },
+      "frequencyHz": [50],
+      "maxPowerKw": null,
+      "conditions": [
+        "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "L3": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "sn-441011-2019",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-sn-441011"],
+      "confidence": "medium"
+    },
+    {
+      "id": "ac-3ph-16a",
+      "name": "AC three-phase, 16 A",
+      "currentType": "ac",
+      "supply": "three_phase",
+      "phases": 3,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 440,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 16
+      },
+      "frequencyHz": [50],
+      "maxPowerKw": null,
+      "conditions": [
+        "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "L3": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "sn-441011-2019",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-sn-441011"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [
+      {
+        "value": "socket:sev1011_t15",
+        "match": "exact",
+        "variants": ["t15-socket"]
+      },
+      {
+        "value": "socket:sev1011_t25",
+        "match": "exact",
+        "variants": ["t25-socket"]
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["t15-socket", "t25-socket"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["t15-socket", "t25-socket"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "17",
+        "match": "exact",
+        "variants": ["t15-plug", "t15-socket"],
+        "note": "Deprecated by HERE."
+      },
+      {
+        "value": "19",
+        "match": "exact",
+        "variants": ["t25-plug", "t25-socket"],
+        "note": "Deprecated by HERE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-sn-441011",
+      "title": "SN 441011",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/SN_441011",
+      "accessed": "2026-12-31",
+      "note": "Secondary source citing SEV 1011:2009."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "Everything rests on a single secondary source.",
+      "The positions of L1, L2 and L3 are not stated by the source.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

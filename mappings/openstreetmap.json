@@ -93,6 +93,54 @@
       "value": "socket:nema_5_20"
     },
     {
+      "value": "socket:type3a"
+    },
+    {
+      "value": "socket:type3c"
+    },
+    {
+      "value": "socket:chaoji"
+    },
+    {
+      "value": "socket:tesla_roadster"
+    },
+    {
+      "value": "socket:magne_charge"
+    },
+    {
+      "value": "socket:type6"
+    },
+    {
+      "value": "socket:type7"
+    },
+    {
+      "value": "socket:j3105-1"
+    },
+    {
+      "value": "socket:j3105-2"
+    },
+    {
+      "value": "socket:nema_14_30"
+    },
+    {
+      "value": "socket:nema_14_50"
+    },
+    {
+      "value": "socket:nema_TT_30"
+    },
+    {
+      "value": "socket:as3123_5pin"
+    },
+    {
+      "value": "socket:sev1011_t15"
+    },
+    {
+      "value": "socket:sev1011_t25"
+    },
+    {
+      "value": "socket:gb1002"
+    },
+    {
       "value": "socket:domestic"
     },
     {

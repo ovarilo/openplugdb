@@ -1,0 +1,348 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "chaoji",
+  "name": "ChaoJi (GB/T 20234.4, IEC configuration GG)",
+  "aliases": ["ChaoJi", "ChaoJi-1", "ChaoJi-2", "CHAdeMO 3.0", "IEC 62196-3 configuration GG"],
+  "category": "ev",
+  "subcategory": "dc-charging",
+  "description": "High-power DC vehicle coupler developed by the China Electricity Council and the CHAdeMO Association. ChaoJi-1 uses the GB/T protocol, ChaoJi-2 the CHAdeMO protocol, on the same coupler.",
+  "status": "current",
+  "regions": ["asia"],
+  "countries": ["CN", "JP"],
+  "standards": [
+    {
+      "id": "gb-t-20234-4",
+      "designation": "GB/T 20234.4",
+      "edition": "2023",
+      "title": "Connection set for conductive charging of electric vehicles – Part 4: High power DC charging coupler",
+      "scope": "Coupler up to 1500 V DC and 800 A"
+    },
+    {
+      "id": "iec-62196-3",
+      "designation": "IEC 62196-3",
+      "edition": "3.0 (2026)",
+      "title": null,
+      "scope": "Configuration GG"
+    },
+    {
+      "id": "iec-pas-63454",
+      "designation": "IEC PAS 63454",
+      "edition": "1.0 (2022)",
+      "title": "Conductive charging of electric vehicles – DC vehicle coupler configuration GG",
+      "scope": "First publication of configuration GG",
+      "url": "https://webstore.iec.ch/en/publication/76175"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "chademo",
+      "note": "CHAdeMO 3.0 (ChaoJi-2) uses this coupler; existing vehicles need an adapter."
+    },
+    {
+      "type": "related",
+      "family": "gb-t-20234-3-dc",
+      "note": "GB/T 20234.4 also covers adapters from a GB/T 20234.3 vehicle connector to this inlet."
+    }
+  ],
+  "variants": [
+    {
+      "id": "vehicle-inlet",
+      "name": "ChaoJi vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "female"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        },
+        {
+          "id": "CC1",
+          "label": "CC1",
+          "gender": "female"
+        },
+        {
+          "id": "CC2",
+          "label": "CC2",
+          "gender": "female"
+        },
+        {
+          "id": "S+",
+          "label": "S+",
+          "gender": "female"
+        },
+        {
+          "id": "S-",
+          "label": "S−",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["dc-gb-t", "dc-iec"],
+      "matesWith": [
+        {
+          "family": "chaoji",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "ChaoJi vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "male"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male"
+        },
+        {
+          "id": "CC1",
+          "label": "CC1",
+          "gender": "male"
+        },
+        {
+          "id": "CC2",
+          "label": "CC2",
+          "gender": "male"
+        },
+        {
+          "id": "S+",
+          "label": "S+",
+          "gender": "male"
+        },
+        {
+          "id": "S-",
+          "label": "S−",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [
+        "Versions with natural cooling and with active cooling exist (GB/T 20234.4-2023)."
+      ],
+      "electricalProfiles": ["dc-gb-t", "dc-iec"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "dc-gb-t",
+      "name": "DC, GB/T 20234.4",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "max",
+        "value": 1500,
+        "reference": "dc"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 800
+      },
+      "maxPowerKw": {
+        "value": 1200,
+        "sourceRefs": ["chademo-chaoji-gb-t"]
+      },
+      "conditions": [
+        "Upper limits of the scope of GB/T 20234.4-2023; the rating steps of its Table 3 were not reviewed.",
+        "Mating order: PE, CC2, DC+, DC−, S+, S−, CC1.",
+        "CC1 and CC2 are connection confirmation contacts, recorded as proximity_pilot as in the GB/T 20234.3 family."
+      ],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CC1": "proximity_pilot",
+        "CC2": "proximity_pilot",
+        "S+": "communication",
+        "S-": "communication"
+      },
+      "standardRef": "gb-t-20234-4",
+      "jurisdiction": "GB/T",
+      "sourceRefs": ["gb-t-20234-4-preview", "chinesestandard-20234-4"],
+      "confidence": "high"
+    },
+    {
+      "id": "dc-iec",
+      "name": "DC, IEC configuration GG",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "max",
+        "value": 1500,
+        "reference": "dc"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 600
+      },
+      "maxPowerKw": null,
+      "conditions": [
+        "Table 301 of IEC 62196-3:2026 gives 1500 V and 600 A for configuration GG; its Annex AA allows more than 600 A.",
+        "IEC names the contacts CP, CP2, COM1 and COM2 where GB/T uses CC1, CC2, S+ and S−; the pairing of the individual contacts was not checked."
+      ],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CC1": "proximity_pilot",
+        "CC2": "proximity_pilot",
+        "S+": "communication",
+        "S-": "communication"
+      },
+      "standardRef": "iec-62196-3",
+      "jurisdiction": "IEC",
+      "sourceRefs": ["iec-62196-3-2026-sample"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [
+      {
+        "value": "CHAOJI",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "CHAOJI",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [
+      {
+        "value": "1044",
+        "match": "exact"
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:chaoji",
+        "match": "exact"
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "38",
+        "match": "exact",
+        "note": "Labelled 1600 V."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "32",
+        "match": "exact"
+      }
+    ],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [
+      {
+        "value": "cChaoJi",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "56",
+        "match": "exact"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "gb-t-20234-4-preview",
+      "title": "GB/T 20234.4-2023, English translation preview: scope",
+      "publisher": "Chinastandards.org (unofficial commercial translation)",
+      "type": "standard",
+      "url": "https://ivzjnmqpfbpljtwwtgho.supabase.co/storage/v1/object/public/standards-previews/gb-t/GBT%2020234.4-2023-preview.pdf",
+      "accessed": "2026-12-31",
+      "note": "Unofficial translation; facts only."
+    },
+    {
+      "id": "chinesestandard-20234-4",
+      "title": "GB/T 20234.4-2023, English translation preview: clause 5",
+      "publisher": "ChineseStandard.net (unofficial commercial translation)",
+      "type": "standard",
+      "url": "https://www.chinesestandard.net/AMP/English.amp.aspx/GBT20234.4-2023",
+      "accessed": "2026-12-31",
+      "note": "Unofficial translation; seven pairs of contacts and their mating order."
+    },
+    {
+      "id": "iec-62196-3-2026-sample",
+      "title": "IEC 62196-3:2026 sample: table 301",
+      "publisher": "IEC (via iTeh Standards)",
+      "type": "standard",
+      "url": "https://cdn.standards.iteh.ai/samples/iec/iec-62196-3-2026/cbf4dcef0a9c403ba21f35bb48ab8c17/iec62196-3-ed3-0-en.pdf",
+      "accessed": "2026-12-31",
+      "note": "Ratings and contacts of configuration GG."
+    },
+    {
+      "id": "chademo-chaoji-gb-t",
+      "title": "ChaoJi GB/T standards released",
+      "publisher": "CHAdeMO Association",
+      "type": "other",
+      "url": "https://www.chademo.com/chaoji-gbt-standards-released",
+      "accessed": "2026-12-31",
+      "note": "States up to 1.2 MW (1500 V, 800 A) and names IEC PAS 63454:2022 as the publication of the connector."
+    },
+    {
+      "id": "wikipedia-chaoji",
+      "title": "ChaoJi",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/ChaoJi",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the contact names and genders."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "Contact genders (female inlet, male connector) rest on Wikipedia only.",
+      "Table 3 of GB/T 20234.4-2023 (contact ratings) was not reviewed.",
+      "Ultra-ChaoJi, a larger coupler under development, is a different interface and is not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

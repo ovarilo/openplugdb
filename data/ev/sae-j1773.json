@@ -1,0 +1,213 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "sae-j1773",
+  "name": "SAE J1773 inductive paddle (Magne Charge)",
+  "aliases": ["Magne Charge", "SPI", "LPI", "Small paddle inductive", "Large paddle inductive"],
+  "category": "ev",
+  "subcategory": "inductive-charging",
+  "description": "Inductive vehicle coupler used by the GM EV1, Chevrolet S-10 EV, Nissan Altra and first Toyota RAV4 EV. A paddle is inserted in the vehicle inlet and transfers power by induction, without electrical contact. It existed with a large and, later, a small paddle.",
+  "status": "obsolete",
+  "regions": ["north_america"],
+  "countries": ["US"],
+  "standards": [
+    {
+      "id": "sae-j1773",
+      "designation": "SAE J1773",
+      "edition": "2014-06 (stabilized)",
+      "title": "SAE Electric Vehicle Inductively Coupled Charging",
+      "scope": "Whole coupler; technical content unchanged since 1999",
+      "url": "https://saemobilus.sae.org/standards/j1773_201406-sae-electric-vehicle-inductively-coupled-charging"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "avcon",
+      "note": "Conductive coupler of the same period; California chose it over inductive charging in 2001."
+    }
+  ],
+  "variants": [
+    {
+      "id": "large-paddle",
+      "name": "Large paddle (LPI)",
+      "role": "vehicle_connector",
+      "contactGender": "unknown",
+      "contacts": [],
+      "keying": null,
+      "mechanicalNotes": [
+        "About 140 mm wide.",
+        "No electrical contacts: power is transferred by induction."
+      ],
+      "electricalProfiles": ["ac-level-2"],
+      "matesWith": [
+        {
+          "family": "sae-j1773",
+          "variant": "large-paddle-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "large-paddle-inlet",
+      "name": "Large paddle vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "unknown",
+      "contacts": [],
+      "keying": null,
+      "mechanicalNotes": ["No electrical contacts."],
+      "electricalProfiles": ["ac-level-2"],
+      "matesWith": [],
+      "visuals": []
+    },
+    {
+      "id": "small-paddle",
+      "name": "Small paddle (SPI)",
+      "role": "vehicle_connector",
+      "contactGender": "unknown",
+      "contacts": [],
+      "keying": null,
+      "mechanicalNotes": [
+        "About 110 mm wide.",
+        "No electrical contacts: power is transferred by induction."
+      ],
+      "electricalProfiles": ["ac-level-2"],
+      "matesWith": [
+        {
+          "family": "sae-j1773",
+          "variant": "small-paddle-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "small-paddle-inlet",
+      "name": "Small paddle vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "unknown",
+      "contacts": [],
+      "keying": null,
+      "mechanicalNotes": ["No electrical contacts."],
+      "electricalProfiles": ["ac-level-2"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-level-2",
+      "name": "High-frequency AC, level 2",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": null,
+      "voltage": null,
+      "current": null,
+      "frequencyHz": null,
+      "maxPowerKw": {
+        "value": 6.6,
+        "sourceRefs": ["wikipedia-magne-charge", "tzev-magne-charge"]
+      },
+      "conditions": [
+        "The coupler works at 130 to 360 kHz, produced by the charger from the 60 Hz supply; frequencyHz only holds supply frequencies and is null.",
+        "A 50 kW version was demonstrated in 1998; it is not recorded as a rating."
+      ],
+      "contactFunctions": null,
+      "standardRef": "sae-j1773",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-magne-charge", "tzev-magne-charge"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [
+      {
+        "value": "5",
+        "match": "exact",
+        "variants": ["large-paddle", "large-paddle-inlet"]
+      },
+      {
+        "value": "6",
+        "match": "exact",
+        "variants": ["small-paddle", "small-paddle-inlet"]
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:magne_charge",
+        "match": "exact"
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [
+      {
+        "value": "Large Paddle Inductive",
+        "match": "exact",
+        "variants": ["large-paddle", "large-paddle-inlet"]
+      },
+      {
+        "value": "Small Paddle Inductive",
+        "match": "exact",
+        "variants": ["small-paddle", "small-paddle-inlet"]
+      }
+    ],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "4",
+        "match": "exact",
+        "variants": ["large-paddle", "large-paddle-inlet"],
+        "note": "Deprecated by HERE."
+      },
+      {
+        "value": "3",
+        "match": "exact",
+        "variants": ["small-paddle", "small-paddle-inlet"],
+        "note": "Deprecated by HERE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-magne-charge",
+      "title": "Magne Charge",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Magne_Charge",
+      "accessed": "2026-12-31",
+      "note": "Secondary source."
+    },
+    {
+      "id": "tzev-magne-charge",
+      "title": "Hughes / GM Magne Charge",
+      "publisher": "True Zero Emission Vehicles (tzev.com)",
+      "type": "other",
+      "url": "https://www.tzev.com/1994.'96.'98.'02_MC_LPI_SPI_.html",
+      "accessed": "2026-12-31",
+      "note": "Collector site: paddle sizes and charger power."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "contactGender is unknown because the coupler has no electrical contacts (empty contact list).",
+      "A small-paddle charger can charge a large-paddle vehicle according to one collector site, but no source says whether the paddle fits directly; the mating is not recorded.",
+      "OCPP wInductive describes a wireless connection and is not mapped.",
+      "A 25 kW large-paddle charger of 1993–1994 is reported by a single source and is not recorded.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

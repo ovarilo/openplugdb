@@ -1,0 +1,163 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "avcon",
+  "name": "Avcon (SAE J1772, 2001)",
+  "aliases": ["Avcon", "AVCON", "SAE J1772:2001"],
+  "category": "ev",
+  "subcategory": "ac-charging",
+  "description": "Conductive vehicle coupler of the first modern North American electric vehicles, such as the Ford Ranger EV and the Honda EV Plus. SAE J1772 used it from 1996 and dropped it for the round Type 1 connector in 2009.",
+  "status": "obsolete",
+  "regions": ["north_america"],
+  "countries": ["US"],
+  "standards": [
+    {
+      "id": "sae-j1772-2001",
+      "designation": "SAE J1772",
+      "edition": "2001-11",
+      "title": "SAE Electric Vehicle Conductive Charge Coupler",
+      "scope": "Edition with the Avcon coupler in its main body",
+      "url": "https://saemobilus.sae.org/content/J1772_200111"
+    }
+  ],
+  "relations": [
+    {
+      "type": "superseded_by",
+      "family": "iec-62196-type-1",
+      "note": "SAE J1772 replaced it in its 2009 revision."
+    }
+  ],
+  "variants": [
+    {
+      "id": "vehicle-inlet",
+      "name": "Avcon vehicle inlet",
+      "role": "vehicle_inlet",
+      "contactGender": "unknown",
+      "contacts": null,
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac"],
+      "matesWith": [
+        {
+          "family": "avcon",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "Avcon vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "unknown",
+      "contacts": null,
+      "keying": null,
+      "mechanicalNotes": [
+        "Six contacts in the 2001 edition of SAE J1772; the 1996 version had eleven, two of them for DC."
+      ],
+      "electricalProfiles": ["ac"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac",
+      "name": "AC",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": null,
+      "voltage": null,
+      "current": null,
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "Voltage and current are unknown. Wikipedia mentions about 6 kW from a 208–240 V, 40 A circuit, without a source."
+      ],
+      "contactFunctions": null,
+      "standardRef": "sae-j1772-2001",
+      "jurisdiction": null,
+      "sourceRefs": ["wikipedia-avcon"],
+      "confidence": "low"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [
+      {
+        "value": "7",
+        "match": "exact"
+      }
+    ],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [
+      {
+        "value": "AVCON Connector",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "14",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "14",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "25",
+        "match": "exact",
+        "note": "Deprecated by HERE."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-avcon",
+      "title": "Avcon",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Avcon",
+      "accessed": "2026-12-31",
+      "note": "Secondary source."
+    },
+    {
+      "id": "sae-j1772-200111",
+      "title": "J1772_200111, SAE Electric Vehicle Conductive Charge Coupler",
+      "publisher": "SAE International",
+      "type": "standard_abstract",
+      "url": "https://saemobilus.sae.org/content/J1772_200111",
+      "accessed": "2026-12-31",
+      "note": "Listing only: designation, date and title, seen in search results."
+    }
+  ],
+  "verification": {
+    "status": "incomplete",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "SAE J1772:2001 was not reviewed: ratings, contact names, genders and layout are unknown.",
+      "The 1996 version with DC contacts is not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

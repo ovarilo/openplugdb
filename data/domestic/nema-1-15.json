@@ -190,7 +190,7 @@
     "notes": [
       "Ratings and dimensions rely on secondary sources; ANSI/NEMA WD 6 was not reviewed.",
       "Frequency is not stated by the cited sources.",
-      "IEC type A also covers other national plugs (e.g. JIS C 8303 in Japan); they are not modelled here.",
+      "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
       "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
       "No front view is drawn: the receptacle exists in polarised and unpolarised forms and no reviewed source fixes one face layout to draw."
     ]

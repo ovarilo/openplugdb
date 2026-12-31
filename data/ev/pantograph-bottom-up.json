@@ -1,0 +1,319 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "pantograph-bottom-up",
+  "name": "Pantograph, bottom-up (SAE J3105-2)",
+  "aliases": ["Bus-up pantograph", "Panto up", "Vehicle-mounted pantograph", "SAE J3105/2"],
+  "category": "ev",
+  "subcategory": "automated-dc-charging",
+  "description": "Automated DC charging interface for buses and trucks: a pantograph on the vehicle roof rises to a fixed contact hood on the charging station.",
+  "status": "current",
+  "regions": ["europe", "north_america"],
+  "countries": [],
+  "standards": [
+    {
+      "id": "sae-j3105",
+      "designation": "SAE J3105",
+      "edition": "2020-01",
+      "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
+      "scope": "Supplement J3105/2, vehicle-mounted pantograph connection"
+    },
+    {
+      "id": "en-50696",
+      "designation": "EN 50696",
+      "edition": "2021",
+      "title": "Contact Interface for Automated Connection Device",
+      "scope": "Annex B: device on the vehicle roof, counterpart on the infrastructure"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "pantograph-top-down",
+      "note": "Moving part on the other side."
+    }
+  ],
+  "variants": [
+    {
+      "id": "vehicle-side",
+      "name": "Roof pantograph",
+      "role": "vehicle_inlet",
+      "contactGender": "unknown",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "sexless"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "sexless"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "sexless"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "sexless"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["Moving part, on the roof of the vehicle."],
+      "electricalProfiles": ["sae-level-1", "sae-level-2", "en-50696"],
+      "matesWith": [
+        {
+          "family": "pantograph-bottom-up",
+          "variant": "infrastructure-side"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "infrastructure-side",
+      "name": "Station contact hood",
+      "role": "vehicle_connector",
+      "contactGender": "unknown",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "sexless"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "sexless"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "sexless"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "sexless"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["Fixed contacts in a long hood above the vehicle."],
+      "electricalProfiles": ["sae-level-1", "sae-level-2", "en-50696"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "sae-level-1",
+      "name": "DC, SAE J3105 level 1",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "range",
+        "min": 250,
+        "max": 1000,
+        "reference": "dc"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 600
+      },
+      "maxPowerKw": {
+        "value": 350,
+        "sourceRefs": ["wikipedia-j3105"]
+      },
+      "conditions": [],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CP": "control_pilot"
+      },
+      "standardRef": "sae-j3105",
+      "jurisdiction": "SAE",
+      "sourceRefs": ["wikipedia-j3105"],
+      "confidence": "medium"
+    },
+    {
+      "id": "sae-level-2",
+      "name": "DC, SAE J3105 level 2",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "range",
+        "min": 250,
+        "max": 1000,
+        "reference": "dc"
+      },
+      "current": {
+        "qualifier": "max",
+        "value": 1200
+      },
+      "maxPowerKw": {
+        "value": 1200,
+        "sourceRefs": ["wikipedia-j3105"]
+      },
+      "conditions": [],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CP": "control_pilot"
+      },
+      "standardRef": "sae-j3105",
+      "jurisdiction": "SAE",
+      "sourceRefs": ["wikipedia-j3105"],
+      "confidence": "medium"
+    },
+    {
+      "id": "en-50696",
+      "name": "DC, EN 50696",
+      "currentType": "dc",
+      "supply": "dc",
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "max",
+        "value": 1500,
+        "reference": "dc"
+      },
+      "current": null,
+      "maxPowerKw": null,
+      "conditions": [
+        "EN 50696 leaves the continuous current to the vehicle and the application.",
+        "EN 50696 also describes three-contact systems without a control pilot; they are not modelled."
+      ],
+      "contactFunctions": {
+        "DC+": "dc_positive",
+        "DC-": "dc_negative",
+        "PE": "protective_earth",
+        "CP": "control_pilot"
+      },
+      "standardRef": "en-50696",
+      "jurisdiction": "EN",
+      "sourceRefs": ["en-50696-sample"],
+      "confidence": "high"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [
+      {
+        "value": "PANTOGRAPH_BOTTOM_UP",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "PANTOGRAPH_BOTTOM_UP",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [],
+    "openstreetmap": [
+      {
+        "value": "socket:j3105-2",
+        "match": "exact"
+      }
+    ],
+    "datex2-3": [
+      {
+        "value": "pantographBottomUp",
+        "match": "exact"
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "pantographBottomUp",
+        "match": "exact"
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "56",
+        "match": "narrower",
+        "note": "Labelled 500 V."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "44",
+        "match": "exact"
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Pan",
+        "match": "broader",
+        "variants": ["infrastructure-side"],
+        "note": "Any pantograph."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Pan",
+        "match": "broader",
+        "variants": ["infrastructure-side"],
+        "note": "Any pantograph."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "63",
+        "match": "exact"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "wikipedia-j3105",
+      "title": "SAE J3105",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/SAE_J3105",
+      "accessed": "2026-12-31",
+      "note": "Secondary source citing SAE J3105 for the ratings, contacts and variants."
+    },
+    {
+      "id": "en-50696-sample",
+      "title": "EN 50696:2021 sample: scope, ratings and annex list",
+      "publisher": "CENELEC (via SIST and iTeh Standards)",
+      "type": "standard",
+      "url": "https://cdn.standards.iteh.ai/samples/64494/c288bc4d8ade4c9cb7a77f051472c466/SIST-EN-50696-2021.pdf",
+      "accessed": "2026-12-31",
+      "note": "Contact layouts and dimensions are in the annex bodies, outside the sample."
+    },
+    {
+      "id": "schunk-sls102",
+      "title": "Roof-mounted pantograph SLS 102 and SLS 103",
+      "publisher": "Schunk Transit Systems",
+      "type": "manufacturer",
+      "url": "https://www.schunk-group.com/transit-systems/en/products/charging-devices-electric-vehicles/roof-mounted-pantograph-sls-102-and-sls-103~p6384",
+      "accessed": "2026-12-31",
+      "note": "Confirms the bus-up principle and EN 50696; 2- to 5-pole versions exist."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
+      "SAE J3105 and its supplements were not reviewed; the ratings come from Wikipedia.",
+      "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

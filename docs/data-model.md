@@ -55,7 +55,8 @@ A variant is one physical part. **Role and contact gender are independent**:
   contacts (male pins, female earth hole); a GB/T vehicle inlet would be an inlet with female contacts.
 - `contacts[]`: each contact has a stable position `id` (`L1`, `PE`, `DC+`…), a `label`, a `gender`
   (`male`, `female`, or `sexless` for surface contacts such as Schuko earthing clips) and an optional
-  `form`. `null` when the contact set is not documented.
+  `form`. `null` when the contact set is not documented, an empty list for an inductive part, which
+  has no contacts.
 - `matesWith[]`: counterparts this part physically mates with. Each relation is stored **once**, in
   one direction; the reverse is derived (`matedBy` in the JSON export). Relations can cross families
   (CCS2 inlet ↔ Type 2 vehicle connector). Mating is physical only: it says nothing about electrical

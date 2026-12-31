@@ -1,0 +1,206 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iec-60320-c7-c8",
+  "name": "IEC 60320 C7/C8",
+  "aliases": ["C7", "C8", "Figure-8 connector"],
+  "category": "appliance",
+  "subcategory": "appliance-coupler",
+  "description": "Small unearthed appliance coupler rated 2.5 A for class II equipment such as audio, video and small power supplies.",
+  "status": "current",
+  "regions": ["worldwide"],
+  "countries": [],
+  "standards": [
+    {
+      "id": "iec-60320-1",
+      "designation": "IEC 60320-1",
+      "edition": "4.0 (2021)",
+      "title": "Appliance couplers for household and similar general purposes – Part 1: General requirements",
+      "scope": "General requirements, ratings up to 250 V and 16 A"
+    },
+    {
+      "id": "iec-60320-3",
+      "designation": "IEC 60320-3",
+      "edition": "2014 + AMD1:2018",
+      "title": "Appliance couplers for household and similar general purposes – Part 3: Standard sheets and gauges",
+      "scope": "Standard sheets C7 and C8; edition as referenced by IEC 60320-1:2021"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "iec-60320-c13-c14",
+      "note": "Another coupler of the same standard."
+    }
+  ],
+  "variants": [
+    {
+      "id": "c7-connector",
+      "name": "C7 connector",
+      "role": "cable_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "L/N",
+          "gender": "female"
+        },
+        {
+          "id": "P2",
+          "label": "L/N",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["iec", "ul-csa"],
+      "matesWith": [
+        {
+          "family": "iec-60320-c7-c8",
+          "variant": "c8-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "c8-inlet",
+      "name": "C8 appliance inlet",
+      "role": "appliance_inlet",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "P1",
+          "label": "L/N",
+          "gender": "male"
+        },
+        {
+          "id": "P2",
+          "label": "L/N",
+          "gender": "male"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["iec", "ul-csa"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "iec",
+      "name": "AC, IEC rating",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": false,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 2.5
+      },
+      "frequencyHz": [50],
+      "maxPowerKw": null,
+      "conditions": ["Maximum pin temperature 70 °C."],
+      "contactFunctions": {
+        "P1": "line_or_neutral",
+        "P2": "line_or_neutral"
+      },
+      "standardRef": "iec-60320-1",
+      "jurisdiction": "IEC",
+      "sourceRefs": ["schurter-2578", "wikipedia-iec-60320"],
+      "confidence": "high"
+    },
+    {
+      "id": "ul-csa",
+      "name": "AC, UL/CSA rating",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": null,
+      "protectiveEarth": false,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 125,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 7
+      },
+      "frequencyHz": [60],
+      "maxPowerKw": null,
+      "conditions": ["North American rating given by one manufacturer datasheet."],
+      "contactFunctions": {
+        "P1": "line_or_neutral",
+        "P2": "line_or_neutral"
+      },
+      "standardRef": null,
+      "jurisdiction": "UL/CSA",
+      "sourceRefs": ["schurter-2578"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [],
+    "ocpp-2.1": [],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "schurter-2578",
+      "title": "2578 C8 appliance inlet datasheet",
+      "publisher": "Schurter",
+      "type": "manufacturer",
+      "url": "https://www.schurter.com/datasheet/2578",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "iec-60320-1-2021-preview",
+      "title": "IEC 60320-1:2021 (edition 4.0) preview: scope and normative references",
+      "publisher": "IEC (via VDE Verlag)",
+      "type": "standard",
+      "url": "https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec60320-1%7Bed4.0.CMV%7Den.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-iec-60320",
+      "title": "IEC 60320",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/IEC_60320",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for genders, polarisation and uses."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The IEC 60320-3 standard sheets were not reviewed.",
+      "No source assigns line and neutral on the mating face, so the poles are labelled L/N.",
+      "The datasheet also gives a UL/CSA rating of 2.5 A at 250 V; the 7 A, 125 V one is recorded.",
+      "Polarised versions of C7 exist and are not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

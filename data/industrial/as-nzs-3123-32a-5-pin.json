@@ -1,0 +1,213 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "as-nzs-3123-32a-5-pin",
+  "name": "AS/NZS 3123 32 A 5-pin (three-phase)",
+  "aliases": ["Clipsal 56 Series 5-pin 32 A", "Australian three-phase 5-pin plug"],
+  "category": "industrial",
+  "subcategory": "round-pin",
+  "description": "Australian and New Zealand industrial plug and socket-outlet with five round pins: three phases, neutral and earth. The standard has several current sizes and pin counts; this family is the 32 A 5-pin one.",
+  "status": "current",
+  "regions": ["oceania"],
+  "countries": ["AU", "NZ"],
+  "standards": [
+    {
+      "id": "as-nzs-3123",
+      "designation": "AS/NZS 3123",
+      "edition": "2005 (R2016), amendment 1 (2020)",
+      "title": "Approval and test specification – Plugs, socket-outlets and couplers for general industrial application",
+      "scope": "General requirements up to 660 V, 50 Hz and 315 A"
+    }
+  ],
+  "relations": [],
+  "variants": [
+    {
+      "id": "plug",
+      "name": "32 A 5-pin plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": ["Five round pins."],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [
+        {
+          "family": "as-nzs-3123-32a-5-pin",
+          "variant": "socket-outlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "socket-outlet",
+      "name": "32 A 5-pin socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-3ph",
+      "name": "AC three-phase",
+      "currentType": "ac",
+      "supply": "three_phase",
+      "phases": 3,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": null,
+      "current": {
+        "qualifier": "rated",
+        "value": 32
+      },
+      "frequencyHz": [50],
+      "maxPowerKw": null,
+      "conditions": [
+        "The rated voltage of the configuration was not found. Example: the Clipsal 56P532 plug is rated 500 V AC."
+      ],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "L3": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "as-nzs-3123",
+      "jurisdiction": null,
+      "sourceRefs": ["clipsal-56p532", "as-nzs-3123-abstract"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [
+      {
+        "value": "1041",
+        "match": "broader",
+        "note": "AS/NZS 3123 5-pin, any current rating."
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:as3123_5pin",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any current rating."
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "clipsal-56p532",
+      "title": "56P532 straight plug 32 A 500 V 5 round pins datasheet",
+      "publisher": "Clipsal (Schneider Electric)",
+      "type": "manufacturer",
+      "url": "https://assets.cef.co.uk/downloads/pdg/clipsal_56p532-eo_datasheet/clipsal_56p532-eo_datasheet.pdf",
+      "accessed": "2026-12-31",
+      "note": "Cites AS/NZS 3123."
+    },
+    {
+      "id": "as-nzs-3123-abstract",
+      "title": "AS/NZS 3123:2005 (R2016)",
+      "publisher": "Standards Australia (via ANSI Webstore)",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/standards/sai/nzs31232005r2016",
+      "accessed": "2026-12-31"
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "The standard was not reviewed: pin positions, keying and compatibility between current sizes are unknown.",
+      "The other sizes (10, 20, 40, 50 A) and the 3- and 4-pin versions are not modelled.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}

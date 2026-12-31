@@ -1,0 +1,232 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "nema-6-30",
+  "name": "NEMA 6-30",
+  "aliases": ["6-30P", "6-30R"],
+  "category": "domestic",
+  "subcategory": "power-outlet",
+  "description": "North American 2-pole, 3-wire grounding plug and receptacle rated 30 A, 250 V, without neutral.",
+  "status": "current",
+  "regions": ["north_america"],
+  "countries": ["US", "CA", "MX"],
+  "standards": [
+    {
+      "id": "nema-wd-6",
+      "designation": "ANSI/NEMA WD 6",
+      "edition": "2021",
+      "title": "Wiring Devices – Dimensional Specifications",
+      "scope": "Configuration 6-30"
+    }
+  ],
+  "relations": [],
+  "variants": [
+    {
+      "id": "6-30p-plug",
+      "name": "NEMA 6-30P plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Hot 1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "Hot 2",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-split-phase"],
+      "matesWith": [
+        {
+          "family": "nema-6-30",
+          "variant": "6-30r-receptacle"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "6-30r-receptacle",
+      "name": "NEMA 6-30R receptacle",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "Hot 1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "Hot 2",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": null,
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-split-phase"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-split-phase",
+      "name": "AC split-phase",
+      "currentType": "ac",
+      "supply": "split_phase",
+      "phases": 1,
+      "neutral": false,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 250,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 30
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": ["Also used on two phases of a 208 V three-phase supply."],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "PE": "protective_earth"
+      },
+      "standardRef": "nema-wd-6",
+      "jurisdiction": "NEMA",
+      "sourceRefs": ["hubbell-hbl9330", "wikipedia-nema"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [
+      {
+        "value": "NEMA_6_30",
+        "match": "exact"
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "NEMA_6_30",
+        "match": "exact"
+      }
+    ],
+    "openchargemap": [],
+    "openstreetmap": [],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "44",
+        "match": "narrower",
+        "variants": ["6-30r-receptacle"],
+        "note": "Split-phase supply only."
+      },
+      {
+        "value": "45",
+        "match": "narrower",
+        "variants": ["6-30r-receptacle"],
+        "note": "Two-phase supply only."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "38",
+        "match": "exact",
+        "variants": ["6-30r-receptacle"]
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["6-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["6-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["6-30r-receptacle"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [],
+    "here": [
+      {
+        "value": "59",
+        "match": "exact",
+        "variants": ["6-30r-receptacle"]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "hubbell-hbl9330",
+      "title": "HBL9330 receptacle 30 A 250 V 6-30R specification",
+      "publisher": "Hubbell Wiring Device-Kellems",
+      "type": "manufacturer",
+      "url": "https://hubbellcdn.com/specsheet/WDK_CA-HBL9330-SPEC-EN.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-nema",
+      "title": "NEMA connector",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/NEMA_connector",
+      "accessed": "2026-12-31",
+      "note": "Secondary source."
+    },
+    {
+      "id": "hubbell-nema-chart",
+      "title": "NEMA configuration charts",
+      "publisher": "Hubbell Wiring Device-Kellems",
+      "type": "manufacturer",
+      "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
+      "accessed": "2026-12-31",
+      "note": "Used to confirm the number of poles and wires and the ratings."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
+      "Frequency is not stated by the cited sources.",
+      "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
+    ]
+  }
+}

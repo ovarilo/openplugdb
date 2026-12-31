@@ -1,0 +1,408 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "iec-60309-63a-3p-n-e-6h",
+  "name": "IEC 60309 63 A 3P+N+E 6h (red)",
+  "aliases": ["CEE red 63 A", "CEE 63 A 400 V 5-pin"],
+  "category": "industrial",
+  "subcategory": "pin-and-sleeve",
+  "description": "Industrial pin-and-sleeve accessory with three phases, neutral and earth, 63 A, colour-coded red for 346–415 V. The earth contact sits at the 6 h position of the clock system.",
+  "status": "current",
+  "regions": ["worldwide"],
+  "countries": [],
+  "standards": [
+    {
+      "id": "iec-60309-2",
+      "designation": "IEC 60309-2",
+      "edition": "5.0 (2021)",
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+      "scope": "Standard sheets for the 63 A 3P+N+E configurations"
+    },
+    {
+      "id": "iec-60309-1",
+      "designation": "IEC 60309-1",
+      "edition": null,
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 1: General requirements",
+      "scope": "General requirements (datasheets cite EN IEC 60309-1:2022)"
+    }
+  ],
+  "relations": [
+    {
+      "type": "related",
+      "family": "iec-60309-32a-3p-n-e-6h",
+      "note": "Same poles, voltage and earth position; different size and current rating."
+    }
+  ],
+  "variants": [
+    {
+      "id": "plug",
+      "name": "Plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Earth pin at 6 h, aligned with the major keyway; earth pin larger than the other pins.",
+      "mechanicalNotes": [
+        "Line and neutral pins 8 mm in diameter, earth pin 10 mm.",
+        "A pilot contact in the centre, shorter than the others, is optional."
+      ],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [
+        {
+          "family": "iec-60309-63a-3p-n-e-6h",
+          "variant": "socket-outlet"
+        },
+        {
+          "family": "iec-60309-63a-3p-n-e-6h",
+          "variant": "connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "socket-outlet",
+      "name": "Socket-outlet",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": "Earth contact at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": ["A pilot contact in the centre, shorter than the others, is optional."],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [],
+      "visuals": []
+    },
+    {
+      "id": "connector",
+      "name": "Connector",
+      "role": "cable_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "female"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        }
+      ],
+      "keying": "Earth contact at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": [
+        "Portable socket on a flexible cable.",
+        "A pilot contact in the centre, shorter than the others, is optional."
+      ],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [
+        {
+          "family": "iec-60309-63a-3p-n-e-6h",
+          "variant": "appliance-inlet"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "appliance-inlet",
+      "name": "Appliance inlet",
+      "role": "appliance_inlet",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "male"
+        },
+        {
+          "id": "L2",
+          "label": "L2",
+          "gender": "male"
+        },
+        {
+          "id": "L3",
+          "label": "L3",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Earth pin at 6 h, aligned with the major keyway.",
+      "mechanicalNotes": ["A pilot contact in the centre, shorter than the others, is optional."],
+      "electricalProfiles": ["ac-3ph"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-3ph",
+      "name": "AC three-phase",
+      "currentType": "ac",
+      "supply": "three_phase",
+      "phases": 3,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "range",
+        "min": 346,
+        "max": 415,
+        "reference": "line_to_line"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 63
+      },
+      "frequencyHz": [50, 60],
+      "maxPowerKw": null,
+      "conditions": [],
+      "contactFunctions": {
+        "L1": "line",
+        "L2": "line",
+        "L3": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "iec-60309-2",
+      "jurisdiction": null,
+      "sourceRefs": ["scame-218-6337", "scame-318-6347"],
+      "confidence": "high"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [
+      {
+        "value": "IEC_60309_2_three_64",
+        "match": "exact",
+        "note": "OCPI and other lists name the 63 A size 64."
+      }
+    ],
+    "ocpi-2.2.1": [
+      {
+        "value": "IEC_60309_2_three_64",
+        "match": "exact",
+        "note": "OCPI and other lists name the 63 A size 64."
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "IEC_60309_2_three_64",
+        "match": "exact",
+        "note": "OCPI and other lists name the 63 A size 64."
+      }
+    ],
+    "openchargemap": [
+      {
+        "value": "35",
+        "match": "broader",
+        "note": "IEC 60309 5-pin, any current rating."
+      },
+      {
+        "value": "17",
+        "match": "broader",
+        "note": "Near-duplicate entry in Open Charge Map; 35 is the one used by its OCPI importer."
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:cee_red_63a",
+        "match": "exact",
+        "variants": ["socket-outlet"]
+      }
+    ],
+    "datex2-3": [
+      {
+        "value": "iec60309x2three64",
+        "match": "exact",
+        "note": "DATEX II names the 63 A size 64."
+      },
+      {
+        "value": "cee5",
+        "match": "broader",
+        "note": "CEE 5-pin, 400 V, 16 to 63 A."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "iec60309x2three64",
+        "match": "exact",
+        "note": "DATEX II names the 63 A size 64."
+      },
+      {
+        "value": "cee5",
+        "match": "broader",
+        "note": "CEE 5-pin, 400 V, 16 to 63 A."
+      }
+    ],
+    "oicp-2.3": [
+      {
+        "value": "IEC 60309 Three Phase",
+        "match": "broader",
+        "note": "Any current rating."
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "36",
+        "match": "exact"
+      },
+      {
+        "value": "6",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any red IEC 60309 socket."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "30",
+        "match": "exact"
+      },
+      {
+        "value": "6",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any red IEC 60309 socket."
+      }
+    ],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other3Ph",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Catch-all for three-phase sockets that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [],
+    "tomtom": [
+      {
+        "value": "IEC60309AC3PhaseRed",
+        "match": "broader",
+        "note": "Any current rating."
+      }
+    ],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "scame-218-6337",
+      "title": "OPTIMA plug 63 A 3P+N+E 6h (218.6337) datasheet",
+      "publisher": "Scame",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/ad88/A700000015998356.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "scame-318-6347",
+      "title": "OPTIMA connector 63 A 3P+N+E 6h (318.6347) datasheet",
+      "publisher": "Scame",
+      "type": "manufacturer",
+      "url": "https://docs.rs-online.com/05d8/A700000015998472.pdf",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-iec-60309",
+      "title": "IEC 60309",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/IEC_60309",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the colour code, the clock system and the pin diameters."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "OCPI, DATEX II and eMIP call this size 64 A; no 64 A size was found in the reviewed sources, so their values are mapped to 63 A.",
+      "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+      "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
+      "The EVicons icon is not attached: it does not show the optional pilot contact."
+    ]
+  }
+}

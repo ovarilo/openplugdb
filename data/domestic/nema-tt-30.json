@@ -1,0 +1,200 @@
+{
+  "$schema": "../../schemas/connector-family.schema.json",
+  "id": "nema-tt-30",
+  "name": "NEMA TT-30",
+  "aliases": ["TT-30P", "TT-30R", "Travel trailer plug", "RV 30 A plug"],
+  "category": "domestic",
+  "subcategory": "power-outlet",
+  "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 125 V.",
+  "status": "current",
+  "regions": ["north_america"],
+  "countries": ["US", "CA"],
+  "standards": [
+    {
+      "id": "nema-wd-6",
+      "designation": "ANSI/NEMA WD 6",
+      "edition": "2021",
+      "title": "Wiring Devices – Dimensional Specifications",
+      "scope": "Configuration TT-30"
+    }
+  ],
+  "relations": [],
+  "variants": [
+    {
+      "id": "tt-30p-plug",
+      "name": "NEMA TT-30P plug",
+      "role": "plug",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "Hot",
+          "gender": "male"
+        },
+        {
+          "id": "N",
+          "label": "Neutral",
+          "gender": "male"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "male",
+          "form": "earth_pin"
+        }
+      ],
+      "keying": "Hot and neutral blades at 45° from the vertical and 90° from each other; round ground pin.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [
+        {
+          "family": "nema-tt-30",
+          "variant": "tt-30r-receptacle"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "tt-30r-receptacle",
+      "name": "NEMA TT-30R receptacle",
+      "role": "socket_outlet",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "L",
+          "label": "Hot",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "Neutral",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "female",
+          "form": "earth_hole"
+        }
+      ],
+      "keying": "Hot and neutral slots at 45° from the vertical and 90° from each other; round ground hole.",
+      "mechanicalNotes": [],
+      "electricalProfiles": ["ac-1ph"],
+      "matesWith": [],
+      "visuals": []
+    }
+  ],
+  "electricalProfiles": [
+    {
+      "id": "ac-1ph",
+      "name": "AC single-phase",
+      "currentType": "ac",
+      "supply": "single_phase",
+      "phases": 1,
+      "neutral": true,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 125,
+        "reference": "line_to_neutral"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 30
+      },
+      "frequencyHz": null,
+      "maxPowerKw": null,
+      "conditions": [],
+      "contactFunctions": {
+        "L": "line",
+        "N": "neutral",
+        "PE": "protective_earth"
+      },
+      "standardRef": "nema-wd-6",
+      "jurisdiction": "NEMA",
+      "sourceRefs": ["leviton-7313", "wikipedia-nema"],
+      "confidence": "medium"
+    }
+  ],
+  "mappings": {
+    "ocpi-2.1.1": [],
+    "ocpi-2.2.1": [],
+    "ocpi-2.3.0": [],
+    "openchargemap": [
+      {
+        "value": "1042",
+        "match": "exact",
+        "variants": ["tt-30r-receptacle"]
+      }
+    ],
+    "openstreetmap": [
+      {
+        "value": "socket:nema_TT_30",
+        "match": "exact",
+        "variants": ["tt-30r-receptacle"]
+      }
+    ],
+    "datex2-3": [],
+    "datex2-afir-3.7": [],
+    "oicp-2.3": [],
+    "emip-0.7.4": [],
+    "emip-0.7.4-footprint": [],
+    "ocpp-2.0.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["tt-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "ocpp-2.1": [
+      {
+        "value": "Other1PhOver16A",
+        "match": "broader",
+        "variants": ["tt-30r-receptacle"],
+        "note": "Catch-all for single-phase sockets over 16 A that have no value of their own."
+      }
+    ],
+    "irve-2.3.0": [],
+    "afdc": [],
+    "nobil": [],
+    "google-places": [
+      {
+        "value": "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET",
+        "match": "broader",
+        "variants": ["tt-30r-receptacle"],
+        "note": "Any wall outlet, whatever its type."
+      }
+    ],
+    "tomtom": [],
+    "here": []
+  },
+  "sources": [
+    {
+      "id": "leviton-7313",
+      "title": "7313 receptacle 30 A 125 V TT-30R",
+      "publisher": "Leviton",
+      "type": "manufacturer",
+      "url": "https://leviton.com/products/7313-S00",
+      "accessed": "2026-12-31"
+    },
+    {
+      "id": "wikipedia-nema",
+      "title": "NEMA connector",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/NEMA_connector",
+      "accessed": "2026-12-31",
+      "note": "Secondary source."
+    }
+  ],
+  "verification": {
+    "status": "partial",
+    "lastVerified": "2026-12-31",
+    "notes": [
+      "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
+      "Frequency is not stated by the cited sources.",
+      "No face is drawn: no reviewed source shows this mating face in enough detail."
+    ]
+  }
+}
