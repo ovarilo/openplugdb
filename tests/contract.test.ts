@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vite-plus/test';
 import { readdirSync, readFileSync } from 'node:fs';
 import { ocpiToOcpp, type OcpiConnector } from '../examples/ocpi-to-ocpp.ts';
+import { ocppToOcpi, type OcppConnector } from '../examples/ocpp-to-ocpi.ts';
 import { connectorsSchema } from '../src/lib/export-schema.ts';
 import { loadDataset } from '../src/lib/dataset.ts';
 import { buildExports, buildExportSchemas } from '../src/lib/exports-files.ts';
@@ -306,25 +307,219 @@ describe('OCPI to OCPP, with the published files only', () => {
     expect(() => ocpiToOcpp(mappings, other, chademo)).toThrow(/different revisions/);
   });
 
-  it('identifies the same families as the reference rules', () => {
-    const ocpi = (mappings.systems as IndexedSystem[]).find((s) => s.system === 'ocpi-2.3.0')!;
-    for (const { value } of ocpi.values) {
-      for (const country of ['FR', 'JP', 'CN', 'AR']) {
-        const reading = readValue(ocpi, value, { country });
-        for (const format of ['SOCKET', 'CABLE'] as const) {
-          const result = convert(value, format, country);
-          if (result.status !== 'not_identified')
-            expect(reading).toMatchObject({ status: 'identified', family: result.family });
-        }
-      }
-    }
-  });
-
   it('cannot go back to one OCPI value from an ambiguous OCPP one', () => {
     const ocpp = (mappings.systems as IndexedSystem[]).find((s) => s.system === 'ocpp-2.1')!;
     const reading = readValue(ocpp, 'sCEE-7-7');
     expect(reading.status).toBe('candidates');
     expect(reading.candidates.map((c) => c.family)).toEqual(['cee-7-schuko', 'cee-7-type-e']);
     expect(readValue(ocpp, 'cTesla').status).toBe('unmapped');
+  });
+});
+
+describe('OCPP to OCPI, with the published files only', () => {
+  const convert = (
+    connectorType: string,
+    options: Partial<OcppConnector> = {},
+    files = { mappings, connectors },
+  ) =>
+    ocppToOcpi(files.mappings, files.connectors, {
+      ocppVersion: '2.1',
+      ocpiVersion: '2.3.0',
+      connectorType,
+      ...options,
+    });
+  const versions = (['2.0.1', '2.1'] as const).flatMap((ocppVersion) =>
+    (['2.2.1', '2.3.0'] as const).map((ocpiVersion) => ({ ocppVersion, ocpiVersion })),
+  );
+
+  describe.each(versions)('OCPP $ocppVersion to OCPI $ocpiVersion', (version) => {
+    it.each([
+      ['cType2', 'IEC_62196_T2', 'CABLE'],
+      ['sType2', 'IEC_62196_T2', 'SOCKET'],
+      ['cCCS2', 'IEC_62196_T2_COMBO', 'CABLE'],
+      ['cCCS1', 'IEC_62196_T1_COMBO', 'CABLE'],
+      ['s309-3P-32A', 'IEC_60309_2_three_32', 'SOCKET'],
+    ])('%s is %s, %s', (type, standard, format) => {
+      expect(convert(type, version)).toMatchObject({ status: 'converted', standard, format });
+    });
+
+    it('offers types E and F for sCEE-7-7 without choosing', () => {
+      expect(convert('sCEE-7-7', version)).toEqual({
+        status: 'unresolved',
+        possible: [
+          {
+            family: 'cee-7-schuko',
+            variant: 'cee-7-3-socket',
+            format: 'SOCKET',
+            standard: 'DOMESTIC_F',
+          },
+          {
+            family: 'cee-7-type-e',
+            variant: 'cee-7-5-socket',
+            format: 'SOCKET',
+            standard: 'DOMESTIC_E',
+          },
+        ],
+      });
+    });
+
+    it('leaves cTesla, sentinels, catch-alls and unknown values without a type', () => {
+      expect(convert('cTesla', version)).toEqual({ status: 'unmapped', reason: 'ambiguous' });
+      expect(convert('Undetermined', version)).toEqual({ status: 'unmapped', reason: 'sentinel' });
+      expect(convert('cNew', version)).toEqual({ status: 'unmapped', reason: 'unknown_value' });
+      expect(convert('Other1PhMax16A', version).status).toBe('unresolved');
+      expect(convert('Pan', version).status).toBe('unresolved');
+    });
+  });
+
+  it('publishes NACS and MCS only in the OCPI version that has them', () => {
+    expect(convert('cNACS')).toMatchObject({ standard: 'SAE_J3400', format: 'CABLE' });
+    expect(convert('cMCS')).toMatchObject({ standard: 'MCS', format: 'CABLE' });
+    expect(convert('cNACS', { ocpiVersion: '2.2.1' })).toMatchObject({
+      status: 'no_exact_standard',
+      family: 'sae-j3400-nacs',
+      approximate: [{ value: 'TESLA_S', outbound: 'conditional' }],
+    });
+    expect(convert('cMCS', { ocpiVersion: '2.2.1' })).toEqual({
+      status: 'no_exact_standard',
+      family: 'mcs',
+      approximate: [],
+    });
+    // In the OCPP 2.1 list only.
+    expect(convert('cNACS', { ocppVersion: '2.0.1' })).toEqual({
+      status: 'unmapped',
+      reason: 'unknown_value',
+    });
+  });
+
+  it('uses what was verified on the station', () => {
+    expect(convert('sCEE-7-7', { verified: { family: 'cee-7-type-e' } })).toMatchObject({
+      status: 'converted',
+      standard: 'DOMESTIC_E',
+    });
+    // The three type L sockets have the same OCPI type.
+    expect(convert('Other1PhMax16A', { verified: { family: 'cei-23-50' } })).toMatchObject({
+      status: 'converted',
+      standard: 'DOMESTIC_L',
+      variants: ['10a-socket', '16a-socket', 'bipasso-socket'],
+    });
+    // The Swiss ones do not: T23 only fits type J approximately.
+    const swiss = (variant?: string) =>
+      convert('Other1PhMax16A', {
+        verified: { family: 'sn-441011', ...(variant ? { variant } : {}) },
+      });
+    expect(swiss().status).toBe('unresolved');
+    expect(swiss('t13-socket')).toMatchObject({ status: 'converted', standard: 'DOMESTIC_J' });
+    expect(swiss('t23-socket')).toMatchObject({
+      status: 'no_exact_standard',
+      approximate: [{ value: 'DOMESTIC_J', outbound: 'conditional' }],
+    });
+    expect(() => convert('sCEE-7-7', { verified: { family: 'bs-1363' } })).toThrow(/cannot be/);
+  });
+
+  it('never writes a deprecated OCPI value', () => {
+    const later = structuredClone(mappings);
+    const ocpi = (later.systems as IndexedSystem[]).find((s) => s.system === 'ocpi-2.3.0')!;
+    for (const c of ocpi.values.find((v) => v.value === 'CHADEMO')!.candidates)
+      c.outbound = 'never';
+    expect(convert('cG105', {}, { mappings: later, connectors })).toEqual({
+      status: 'no_exact_standard',
+      family: 'chademo',
+      approximate: [],
+    });
+  });
+
+  it('needs no rating and returns none', () => {
+    const unrated = structuredClone(connectors);
+    for (const f of unrated.families) f.electricalProfiles = [];
+    const result = convert('cType2', {}, { mappings, connectors: unrated });
+    expect(result).toEqual(convert('cType2'));
+    expect(Object.keys(result).sort()).toEqual([
+      'family',
+      'format',
+      'standard',
+      'status',
+      'variants',
+    ]);
+  });
+
+  it('refuses unknown major versions and files that do not go together', () => {
+    const v2 = { schemaVersion: '2.0.0' };
+    const run = (m: object, c: object) => () =>
+      convert(
+        'cType2',
+        {},
+        { mappings: { ...mappings, ...m }, connectors: { ...connectors, ...c } },
+      );
+    expect(run(v2, {})).toThrow(/mappings.*2\.0/);
+    expect(run({}, v2)).toThrow(/connectors.*2\.0/);
+    expect(run({}, { datasetRevision: '0'.repeat(64) })).toThrow(/different revisions/);
+  });
+});
+
+describe('the reference reader and both examples', () => {
+  const system = (name: string) =>
+    (mappings.systems as IndexedSystem[]).find((s) => s.system === name)!;
+  const roleOf = (family: string, role: string): string[] =>
+    connectors.families
+      .find((f: { id: string }) => f.id === family)
+      .variants.filter((v: { role: string }) => v.role === role)
+      .map((v: { id: string }) => v.id);
+  const countries = ['FR', 'JP', 'CN', 'AR', 'CH', 'US'];
+
+  /** Parts of one role that the reference reader leaves possible, or null without an identity. */
+  const expectedParts = (from: string, value: string, country: string, role: string) => {
+    const reading = readValue(system(from), value, { country });
+    if (reading.status !== 'identified') return null;
+    const { family, variants } = reading;
+    const parts = roleOf(family, role).filter((id) => !variants || variants.includes(id));
+    return parts.length > 0 ? { family, parts } : null;
+  };
+
+  it('agree on the parts of every OCPI value', () => {
+    for (const { value } of system('ocpi-2.3.0').values) {
+      for (const country of countries) {
+        for (const [format, role] of [
+          ['SOCKET', 'socket_outlet'],
+          ['CABLE', 'vehicle_connector'],
+        ] as const) {
+          const r = ocpiToOcpp(mappings, connectors, { standard: value, format, country });
+          const parts =
+            r.status === 'not_identified'
+              ? null
+              : {
+                  family: r.family,
+                  parts: (r.status === 'converted' ? [r.variant] : r.variants).map((v) => v.id),
+                };
+          expect(parts, `${value} ${format} ${country}`).toEqual(
+            expectedParts('ocpi-2.3.0', value, country, role),
+          );
+        }
+      }
+    }
+  });
+
+  it.each(['2.0.1', '2.1'] as const)('agree on every OCPP %s value', (ocppVersion) => {
+    let converted = 0;
+    for (const { value } of system(`ocpp-${ocppVersion}`).values) {
+      for (const country of countries) {
+        const r = ocppToOcpi(mappings, connectors, {
+          ocppVersion,
+          ocpiVersion: '2.3.0',
+          connectorType: value,
+          country,
+        });
+        if (r.status !== 'converted') continue;
+        converted++;
+        const role = r.format === 'SOCKET' ? 'socket_outlet' : 'vehicle_connector';
+        expect({ family: r.family, parts: r.variants }).toEqual(
+          expectedParts(`ocpp-${ocppVersion}`, value, country, role),
+        );
+        // Reading the OCPI type back never leads to another family.
+        const back = readValue(system('ocpi-2.3.0'), r.standard, { country });
+        expect(back).toMatchObject({ status: 'identified', family: r.family });
+      }
+    }
+    expect(converted).toBeGreaterThan(0);
   });
 });

@@ -136,6 +136,33 @@ without candidates has `unmapped`, which says why. The order of the candidates m
    is unknown, treat it as `conditional`. Read the `note` before using a `conditional` one.
 5. Take the ratings from `electricalProfiles` of the variant, never from the name of an external value.
 
+Two examples apply these steps with the two files only. Copy them: they import nothing from OpenPlugDB.
+
+#### From OCPP to OCPI
+
+[`examples/ocpp-to-ocpi.ts`](../examples/ocpp-to-ocpi.ts) is the usual direction for a CPO: a station reports its
+connector type over OCPP 2.0.1 or 2.1, and the CPO publishes it in OCPI 2.2.1 or 2.3.0.
+
+| OCPP type        | OCPI 2.3.0                               | OCPI 2.2.1                                       |
+| ---------------- | ---------------------------------------- | ------------------------------------------------ |
+| `cType2`         | `IEC_62196_T2`, `CABLE`                  | same                                             |
+| `sType2`         | `IEC_62196_T2`, `SOCKET`                 | same                                             |
+| `cCCS2`          | `IEC_62196_T2_COMBO`, `CABLE`            | same                                             |
+| `cNACS`          | `SAE_J3400`, `CABLE`                     | no exact standard: `TESLA_S` is only approximate |
+| `cMCS`           | `MCS`, `CABLE`                           | no exact standard                                |
+| `sCEE-7-7`       | unresolved: `DOMESTIC_E` or `DOMESTIC_F` | same                                             |
+| `Other1PhMax16A` | unresolved: many sockets                 | same                                             |
+| `cTesla`         | unmapped: does not say which connector   | same                                             |
+
+Only a `converted` result can be published. For an unresolved one, check the station and pass the family, and the
+variant if needed, as `verified`.
+
+**This is not a whole OCPI Connector.** `standard` and `format` follow from the connector type. `power_type`,
+`max_voltage`, `max_amperage` and `max_electric_power` do not: they describe the installed EVSE and come from its
+configuration. The ratings of OpenPlugDB are the limits of the interface, not the capability of a station.
+
+#### From OCPI to OCPP
+
 [`examples/ocpi-to-ocpp.ts`](../examples/ocpi-to-ocpp.ts) does this from OCPI 2.3.0 to OCPP 2.1, with the two files only:
 
 | OCPI connector                             | Family                         | OCPP                                                        |

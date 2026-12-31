@@ -124,12 +124,28 @@ export type Reading =
   | { status: 'unknown_value'; candidates: [] }
   /** Zero candidates. `reason` is absent only when the place rules out every candidate. */
   | { status: 'unmapped'; reason?: VocabularyValue['unmapped']; candidates: [] }
-  /** One family, and its variants when the value is more precise than the family. */
-  | { status: 'identified'; family: string; variants?: string[]; candidates: Candidate[] }
+  /**
+   * One family. `variants` are all the parts that the value can mean, approximate matches included,
+   * and `exactVariants` only those it is defined as: a part outside them stays possible. Each is
+   * absent when it covers the whole family.
+   */
+  | {
+      status: 'identified';
+      family: string;
+      variants?: string[];
+      exactVariants?: string[];
+      candidates: Candidate[];
+    }
   /** All the candidates together. */
   | { status: 'composite'; candidates: Candidate[] }
   /** One or several possible families: the caller decides, or keeps the value as is. */
   | { status: 'candidates'; candidates: Candidate[] };
+
+/** Variants named by the entries; undefined as soon as one of them is for the whole family. */
+const variantsOf = (entries: Candidate[]): string[] | undefined =>
+  entries.some((c) => !c.variants)
+    ? undefined
+    : [...new Set(entries.flatMap((c) => c.variants ?? []))];
 
 /** Reads an external value. Never picks a family among several, nor from an approximate match. */
 export function readValue(system: IndexedSystem, value: string, place: Place = {}): Reading {
@@ -147,9 +163,15 @@ export function readValue(system: IndexedSystem, value: string, place: Place = {
   const family = own[0]?.family;
   if (family === undefined || candidates.some((c) => c.family !== family))
     return { status: 'candidates', candidates };
-  if (own.some((c) => !c.variants)) return { status: 'identified', family, candidates };
-  const variants = [...new Set(own.flatMap((c) => c.variants ?? []))];
-  return { status: 'identified', family, variants, candidates };
+  const variants = variantsOf(candidates);
+  const exactVariants = variantsOf(own);
+  return {
+    status: 'identified',
+    family,
+    ...(variants ? { variants } : {}),
+    ...(exactVariants ? { exactVariants } : {}),
+    candidates,
+  };
 }
 
 const WRITING_ORDER: Outbound[] = ['direct', 'conditional', 'lossy'];

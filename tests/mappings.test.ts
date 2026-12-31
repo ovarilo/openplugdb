@@ -174,6 +174,21 @@ describe('readValue on the published data', () => {
     expect(read('ocpi-2.3.0', 'IEC_62196_T2')).not.toHaveProperty('variants');
   });
 
+  it('separates the variants a value is defined as from all those it can mean', () => {
+    // Type J is the 10 A T12 and T13, but the 16 A T23 socket accepts it too.
+    const reading = read('ocpi-2.3.0', 'DOMESTIC_J', { country: 'CH' });
+    expect(reading).toMatchObject({
+      status: 'identified',
+      family: 'sn-441011',
+      exactVariants: ['t12-plug', 't13-socket'],
+    });
+    expect(reading.status === 'identified' && reading.variants?.toSorted()).toEqual([
+      't12-plug',
+      't13-socket',
+      't23-socket',
+    ]);
+  });
+
   it('separates sentinels, non-connectors and values missing from the list', () => {
     expect(read('google-places', 'EV_CONNECTOR_TYPE_OTHER')).toMatchObject({
       status: 'unmapped',

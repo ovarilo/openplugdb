@@ -131,7 +131,7 @@ dist-data/                  generated exports, committed and checked in CI
 scripts/                    validate.ts, export.ts, sync-evicons.ts (CLI entry points)
 src/lib/                    model, loader, validation rules, exports (shared by scripts and site)
 src/pages, src/components   Astro site
-examples/                   conversion example using the published files only
+examples/                   OCPP to OCPI and OCPI to OCPP, using the published files only
 tests/                      unit tests
 docs/                       data model, validation, exports, drawings, provenance, licensing
 ```
@@ -140,7 +140,7 @@ docs/                       data model, validation, exports, drawings, provenanc
 
 - [Data model](docs/data-model.md)
 - [Validation and generation](docs/validation.md)
-- [Exports, versions and conversion example](docs/exports.md)
+- [Exports, versions and conversion examples](docs/exports.md)
 - [Drawings and orientation convention](docs/svg.md)
 - [Data provenance policy](docs/provenance.md)
 - [Licensing policy](docs/licensing.md)

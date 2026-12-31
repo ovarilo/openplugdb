@@ -174,9 +174,14 @@ context comes from the scope of the national standard, or from the documentation
 | --------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | none, value absent from the vocabulary  | `unknown_value`                                                                                |
 | none, value listed                      | `unmapped`, with the reason given by the vocabulary                                            |
-| one family, `identity` or `default`     | `identified`: the family, not always the variant                                               |
+| one family, `identity` or `default`     | `identified`: the family; see below for its variants                                           |
 | one family, `candidate`                 | `candidates`: not an identification                                                            |
 | several families                        | `candidates`, or `composite` when all of them apply together. No family is chosen or preferred |
+
+An `identified` result has two lists of variants, each absent when it covers the whole family. `variants` are all the
+parts that the value can mean, approximate matches included: use it to know what remains possible. `exactVariants`
+are those the value is defined as, and is not exhaustive. OCPI `DOMESTIC_J` is defined as T12 and T13 (10 A), but a
+T23 socket (16 A) is possible too, so the value does not give the rating.
 
 | Example                          | Result                                        |
 | -------------------------------- | --------------------------------------------- |
