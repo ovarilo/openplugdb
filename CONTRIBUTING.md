@@ -32,7 +32,8 @@ bun run dev
 3. Add electrical profiles with their `sourceRefs`, `standardRef` and `confidence`; map the contacts
    in `contactFunctions`.
 4. Add external mappings. If a value is missing from `mappings/<system>.json`, add it there with
-   the documented source, in the same pull request.
+   the documented source, in the same pull request. If a value cannot be mapped, say why with `unmapped`; do not
+   force a match. When the coverage changes on purpose, run `bun run test -u`.
 5. Drawings (optional): follow [docs/svg.md](docs/svg.md). Draw each gender separately; never
    mirror. Only draw a face confirmed by a source showing it. `visuals[].file` is relative to
    `public/images/`: drawings are `connectors/<family-id>/<name>.svg`.

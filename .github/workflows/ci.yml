@@ -28,6 +28,9 @@ jobs:
       - name: Validate dataset (schema, references, mappings, SVG, electrical consistency)
         run: bun run validate
 
+      - name: Report mapping coverage and provenance gaps in the job summary
+        run: bun run report >> "$GITHUB_STEP_SUMMARY"
+
       - name: Check committed exports match the sources
         run: bun run export:check
 

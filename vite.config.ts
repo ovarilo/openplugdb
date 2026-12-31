@@ -18,6 +18,7 @@ export default defineConfig({
       'dist/**',
       'dist-data/**',
       'schemas/export/**',
+      'tests/coverage-baseline.json',
       '.astro/**',
       'bun.lock',
       'public/images/icons/evicons/**',

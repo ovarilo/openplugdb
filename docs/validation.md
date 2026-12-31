@@ -38,10 +38,24 @@ exporter and the site cannot read the data differently.
 
 Unknown (`null`) values are never reported: only contradictions and dangling references are.
 
-The command ends with the coverage of the OCPI 2.3.0 connector types: how many are mapped exactly,
-only approximately (`broader`, `narrower`, `partial`), or not at all, and mapped values missing from
-`mappings/ocpi-2.3.0.json`. The unit tests fail when a listed value is unmapped, when an unlisted
-value is mapped, or when the list of approximate values changes.
+## `bun run report`
+
+Prints, as Markdown and from the data only:
+
+- for each vocabulary, the number of values mapped exactly, only approximately, without a family by reason,
+  unlisted and deprecated, with the type of list (closed, open or subset);
+- each value without a family and the reason given in `mappings/<system>.json`
+  (see [data-model.md](data-model.md#values-without-a-family));
+- the values shared by several families;
+- the families and profiles without a primary source (rank 1 of [provenance.md](provenance.md)), and the variants
+  without a drawing.
+
+CI writes it in the summary of each run, and the site shows the same figures at `/coverage/`.
+
+`tests/coverage-baseline.json` records the approximate, unmapped, unlisted and shared values of each vocabulary, and
+the number of exact ones. The unit tests fail when they change. For an intended change, run `bun run test -u` and
+review the diff in the pull request. A better number is not a goal: a value that names no single connector stays
+unmapped. Sources and drawings are reported without a baseline.
 
 ## `bun run export` and `bun run export:check`
 

@@ -1,0 +1,396 @@
+{
+  "ocpi-2.1.1": {
+    "exact": 22,
+    "approximate": [
+      "DOMESTIC_C",
+      "DOMESTIC_D",
+      "TESLA_S"
+    ],
+    "unmapped": [],
+    "unlisted": [],
+    "shared": [
+      "DOMESTIC_A",
+      "DOMESTIC_B",
+      "DOMESTIC_I"
+    ]
+  },
+  "ocpi-2.2.1": {
+    "exact": 37,
+    "approximate": [
+      "DOMESTIC_C",
+      "DOMESTIC_D",
+      "TESLA_S"
+    ],
+    "unmapped": [],
+    "unlisted": [],
+    "shared": [
+      "DOMESTIC_A",
+      "DOMESTIC_B",
+      "DOMESTIC_I"
+    ]
+  },
+  "ocpi-2.3.0": {
+    "exact": 39,
+    "approximate": [
+      "DOMESTIC_C",
+      "DOMESTIC_D",
+      "TESLA_S"
+    ],
+    "unmapped": [],
+    "unlisted": [],
+    "shared": [
+      "DOMESTIC_A",
+      "DOMESTIC_B",
+      "DOMESTIC_I"
+    ]
+  },
+  "openchargemap": {
+    "exact": 31,
+    "approximate": [
+      "4",
+      "16",
+      "17",
+      "34",
+      "35",
+      "1041"
+    ],
+    "unmapped": [
+      "0",
+      "18",
+      "21",
+      "24",
+      "30",
+      "31"
+    ],
+    "unlisted": [],
+    "shared": [
+      "4",
+      "16",
+      "17",
+      "34",
+      "35"
+    ]
+  },
+  "openstreetmap": {
+    "exact": 38,
+    "approximate": [
+      "socket:typec",
+      "socket:as3112",
+      "socket:typeL",
+      "socket:as3123_5pin",
+      "socket:gb1002"
+    ],
+    "unmapped": [
+      "socket:domestic",
+      "socket:unknown"
+    ],
+    "unlisted": [],
+    "shared": []
+  },
+  "datex2-3": {
+    "exact": 28,
+    "approximate": [
+      "cee5",
+      "domesticC",
+      "domesticD",
+      "teslaConnectorEurope",
+      "teslaConnectorAmerica",
+      "teslaS"
+    ],
+    "unmapped": [
+      "yazaki",
+      "domestic",
+      "other"
+    ],
+    "unlisted": [],
+    "shared": [
+      "cee5",
+      "domesticA",
+      "domesticB",
+      "domesticI"
+    ]
+  },
+  "datex2-afir-3.7": {
+    "exact": 29,
+    "approximate": [
+      "cee5",
+      "domesticCType",
+      "domesticDType",
+      "teslaConnectorEurope",
+      "teslaConnectorAmerica",
+      "teslaS"
+    ],
+    "unmapped": [
+      "yazaki",
+      "domestic",
+      "other"
+    ],
+    "unlisted": [],
+    "shared": [
+      "cee5",
+      "domesticAType",
+      "domesticBType",
+      "domesticIType"
+    ]
+  },
+  "oicp-2.3": {
+    "exact": 14,
+    "approximate": [
+      "Type 3 Outlet",
+      "IEC 60309 Single Phase",
+      "IEC 60309 Three Phase"
+    ],
+    "unmapped": [
+      "Tesla Connector"
+    ],
+    "unlisted": [],
+    "shared": [
+      "Type 3 Outlet",
+      "IEC 60309 Single Phase",
+      "IEC 60309 Three Phase"
+    ]
+  },
+  "emip-0.7.4": {
+    "exact": 20,
+    "approximate": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "9",
+      "10",
+      "11",
+      "17",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "31",
+      "32",
+      "37",
+      "42",
+      "44",
+      "45",
+      "46",
+      "47",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "57"
+    ],
+    "unmapped": [
+      "0",
+      "15"
+    ],
+    "unlisted": [],
+    "shared": [
+      "4",
+      "5",
+      "6",
+      "29",
+      "30",
+      "34"
+    ]
+  },
+  "emip-0.7.4-footprint": {
+    "exact": 33,
+    "approximate": [
+      "4",
+      "5",
+      "6"
+    ],
+    "unmapped": [
+      "0",
+      "15",
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "unlisted": [],
+    "shared": [
+      "4",
+      "5",
+      "6",
+      "28"
+    ]
+  },
+  "ocpp-2.0.1": {
+    "exact": 11,
+    "approximate": [
+      "sCEE-7-7",
+      "sType3",
+      "Other1PhMax16A",
+      "Other1PhOver16A",
+      "Other3Ph",
+      "Pan"
+    ],
+    "unmapped": [
+      "cTesla",
+      "wInductive",
+      "wResonant",
+      "Undetermined",
+      "Unknown"
+    ],
+    "unlisted": [],
+    "shared": [
+      "sCEE-7-7",
+      "sType3",
+      "Other1PhMax16A",
+      "Other1PhOver16A",
+      "Other3Ph",
+      "Pan"
+    ]
+  },
+  "ocpp-2.1": {
+    "exact": 17,
+    "approximate": [
+      "sCEE-7-7",
+      "sType3",
+      "Other1PhMax16A",
+      "Other1PhOver16A",
+      "Other3Ph",
+      "Pan"
+    ],
+    "unmapped": [
+      "bBatterySlot",
+      "cNACS-CCS1",
+      "cCCS1-NACS",
+      "cTesla",
+      "cUltraChaoJi",
+      "sType1",
+      "wInductive",
+      "wResonant",
+      "Undetermined",
+      "Unknown"
+    ],
+    "unlisted": [],
+    "shared": [
+      "sCEE-7-7",
+      "sType3",
+      "Other1PhMax16A",
+      "Other1PhOver16A",
+      "Other3Ph",
+      "Pan"
+    ]
+  },
+  "irve-2.3.0": {
+    "exact": 2,
+    "approximate": [
+      "prise_type_ef",
+      "prise_type_combo_ccs"
+    ],
+    "unmapped": [
+      "prise_type_autre"
+    ],
+    "unlisted": [],
+    "shared": [
+      "prise_type_ef"
+    ]
+  },
+  "afdc": {
+    "exact": 8,
+    "approximate": [],
+    "unmapped": [],
+    "unlisted": [],
+    "shared": []
+  },
+  "nobil": {
+    "exact": 4,
+    "approximate": [
+      "39",
+      "50",
+      "60"
+    ],
+    "unmapped": [
+      "40",
+      "70",
+      "82",
+      "0"
+    ],
+    "unlisted": [],
+    "shared": [
+      "50",
+      "60"
+    ]
+  },
+  "google-places": {
+    "exact": 6,
+    "approximate": [
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET"
+    ],
+    "unmapped": [
+      "EV_CONNECTOR_TYPE_UNSPECIFIED",
+      "EV_CONNECTOR_TYPE_OTHER",
+      "EV_CONNECTOR_TYPE_TESLA"
+    ],
+    "unlisted": [],
+    "shared": [
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T",
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET"
+    ]
+  },
+  "tomtom": {
+    "exact": 9,
+    "approximate": [
+      "StandardHouseholdCountrySpecific",
+      "IEC62196Type3",
+      "IEC60309AC3PhaseRed",
+      "IEC60309AC1PhaseBlue",
+      "Tesla"
+    ],
+    "unmapped": [
+      "IEC60309DCWhite"
+    ],
+    "unlisted": [],
+    "shared": [
+      "StandardHouseholdCountrySpecific",
+      "IEC62196Type3",
+      "IEC60309AC3PhaseRed",
+      "IEC60309AC1PhaseBlue",
+      "Tesla"
+    ]
+  },
+  "here": {
+    "exact": 51,
+    "approximate": [
+      "7",
+      "10",
+      "49",
+      "68"
+    ],
+    "unmapped": [
+      "0",
+      "1",
+      "2",
+      "26",
+      "27",
+      "28",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "44",
+      "45",
+      "46"
+    ],
+    "unlisted": [],
+    "shared": [
+      "10"
+    ]
+  }
+}

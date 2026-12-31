@@ -103,6 +103,7 @@ bun run dev           # site on http://localhost:4321
 | Command                | What it does                                                                      |
 | ---------------------- | --------------------------------------------------------------------------------- |
 | `bun run validate`     | JSON Schema, identifiers, cross references, mappings, SVG files, electrical rules |
+| `bun run report`       | mapping coverage, missing primary sources and drawings, as Markdown               |
 | `bun run export`       | regenerates `dist-data/` and `schemas/export/`                                    |
 | `bun run export:check` | fails if those files do not match their sources                                   |
 | `bun run test`         | unit tests (Vite+ / Vitest)                                                       |
