@@ -19,6 +19,7 @@ export function formatQuantity(q: Quantity | null, unit: string): string {
 export const VOLTAGE_REFERENCE_LABEL = {
   line_to_neutral: 'line–neutral',
   line_to_line: 'line–line',
+  pole_to_pole: 'pole–pole',
   dc: 'DC',
 } as const;
 

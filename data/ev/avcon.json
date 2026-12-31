@@ -5,7 +5,7 @@
   "aliases": ["Avcon", "AVCON", "SAE J1772:2001"],
   "category": "ev",
   "subcategory": "ac-charging",
-  "description": "Conductive vehicle coupler of the first modern North American electric vehicles, such as the Ford Ranger EV and the Honda EV Plus. SAE J1772 used it from 1996 and dropped it for the round Type 1 connector in 2009.",
+  "description": "Conductive vehicle coupler of the first modern North American electric vehicles, such as the Ford Ranger EV and the Honda EV Plus. SAE J1772 described it from 1996 and dropped it for the round Type 1 connector in 2009.",
   "status": "obsolete",
   "regions": ["north_america"],
   "countries": ["US"],
@@ -32,9 +32,32 @@
       "name": "Avcon vehicle inlet",
       "role": "vehicle_inlet",
       "contactGender": "unknown",
-      "contacts": null,
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "unknown"
+        },
+        {
+          "id": "L2-N",
+          "label": "L2/N",
+          "gender": "unknown"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "unknown"
+        },
+        {
+          "id": "CP",
+          "label": "Control pilot",
+          "gender": "unknown"
+        }
+      ],
       "keying": null,
-      "mechanicalNotes": [],
+      "mechanicalNotes": [
+        "Three serial data contacts are optional on the standard (AC) inlet; they are not recorded."
+      ],
       "electricalProfiles": ["ac"],
       "matesWith": [
         {
@@ -49,10 +72,33 @@
       "name": "Avcon vehicle connector",
       "role": "vehicle_connector",
       "contactGender": "unknown",
-      "contacts": null,
+      "contacts": [
+        {
+          "id": "L1",
+          "label": "L1",
+          "gender": "unknown"
+        },
+        {
+          "id": "L2-N",
+          "label": "L2/N",
+          "gender": "unknown"
+        },
+        {
+          "id": "PE",
+          "label": "Ground",
+          "gender": "unknown"
+        },
+        {
+          "id": "CP",
+          "label": "Control pilot",
+          "gender": "unknown"
+        }
+      ],
       "keying": null,
       "mechanicalNotes": [
-        "Six contacts in the 2001 edition of SAE J1772; the 1996 version had eleven, two of them for DC."
+        "Pressure type contacts; the ground makes first and breaks last, the control pilot makes last and breaks first (SAE J1772, sections 8.6 and 8.7.5).",
+        "A latch prevents accidental decoupling (section 8.2.5).",
+        "Three serial data contacts are optional on the standard (AC) connector; they are not recorded."
       ],
       "electricalProfiles": ["ac"],
       "matesWith": [],
@@ -67,19 +113,34 @@
       "supply": "single_phase",
       "phases": 1,
       "neutral": null,
-      "protectiveEarth": null,
-      "voltage": null,
-      "current": null,
-      "frequencyHz": null,
+      "protectiveEarth": true,
+      "voltage": {
+        "qualifier": "rated",
+        "value": 300,
+        "reference": "pole_to_pole"
+      },
+      "current": {
+        "qualifier": "rated",
+        "value": 40
+      },
+      "frequencyHz": [60],
       "maxPowerKw": null,
       "conditions": [
-        "Voltage and current are unknown. Wikipedia mentions about 6 kW from a 208–240 V, 40 A circuit, without a source."
+        "Rating of the AC power contacts: 40 A, 300 V AC between the two poles (SAE J1772, table 8).",
+        "AC level 2 uses 208 to 240 V single-phase at 32 A continuous on a 40 A breaker, and AC level 1 uses 120 V at 12 A (table 1).",
+        "The second power contact is L2 or N, depending on the supply.",
+        "The control pilot contact is rated 15 A, 60 V DC."
       ],
-      "contactFunctions": null,
+      "contactFunctions": {
+        "L1": "line",
+        "L2-N": "line_or_neutral",
+        "PE": "protective_earth",
+        "CP": "control_pilot"
+      },
       "standardRef": "sae-j1772-2001",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-avcon"],
-      "confidence": "low"
+      "sourceRefs": ["sae-j1772-2001-08", "carb-isor-2001"],
+      "confidence": "medium"
     }
   ],
   "mappings": {
@@ -133,13 +194,22 @@
   },
   "sources": [
     {
-      "id": "wikipedia-avcon",
-      "title": "Avcon",
-      "publisher": "Wikipedia",
-      "type": "encyclopedia",
-      "url": "https://en.wikipedia.org/wiki/Avcon",
+      "id": "sae-j1772-2001-08",
+      "title": "SAE J1772, text of August 2001 before publication: sections 4, 5 and 8, tables 1, 2 and 6 to 9",
+      "publisher": "SAE International (copy hosted by a third party)",
+      "type": "standard",
+      "url": "https://citroen-ami.it/wp-content/uploads/2021/01/finalsaej1772.pdf",
       "accessed": "2026-12-31",
-      "note": "Secondary source."
+      "note": "Marked \"REV. MONTH01\" and \"Revised 2001-August\". The published edition is dated November 2001 and was not compared. The California Air Resources Board used to host a file of the same name. Facts only."
+    },
+    {
+      "id": "carb-isor-2001",
+      "title": "Staff report on standardising battery electric vehicle charging, 2001 (pages 21 to 26)",
+      "publisher": "California Air Resources Board",
+      "type": "regulation",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/barcu/regact/charger/isor.pdf",
+      "accessed": "2026-12-31",
+      "note": "States that the revised SAE J1772 moves the Avcon butt and pin connector into its main body; confirms the level 1 and 2 figures and that no high-power version was on sale."
     },
     {
       "id": "sae-j1772-200111",
@@ -149,15 +219,27 @@
       "url": "https://saemobilus.sae.org/content/J1772_200111",
       "accessed": "2026-12-31",
       "note": "Listing only: designation, date and title, seen in search results."
+    },
+    {
+      "id": "wikipedia-avcon",
+      "title": "Avcon",
+      "publisher": "Wikipedia",
+      "type": "encyclopedia",
+      "url": "https://en.wikipedia.org/wiki/Avcon",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the history and the vehicles."
     }
   ],
   "verification": {
-    "status": "incomplete",
+    "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "SAE J1772:2001 was not reviewed: ratings, contact names, genders and layout are unknown.",
-      "The 1996 version with DC contacts is not modelled.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "The values come from the August 2001 text of SAE J1772, not from the published November 2001 edition.",
+      "SAE J1772 does not name Avcon in the text reviewed; the link rests on the staff report of the California Air Resources Board.",
+      "The DC configuration (two more contacts, rated 400 A and 600 V DC in table 8) is not modelled: the staff report says that no high-power version was on sale.",
+      "Wikipedia gives six contacts for the 2001 edition; the text reviewed has nine positions, four of them required for AC. The text is kept.",
+      "Contact genders are unknown: the text only speaks of pressure type contacts, and the staff report of a butt and pin connector.",
+      "No face is drawn: the figures of the standard were not reviewed."
     ]
   }
 }

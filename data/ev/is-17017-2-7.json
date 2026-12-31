@@ -30,69 +30,6 @@
       "id": "vehicle-inlet",
       "name": "LECCS vehicle inlet",
       "role": "vehicle_inlet",
-      "contactGender": "female",
-      "contacts": [
-        {
-          "id": "DC+",
-          "label": "DC+",
-          "gender": "female"
-        },
-        {
-          "id": "DC-",
-          "label": "DC−",
-          "gender": "female"
-        },
-        {
-          "id": "L",
-          "label": "L1",
-          "gender": "female"
-        },
-        {
-          "id": "N",
-          "label": "N",
-          "gender": "female"
-        },
-        {
-          "id": "PE",
-          "label": "PE",
-          "gender": "female"
-        },
-        {
-          "id": "CP",
-          "label": "CP",
-          "gender": "female"
-        },
-        {
-          "id": "PP",
-          "label": "PP",
-          "gender": "female"
-        },
-        {
-          "id": "CAN+",
-          "label": "CAN+",
-          "gender": "female"
-        },
-        {
-          "id": "CAN-",
-          "label": "CAN−",
-          "gender": "female"
-        }
-      ],
-      "keying": null,
-      "mechanicalNotes": ["The latch is on the vehicle inlet."],
-      "electricalProfiles": ["ac-1ph", "dc"],
-      "matesWith": [
-        {
-          "family": "is-17017-2-7",
-          "variant": "vehicle-connector"
-        }
-      ],
-      "visuals": []
-    },
-    {
-      "id": "vehicle-connector",
-      "name": "LECCS vehicle connector",
-      "role": "vehicle_connector",
       "contactGender": "male",
       "contacts": [
         {
@@ -141,7 +78,73 @@
           "gender": "male"
         }
       ],
-      "keying": null,
+      "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
+      "mechanicalNotes": [
+        "The latching means are on the vehicle inlet (standard sheet 7A).",
+        "Recessed pins; the DC contacts have an insulating cap (standard sheet 7A)."
+      ],
+      "electricalProfiles": ["ac-1ph", "dc"],
+      "matesWith": [
+        {
+          "family": "is-17017-2-7",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "LECCS vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "female"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "female"
+        },
+        {
+          "id": "L",
+          "label": "L1",
+          "gender": "female"
+        },
+        {
+          "id": "N",
+          "label": "N",
+          "gender": "female"
+        },
+        {
+          "id": "PE",
+          "label": "PE",
+          "gender": "female"
+        },
+        {
+          "id": "CP",
+          "label": "CP",
+          "gender": "female"
+        },
+        {
+          "id": "PP",
+          "label": "PP",
+          "gender": "female"
+        },
+        {
+          "id": "CAN+",
+          "label": "CAN+",
+          "gender": "female"
+        },
+        {
+          "id": "CAN-",
+          "label": "CAN−",
+          "gender": "female"
+        }
+      ],
+      "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
       "mechanicalNotes": [
         "On an AC-only connector DC+ and DC− are optional; on a DC-only connector L1 and N are optional."
       ],
@@ -253,11 +256,11 @@
     {
       "id": "is-17017-2-7-text",
       "title": "IS 17017 (Part 2/Sec 7):2023",
-      "publisher": "Bureau of Indian Standards",
+      "publisher": "Bureau of Indian Standards (via Internet Archive)",
       "type": "standard",
-      "url": "https://services.bis.gov.in/tmp/1734851980.pdf",
+      "url": "https://archive.org/details/gov.in.is.17017.2.7.2023",
       "accessed": "2026-12-31",
-      "note": "Ratings and tables 701 to 703; facts only."
+      "note": "Ratings, tables 701 to 703 and standard sheets 7A and 7B, which show the pins on the inlet and the contact tubes on the connector; facts only."
     },
     {
       "id": "wikipedia-type-7",
@@ -266,17 +269,16 @@
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/Type_7_connector",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the names, the genders and the position of the latch."
+      "note": "Secondary source for the names; its contact genders contradict the standard and are not used."
     }
   ],
   "verification": {
-    "status": "partial",
+    "status": "verified",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Contact genders (female inlet, male connector) rest on Wikipedia; the text of the standard reviewed does not state them.",
-      "Standard sheets 7A to 7C (dimensions) were not reviewed.",
+      "The inlet has the pins and the connector the contact tubes, as drawn on standard sheets 7A and 7B. Wikipedia states the opposite, without a citation.",
       "Frequency is not stated by the standard text reviewed.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "No face is drawn yet: standard sheets 7A and 7B give the layout and dimensions."
     ]
   }
 }

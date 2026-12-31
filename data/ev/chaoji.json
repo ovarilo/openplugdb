@@ -50,46 +50,46 @@
       "id": "vehicle-inlet",
       "name": "ChaoJi vehicle inlet",
       "role": "vehicle_inlet",
-      "contactGender": "female",
+      "contactGender": "unknown",
       "contacts": [
         {
           "id": "DC+",
           "label": "DC+",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "DC-",
           "label": "DC−",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "PE",
           "label": "PE",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "CC1",
           "label": "CC1",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "CC2",
           "label": "CC2",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "S+",
           "label": "S+",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "S-",
           "label": "S−",
-          "gender": "female"
+          "gender": "unknown"
         }
       ],
       "keying": null,
-      "mechanicalNotes": [],
+      "mechanicalNotes": ["The locking mechanism is on the vehicle side."],
       "electricalProfiles": ["dc-gb-t", "dc-iec"],
       "matesWith": [
         {
@@ -103,42 +103,42 @@
       "id": "vehicle-connector",
       "name": "ChaoJi vehicle connector",
       "role": "vehicle_connector",
-      "contactGender": "male",
+      "contactGender": "unknown",
       "contacts": [
         {
           "id": "DC+",
           "label": "DC+",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "DC-",
           "label": "DC−",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "PE",
           "label": "PE",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "CC1",
           "label": "CC1",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "CC2",
           "label": "CC2",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "S+",
           "label": "S+",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "S-",
           "label": "S−",
-          "gender": "male"
+          "gender": "unknown"
         }
       ],
       "keying": null,
@@ -332,15 +332,24 @@
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/ChaoJi",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the contact names and genders."
+      "note": "Secondary source; says that the inlet is female, citing a 2019 CHAdeMO presentation that could not be opened."
+    },
+    {
+      "id": "worldstandards-chaoji",
+      "title": "ChaoJi (CHAdeMO 3.1)",
+      "publisher": "WorldStandards",
+      "type": "reference_database",
+      "url": "https://www.worldstandards.eu/cars/connector-types/chaoji/",
+      "accessed": "2026-12-31",
+      "note": "Secondary source for the female inlet and the lock on the vehicle side."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Contact genders (female inlet, male connector) rest on Wikipedia only.",
-      "Table 3 of GB/T 20234.4-2023 (contact ratings) was not reviewed.",
+      "Contact genders are unknown. Wikipedia and WorldStandards call the inlet female, but Wikipedia says the same of the Type 6 and Type 7 inlets, whose standards draw pins on the inlet. The standards text reviewed for ChaoJi does not state the genders.",
+      "Table 3 of GB/T 20234.4-2023 (contact ratings) and Annex AA.43 of IEC 62196-3:2026 (contacts of configuration GG) were not reviewed.",
       "Ultra-ChaoJi, a larger coupler under development, is a different interface and is not modelled.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
     ]

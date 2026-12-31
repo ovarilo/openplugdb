@@ -48,7 +48,7 @@ export interface Relation {
 export interface Contact {
   id: string;
   label: string;
-  gender: 'male' | 'female' | 'sexless';
+  gender: 'male' | 'female' | 'sexless' | 'unknown';
   form?: 'pin' | 'sleeve' | 'side_clip' | 'earth_pin' | 'earth_hole';
   note?: string;
 }
@@ -96,7 +96,7 @@ export interface Quantity {
 }
 
 export interface Voltage extends Quantity {
-  reference: 'line_to_neutral' | 'line_to_line' | 'dc';
+  reference: 'line_to_neutral' | 'line_to_line' | 'pole_to_pole' | 'dc';
 }
 
 export interface ElectricalProfile {

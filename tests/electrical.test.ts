@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vite-plus/test';
 import { checkProfile, powerUpperBoundKw } from '../src/lib/electrical.ts';
+import avcon from '../data/ev/avcon.json';
 import type { ElectricalProfile, Variant } from '../src/lib/model.ts';
 
 const ac1: ElectricalProfile = {
@@ -56,6 +57,33 @@ const variant = (contactIds: string[]): Variant => ({
   electricalProfiles: [],
   matesWith: [],
   visuals: [],
+});
+
+describe('pole_to_pole voltage reference', () => {
+  const poles: ElectricalProfile = {
+    ...ac1,
+    neutral: null,
+    voltage: { qualifier: 'rated', value: 300, reference: 'pole_to_pole' },
+    contactFunctions: { L1: 'line', 'L2-N': 'line_or_neutral', PE: 'protective_earth' },
+  };
+
+  it('accepts a single-phase profile whose second pole is a line or the neutral', () => {
+    expect(checkProfile(poles, [variant(['L1', 'L2-N', 'PE'])])).toEqual([]);
+  });
+
+  it('rejects a neutral contact and a three-phase supply', () => {
+    const neutral = { ...poles, contactFunctions: ac1.contactFunctions };
+    expect(checkProfile(neutral, []).join()).toContain('cannot be used with a neutral contact');
+    const three = { ...ac3, voltage: poles.voltage };
+    expect(checkProfile(three, []).join()).toContain('only for single-phase');
+  });
+
+  it('is what Avcon uses, so that its 300 V is not read as a line-to-neutral rating', () => {
+    expect(avcon.electricalProfiles[0]?.voltage).toMatchObject({
+      value: 300,
+      reference: 'pole_to_pole',
+    });
+  });
 });
 
 describe('powerUpperBoundKw', () => {
