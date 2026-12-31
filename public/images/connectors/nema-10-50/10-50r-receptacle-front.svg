@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 10-50R receptacle (female), neutral at the top, mating face</title>
+  <desc id="desc">Schematic front view looking into the receptacle, with the neutral at the top. Straight vertical neutral slot at the top; the two hot slots below it in a V, L2 left and L1 right. Outlined shapes are slots and holes (female contacts), drawn slightly larger than the blades. Proportions follow hot slots 23.4 mm between centres at 45°, 12.7 mm by 2.5 mm, and a neutral 20.2 mm above their centre line. The body outline is not to scale. L1 and L2 are the X and Y terminals of the cited chart.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <rect x="25" y="17" width="150" height="160" rx="24"/>
+    <path d="M94.8 44.9 L94.8 86 L105.2 86 L105.2 44.9 Z"/>
+    <path d="M83.1 136.8 L54.1 107.8 L46.7 115.2 L75.7 144.2 Z"/>
+    <path d="M145.9 107.8 L116.9 136.8 L124.3 144.2 L153.3 115.2 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="84" y="65.4">N</text>
+    <text x="54.9" y="143">L2</text>
+    <text x="145.1" y="143">L1</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

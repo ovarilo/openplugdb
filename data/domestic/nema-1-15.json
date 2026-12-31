@@ -68,7 +68,19 @@
           "note": "Polarised and unpolarised 1-15P plugs fit; the ground hole stays unused."
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/nema-1-15/1-15p-plug-front.svg",
+          "title": "NEMA 1-15P plug (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["nema-wd-6-2016", "hubbell-nema-chart"]
+        }
+      ]
     },
     {
       "id": "1-15r-receptacle",
@@ -85,7 +97,19 @@
       ],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/nema-1-15/1-15r-receptacle-front.svg",
+          "title": "NEMA 1-15R receptacle (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["nema-wd-6-2016", "hubbell-nema-chart"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -204,6 +228,15 @@
       "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
       "accessed": "2026-12-31",
       "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
+    },
+    {
+      "id": "hubbell-nema-chart",
+      "title": "NEMA configuration charts",
+      "publisher": "Hubbell Wiring Device-Kellems",
+      "type": "manufacturer",
+      "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
+      "accessed": "2026-12-31",
+      "note": "Face diagrams of the 1-15P and 1-15R, with the neutral (W) marked."
     }
   ],
   "verification": {
@@ -215,7 +248,7 @@
       "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
       "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
       "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
-      "No front view is drawn yet: WD 6-2016 fixes a polarised receptacle face; older unpolarised receptacles are not in it."
+      "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. Only the polarised versions are drawn; older unpolarised receptacles are not in WD 6-2016."
     ]
   }
 }

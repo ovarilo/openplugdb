@@ -85,7 +85,19 @@
           "compatibility": "physical_only"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/gb-1002/10a-plug-front.svg",
+          "title": "GB 1002 10 A plug (male), earth at the top, mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["gb-1002-2024-text"]
+        }
+      ]
     },
     {
       "id": "10a-socket",
@@ -114,7 +126,19 @@
       "mechanicalNotes": ["Slots 7.3 × 2.0 mm: the 8.1 mm pins of the 16 A plug do not enter."],
       "electricalProfiles": ["ac-1ph-10a"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/gb-1002/10a-socket-front.svg",
+          "title": "GB 1002 10 A socket-outlet (female), earth at the top, mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["gb-1002-2024-text"]
+        }
+      ]
     },
     {
       "id": "16a-plug",
@@ -151,7 +175,19 @@
           "variant": "16a-socket"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/gb-1002/16a-plug-front.svg",
+          "title": "GB 1002 16 A plug (male), earth at the top, mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["gb-1002-2024-text"]
+        }
+      ]
     },
     {
       "id": "16a-socket",
@@ -180,7 +216,19 @@
       "mechanicalNotes": ["Slots 9.0 × 2.4 mm."],
       "electricalProfiles": ["ac-1ph-16a"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/gb-1002/16a-socket-front.svg",
+          "title": "GB 1002 16 A socket-outlet (female), earth at the top, mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["gb-1002-2024-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -357,7 +405,7 @@
       "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
       "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
       "The unearthed two-pin plugs of GB 1002 are not modelled.",
-      "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
+      "The plug faces are drawn from figure 3 and the socket-outlet faces from figure 4 of GB 1002-2024, with the line and neutral sides of clause 4.1.4. Body outlines are not to scale.",
       "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
     ]
   }

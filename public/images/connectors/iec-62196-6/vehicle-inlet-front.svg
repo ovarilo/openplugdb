@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 62196-6 (Type 6) vehicle inlet (male), mating face</title>
+  <desc id="desc">Schematic front view looking at the pins, key at the bottom. DC− left and DC+ right, 20.7 mm apart. Signal pins: CAN-H at the top, CAN-L upper left, CP upper right, AUX+ above and AUX− below the DC line. Filled circles are pins (male contacts). Positions and outline follow standard sheet 6-a, which names CAN-H, CAN-L, AUX+ and AUX− COM1, COM2, AUX1 and AUX2; the signal pins are slightly enlarged and the depth of the key is approximate.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M42.3 46.8 A67.6 67.6 0 0 1 157.7 46.8 A147.5 147.5 0 0 1 177.9 103.2 A44.2 44.2 0 0 1 169.3 136.2 A86.5 86.5 0 0 1 114 168.6 V183 H86 V168.6 A86.5 86.5 0 0 1 30.7 136.2 A44.2 44.2 0 0 1 22.1 103.2 A147.5 147.5 0 0 1 42.3 46.8 Z"/>
+  </g>
+  <g fill="none" stroke="#1c2430" stroke-width="1">
+    <path d="M67.8 62.8 L40 37.4"/>
+  </g>
+  <g fill="#1c2430">
+    <circle cx="65.8" cy="109.4" r="9.9"/>
+    <circle cx="134.2" cy="109.4" r="9.9"/>
+    <circle cx="100" cy="48.6" r="3"/>
+    <circle cx="70.8" cy="65.8" r="3"/>
+    <circle cx="129.2" cy="65.8" r="3"/>
+    <circle cx="100" cy="82" r="3"/>
+    <circle cx="100" cy="136.8" r="3"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="65.8" y="127.4">DC−</text>
+    <text x="134.2" y="127.4">DC+</text>
+    <text x="100" y="65.1">CAN-H</text>
+    <text x="100" y="99">AUX+</text>
+    <text x="100" y="119.8">AUX−</text>
+    <text x="137.2" y="65.8" text-anchor="start">CP</text>
+    <text x="38" y="34.4" text-anchor="end">CAN-L</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

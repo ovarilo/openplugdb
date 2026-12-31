@@ -3030,7 +3030,21 @@
             "dc"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/ccs-combo-2/vehicle-connector-front.svg",
+              "title": "CCS Combo 2 vehicle connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-3-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "ccs-combo-2",
@@ -3343,6 +3357,15 @@
           "url": "https://docs.rs-online.com/9162/A700000013579467.pdf",
           "accessed": "2026-11-08",
           "note": "Used for the inlet face layout and as an example of a product rating; not a normative rating."
+        },
+        {
+          "id": "is-17017-2-3-text",
+          "title": "IS 17017 (Part 2/Sec 3):2020: foreword and standard sheets 3-IVc",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
+          "type": "standard",
+          "url": "https://archive.org/details/gov.in.is.17017.2.3.2020",
+          "accessed": "2026-12-31",
+          "note": "Its foreword says that most requirements correspond to IEC 62196-3:2014. Used for the geometry of the faces; facts only."
         }
       ],
       "verification": {
@@ -3352,7 +3375,7 @@
           "DC ratings come from the 2022 edition (1000 V, 400 A): the configuration FF ratings of IEC 62196-3:2026 could not be sourced. Checked on 2026-11-08: the IEC webstore page (webstore.iec.ch/en/publication/86314) gives the abstract, the publication date 2026-04-23, Corrigendum 1 (2026-08) and the change list ('increased ratings for all configurations') but no figure; the iTeh English preview (cdn.standards.iteh.ai/.../cbf4dcef.../iec62196-3-ed3-0-en.pdf) and the bilingual preview (cdn.standards.iteh.ai/.../4fc7035b.../iec-62196-3-2026.pdf) stop at page 13, after Table 301, which lists only the DC configurations AA, BB and GG; the technickenormy.cz preview (publicdoc/iec_previews/4307460.pdf) and the VDE preview (info_iec62196-3{ed3.0}en.pdf) give the same 13 pages, whose contents place the FF ratings in Table 302 (page 14), Table 303 (page 16), Table 307 (page 60) and Annex AA.5 (page 92); the ANSI preview URL returned an HTML page; web searches (including CharIN) found no document quoting the 2026 FF values.",
           "The 1500 V / 600 A values and the note that products deployed according to Annex AA can exceed 600 A, in Table 301 of the 2026 preview, apply to configuration GG, not to configuration FF; they are not recorded here.",
           "Liquid-cooled ratings (IEC 62196-3:2026 Annex AA, formerly IEC TS 62196-3-1) are not modelled: the Annex AA ratings (AA.5) are outside the available preview.",
-          "The DC vehicle connector contact set is taken from the standard's optional AC contacts and secondary sources. Its face is not drawn: no source depicting the DC vehicle connector face could be read. The manufacturer datasheets with a vehicle connector pin assignment (Phoenix Contact DC charging cables via phoenixcontact.com, Mouser and TME; HARTING CCS Type 2 cable technical data) were refused (HTTP 403) or no longer available, and the Phoenix Contact 1427757 datasheet only shows the inlet face."
+          "The DC vehicle connector contact set is taken from the standard's optional AC contacts and secondary sources; its face is drawn from standard sheet 3-IVc of IS 17017-2-3:2020, the outline of the DC section being approximate. The sheets of IEC 62196-3:2022 and 2026 were not reviewed."
         ]
       }
     },
@@ -4934,9 +4957,55 @@
           "id": "vehicle-inlet",
           "name": "CHAdeMO vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "unknown",
-          "contacts": null,
-          "keying": null,
+          "contactGender": "female",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC positive",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC negative",
+              "gender": "female"
+            },
+            {
+              "id": "IM",
+              "label": "Isolation monitor",
+              "gender": "female"
+            },
+            {
+              "id": "CP",
+              "label": "Control pilot",
+              "gender": "female"
+            },
+            {
+              "id": "CP2",
+              "label": "Control pilot 2",
+              "gender": "female"
+            },
+            {
+              "id": "CP3",
+              "label": "Control pilot 3",
+              "gender": "female"
+            },
+            {
+              "id": "CS",
+              "label": "Connection switch",
+              "gender": "female"
+            },
+            {
+              "id": "COM1",
+              "label": "Communication 1 (+)",
+              "gender": "female"
+            },
+            {
+              "id": "COM2",
+              "label": "Communication 2 (−)",
+              "gender": "female"
+            }
+          ],
+          "keying": "Two shoulders in the upper half of the round face (standard sheet 3-Ia of IS 17017-2-3).",
           "mechanicalNotes": [],
           "electricalProfiles": [
             "dc-iec",
@@ -4950,16 +5019,76 @@
               "variant": "vehicle-connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/chademo/vehicle-inlet-front.svg",
+              "title": "CHAdeMO vehicle inlet (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-3-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
           "id": "vehicle-connector",
           "name": "CHAdeMO vehicle connector",
           "role": "vehicle_connector",
-          "contactGender": "unknown",
-          "contacts": null,
-          "keying": "Latch at the top of the circular face.",
+          "contactGender": "male",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC positive",
+              "gender": "male"
+            },
+            {
+              "id": "DC-",
+              "label": "DC negative",
+              "gender": "male"
+            },
+            {
+              "id": "IM",
+              "label": "Isolation monitor",
+              "gender": "male"
+            },
+            {
+              "id": "CP",
+              "label": "Control pilot",
+              "gender": "male"
+            },
+            {
+              "id": "CP2",
+              "label": "Control pilot 2",
+              "gender": "male"
+            },
+            {
+              "id": "CP3",
+              "label": "Control pilot 3",
+              "gender": "male"
+            },
+            {
+              "id": "CS",
+              "label": "Connection switch",
+              "gender": "male"
+            },
+            {
+              "id": "COM1",
+              "label": "Communication 1 (+)",
+              "gender": "male"
+            },
+            {
+              "id": "COM2",
+              "label": "Communication 2 (−)",
+              "gender": "male"
+            }
+          ],
+          "keying": "Two shoulders in the upper half of the round face, latch at the top.",
           "mechanicalNotes": [
             "Ten contact positions: two large DC contacts side by side, a group of four signal positions above and a group of four below; one manufacturer specification marks one upper position as an empty circuit.",
             "Electrically latched to the inlet during charging."
@@ -4971,7 +5100,21 @@
             "dc-protocol-2-0"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/chademo/vehicle-connector-front.svg",
+              "title": "CHAdeMO vehicle connector (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-3-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "chademo",
@@ -5337,20 +5480,29 @@
           "url": "https://en.wikipedia.org/wiki/CHAdeMO",
           "accessed": "2026-11-08",
           "note": "Secondary source for the protocol 0.9 rating only."
+        },
+        {
+          "id": "is-17017-2-3-text",
+          "title": "IS 17017 (Part 2/Sec 3):2020: foreword and standard sheets 3-Ia and 3-Ib",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
+          "type": "standard",
+          "url": "https://archive.org/details/gov.in.is.17017.2.3.2020",
+          "accessed": "2026-12-31",
+          "note": "Its foreword says that most requirements correspond to IEC 62196-3:2014. Used for the geometry of the faces; facts only."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Contacts and genders are not recorded: IEC 62196-3:2022 table 301 lists the configuration AA contact functions without positions, and the manufacturer specification shows the connector positions 1 to 10 without functions or genders. Mapping functions to positions would rely on secondary sources only.",
+          "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The sheet names the positions of the connector only.",
           "Protective earth conflict: table 301 gives no PE position for configuration AA, while secondary pinouts describe a frame-ground contact; protectiveEarth is left null.",
-          "No face is drawn: the only reviewed face (JAE FF-00368H, vehicle connector) gives neither contact functions nor genders, and no vehicle inlet face was reviewed.",
+          "Both faces are drawn from those sheets, whose title gives 200 A and 600 V DC, an older rating than the one recorded from IEC 62196-3:2022. The inlet is drawn without contact names, as on its sheet; they are not deduced from the connector.",
           "Protocol versions 1.0 (2012) and 1.1 have no ratings in the reviewed Association pages and are not modelled; 0.9 relies on Wikipedia (confidence medium).",
           "CHAdeMO 3.0 (ChaoJi connector) is out of this family. Association pages give two dates: released to Regular members on 24 April 2020 (CHAdeMO 3.0 page), \"published in April 2021\" (protocol development page).",
           "DC ratings of configuration AA come from the 2022 edition; the increased ratings of IEC 62196-3:2026 are not reviewed yet.",
           "Other standards carrying CHAdeMO (IEC 61851-24 communication, IEEE adoption, Japanese JEVS documents) were not reviewed.",
-          "The EVicons plug-chademo icon (0.11.0) is not attached: no vehicle inlet face was reviewed, and the icon draws 6 of the 10 contact positions recorded for the vehicle connector."
+          "The EVicons plug-chademo icon (0.11.0) is not attached: it draws 6 of the 10 contact positions."
         ]
       }
     },
@@ -6511,7 +6663,21 @@
               "compatibility": "physical_only"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/gb-1002/10a-plug-front.svg",
+              "title": "GB 1002 10 A plug (male), earth at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "gb-1002-2024-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -6545,7 +6711,21 @@
             "ac-1ph-10a"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/gb-1002/10a-socket-front.svg",
+              "title": "GB 1002 10 A socket-outlet (female), earth at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "gb-1002-2024-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "as-nzs-3112",
@@ -6596,7 +6776,21 @@
               "variant": "16a-socket"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/gb-1002/16a-plug-front.svg",
+              "title": "GB 1002 16 A plug (male), earth at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "gb-1002-2024-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -6630,7 +6824,21 @@
             "ac-1ph-16a"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/gb-1002/16a-socket-front.svg",
+              "title": "GB 1002 16 A socket-outlet (female), earth at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "gb-1002-2024-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "gb-1002",
@@ -6840,7 +7048,7 @@
           "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
           "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
           "The unearthed two-pin plugs of GB 1002 are not modelled.",
-          "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
+          "The plug faces are drawn from figure 3 and the socket-outlet faces from figure 4 of GB 1002-2024, with the line and neutral sides of clause 4.1.4. Body outlines are not to scale.",
           "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
         ]
       }
@@ -7889,7 +8097,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-125a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 125 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -7933,7 +8155,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-125a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 125 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-125a-3p-n-e-6h",
@@ -7987,7 +8223,21 @@
               "variant": "appliance-inlet"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-125a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 125 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-125a-3p-n-e-6h",
@@ -8036,7 +8286,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-125a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 125 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-125a-3p-n-e-6h",
@@ -8218,7 +8482,7 @@
         "notes": [
           "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
-          "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
+          "Both faces are drawn to scale from IEC 60309-2 edition 4.2: the plug and appliance inlet from standard sheets 2-II and 2-IV, the socket-outlet and connector from sheets 2-I and 2-III, minor ribs and grooves left out. The optional pilot pin is not drawn on the plug; its hole is on the socket face.",
           "The EVicons icon is not attached: it does not show the optional pilot contact."
         ]
       }
@@ -8305,7 +8569,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-16a-2p-e-6h/plug-front.svg",
+              "title": "IEC 60309 16 A 2P+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -8460,7 +8738,21 @@
             "ac-1ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-16a-2p-e-6h/plug-front.svg",
+              "title": "IEC 60309 16 A 2P+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-16a-2p-e-6h",
@@ -8688,7 +8980,7 @@
           "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
-          "No plug or appliance-inlet drawing: no cited source depicts the pin face with the poles identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
+          "The plug and appliance-inlet face is drawn to scale from standard sheets 2-II and 2-IV of IEC 60309-2 edition 4.2, which show the pin face; it is not derived from the socket face.",
           "The line position (next to the earth clockwise, looking into the socket-outlet) is confirmed by standard sheet 2-I of IEC 60309-2:2012. The drawing labels the poles P1/P2 as stored in the data."
         ]
       }
@@ -8791,7 +9083,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-16a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 16 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -8976,7 +9282,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-16a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 16 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-16a-3p-n-e-6h",
@@ -9208,7 +9528,7 @@
           "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
-          "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring)."
+          "The plug and appliance-inlet face is drawn to scale from standard sheets 2-II and 2-IV of IEC 60309-2 edition 4.2, which show the pin face; it is not derived from the socket face."
         ]
       }
     },
@@ -9298,7 +9618,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-2p-e-6h/plug-front.svg",
+              "title": "IEC 60309 32 A 2P+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -9332,6 +9666,19 @@
           ],
           "matesWith": [],
           "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-2p-e-6h/socket-front.svg",
+              "title": "IEC 60309 32 A 2P+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            },
             {
               "kind": "icon",
               "file": "icons/evicons/plug-cee-blue.svg",
@@ -9386,7 +9733,21 @@
               "variant": "appliance-inlet"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-2p-e-6h/socket-front.svg",
+              "title": "IEC 60309 32 A 2P+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-32a-2p-e-6h",
@@ -9423,7 +9784,21 @@
             "ac-1ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-2p-e-6h/plug-front.svg",
+              "title": "IEC 60309 32 A 2P+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-32a-2p-e-6h",
@@ -9600,7 +9975,7 @@
           "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "OpenStreetMap socket:cee_blue is documented for 16 A only and is not mapped.",
-          "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
+          "Both faces are drawn to scale from IEC 60309-2 edition 4.2: the plug and appliance inlet from standard sheets 2-II and 2-IV, the socket-outlet and connector from sheets 2-I and 2-III, minor ribs and grooves left out."
         ]
       }
     },
@@ -9700,7 +10075,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 32 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -9744,6 +10133,19 @@
           ],
           "matesWith": [],
           "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 32 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            },
             {
               "kind": "icon",
               "file": "icons/evicons/plug-cee-red.svg",
@@ -9808,7 +10210,21 @@
               "variant": "appliance-inlet"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 32 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-32a-3p-n-e-6h",
@@ -9855,7 +10271,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-32a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 32 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-32a-3p-n-e-6h",
@@ -10078,7 +10508,7 @@
         "notes": [
           "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
-          "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
+          "Both faces are drawn to scale from IEC 60309-2 edition 4.2: the plug and appliance inlet from standard sheets 2-II and 2-IV, the socket-outlet and connector from sheets 2-I and 2-III, minor ribs and grooves left out."
         ]
       }
     },
@@ -10179,7 +10609,21 @@
               "variant": "connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-63a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 63 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -10223,7 +10667,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-63a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 63 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-63a-3p-n-e-6h",
@@ -10277,7 +10735,21 @@
               "variant": "appliance-inlet"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-63a-3p-n-e-6h/socket-front.svg",
+              "title": "IEC 60309 63 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-63a-3p-n-e-6h",
@@ -10326,7 +10798,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-60309-63a-3p-n-e-6h/plug-front.svg",
+              "title": "IEC 60309 63 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "iec-60309-2-2012-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-60309-63a-3p-n-e-6h",
@@ -10559,7 +11045,7 @@
           "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
           "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "OCPI, DATEX II and eMIP call this size 64 A. IEC 60309-2 has no such size (series I: 16, 32, 63 and 125 A; series II: 20, 30, 60 and 100 A), so their values are aliases of 63 A. The rating stays 63 A.",
-          "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
+          "Both faces are drawn to scale from IEC 60309-2 edition 4.2: the plug and appliance inlet from standard sheets 2-II and 2-IV, the socket-outlet and connector from sheets 2-I and 2-III, minor ribs and grooves left out. The optional pilot pin is not drawn on the plug; its hole is on the socket face.",
           "The EVicons icon is not attached: it does not show the optional pilot contact."
         ]
       }
@@ -12593,7 +13079,21 @@
               "variant": "vehicle-connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-62196-6/vehicle-inlet-front.svg",
+              "title": "IEC 62196-6 (Type 6) vehicle inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-6-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -12646,7 +13146,21 @@
             "dc"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-62196-6/vehicle-connector-front.svg",
+              "title": "IEC 62196-6 (Type 6) vehicle connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-6-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-62196-6",
@@ -12785,7 +13299,7 @@
           "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
           "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
           "The inlet has the pins and the connector the contact tubes, as drawn on the standard sheets of IS 17017-2-6. Wikipedia states the opposite, without a citation.",
-          "No face is drawn yet: standard sheets 6-a and 6-b of IS 17017-2-6 give the layout and dimensions."
+          "The inlet face is drawn from standard sheet 6-a and the connector face from sheet 6-b of IS 17017-2-6; secondary outlines are simplified."
         ]
       }
     },
@@ -13503,7 +14017,21 @@
               "variant": "socket-outlet"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-62196-type-2/plug-front.svg",
+              "title": "IEC 62196 Type 2 plug (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-2-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -13557,7 +14085,21 @@
             "ac-3ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/iec-62196-type-2/socket-outlet-front.svg",
+              "title": "IEC 62196 Type 2 socket-outlet (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "to_scale",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-2-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "iec-62196-type-2",
@@ -13953,13 +14495,22 @@
           "url": "https://docs.rs-online.com/9162/A700000013579467.pdf",
           "accessed": "2026-11-08",
           "note": "Used for the inlet face layout only."
+        },
+        {
+          "id": "is-17017-2-2-text",
+          "title": "IS 17017 (Part 2/Sec 2):2020: foreword and standard sheets 2-IIa and 2-IIb",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
+          "type": "standard",
+          "url": "https://archive.org/details/gov.in.is.17017.2.2.2020",
+          "accessed": "2026-12-31",
+          "note": "Its foreword says that most requirements correspond to IEC 62196-2:2016. Used for the geometry of the faces; facts only."
         }
       ],
       "verification": {
         "status": "verified",
         "lastVerified": "2026-11-08",
         "notes": [
-          "The socket-outlet contact gender is inferred from its mating with the male plug.",
+          "The plug and socket-outlet faces are drawn to scale from standard sheets 2-IIb and 2-IIa of IS 17017-2-2:2020, which follows IEC 62196-2:2016; the sheets of the 2025 edition of IEC 62196-2 were not reviewed. They confirm the contact tubes of the socket-outlet.",
           "Proximity pilot resistor coding (cable current capability) is not recorded yet: the normative IEC 61851-1 table was not reviewed."
         ]
       }
@@ -15243,7 +15794,21 @@
               "variant": "vehicle-connector"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/is-17017-2-7/vehicle-inlet-front.svg",
+              "title": "IS 17017-2-7 (Type 7) vehicle inlet (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-7-text"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -15307,7 +15872,21 @@
             "dc"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/is-17017-2-7/vehicle-connector-front.svg",
+              "title": "IS 17017-2-7 (Type 7) vehicle connector (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "is-17017-2-7-text"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "is-17017-2-7",
@@ -15451,7 +16030,7 @@
         "notes": [
           "The inlet has the pins and the connector the contact tubes, as drawn on standard sheets 7A and 7B. Wikipedia states the opposite, without a citation.",
           "Frequency is not stated by the standard text reviewed.",
-          "No face is drawn yet: standard sheets 7A and 7B give the layout and dimensions."
+          "The inlet face is drawn from standard sheet 7A and the connector face from sheet 7B; secondary outlines are simplified."
         ]
       }
     },
@@ -16268,7 +16847,22 @@
               "note": "Polarised and unpolarised 1-15P plugs fit; the ground hole stays unused."
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-1-15/1-15p-plug-front.svg",
+              "title": "NEMA 1-15P plug (male), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -16296,7 +16890,22 @@
             "ac-1ph"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-1-15/1-15r-receptacle-front.svg",
+              "title": "NEMA 1-15R receptacle (female), mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-1-15",
@@ -16502,6 +17111,15 @@
           "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
           "accessed": "2026-12-31",
           "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
+        },
+        {
+          "id": "hubbell-nema-chart",
+          "title": "NEMA configuration charts",
+          "publisher": "Hubbell Wiring Device-Kellems",
+          "type": "manufacturer",
+          "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
+          "accessed": "2026-12-31",
+          "note": "Face diagrams of the 1-15P and 1-15R, with the neutral (W) marked."
         }
       ],
       "verification": {
@@ -16513,7 +17131,7 @@
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
           "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
-          "No front view is drawn yet: WD 6-2016 fixes a polarised receptacle face; older unpolarised receptacles are not in it."
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. Only the polarised versions are drawn; older unpolarised receptacles are not in WD 6-2016."
         ]
       }
     },
@@ -16596,7 +17214,22 @@
               "variant": "10-30r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-10-30/10-30p-plug-front.svg",
+              "title": "NEMA 10-30P plug (male), neutral at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -16629,7 +17262,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-10-30/10-30r-receptacle-front.svg",
+              "title": "NEMA 10-30R receptacle (female), neutral at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-10-30",
@@ -16821,7 +17469,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions, except the distance of the L-shaped neutral, taken from the 10-50. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series."
@@ -16907,7 +17555,22 @@
               "variant": "10-50r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-10-50/10-50p-plug-front.svg",
+              "title": "NEMA 10-50P plug (male), neutral at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -16940,7 +17603,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-10-50/10-50r-receptacle-front.svg",
+              "title": "NEMA 10-50R receptacle (female), neutral at the top, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-10-50",
@@ -17132,7 +17810,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series."
@@ -17219,7 +17897,22 @@
               "variant": "14-30r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-14-30/14-30p-plug-front.svg",
+              "title": "NEMA 14-30P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -17256,7 +17949,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-14-30/14-30r-receptacle-front.svg",
+              "title": "NEMA 14-30R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-14-30",
@@ -17465,7 +18173,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -17556,7 +18264,22 @@
               "variant": "14-50r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-14-50/14-50p-plug-front.svg",
+              "title": "NEMA 14-50P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -17593,7 +18316,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-14-50/14-50r-receptacle-front.svg",
+              "title": "NEMA 14-50R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-14-50",
@@ -17810,7 +18548,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart marks the hot contacts X and Y, labelled L1 and L2 here.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -18305,7 +19043,22 @@
               "variant": "5-20r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-5-20/5-20p-plug-front.svg",
+              "title": "NEMA 5-20P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -18344,7 +19097,22 @@
               "variant": "5-15p-plug"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-5-20/5-20r-receptacle-front.svg",
+              "title": "NEMA 5-20R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-5-20",
@@ -18556,7 +19324,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -18636,7 +19404,22 @@
               "variant": "6-15r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-15/6-15p-plug-front.svg",
+              "title": "NEMA 6-15P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-6-20",
@@ -18673,7 +19456,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-15/6-15r-receptacle-front.svg",
+              "title": "NEMA 6-15R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-6-15",
@@ -18829,7 +19627,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -18915,7 +19713,22 @@
               "variant": "6-20r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-20/6-20p-plug-front.svg",
+              "title": "NEMA 6-20P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -18952,7 +19765,22 @@
               "variant": "6-15p-plug"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-20/6-20r-receptacle-front.svg",
+              "title": "NEMA 6-20R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-6-20",
@@ -19108,7 +19936,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -19188,7 +20016,22 @@
               "variant": "6-30r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-30/6-30p-plug-front.svg",
+              "title": "NEMA 6-30P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -19220,7 +20063,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-30/6-30r-receptacle-front.svg",
+              "title": "NEMA 6-30R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-6-30",
@@ -19411,7 +20269,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -19491,7 +20349,22 @@
               "variant": "6-50r-receptacle"
             }
           ],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-50/6-50p-plug-front.svg",
+              "title": "NEMA 6-50P plug (male), ground pin down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": []
         },
         {
@@ -19523,7 +20396,22 @@
             "ac-split-phase"
           ],
           "matesWith": [],
-          "visuals": [],
+          "visuals": [
+            {
+              "kind": "front_view",
+              "file": "connectors/nema-6-50/6-50r-receptacle-front.svg",
+              "title": "NEMA 6-50R receptacle (female), ground hole down, mating face",
+              "orientation": "mating_face",
+              "accuracy": "schematic",
+              "provenance": "original",
+              "author": "OpenPlugDB contributors",
+              "license": "CC-BY-4.0",
+              "basedOn": [
+                "nema-wd-6-2016",
+                "hubbell-nema-chart"
+              ]
+            }
+          ],
           "matedBy": [
             {
               "family": "nema-6-50",
@@ -19714,7 +20602,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "The plug and receptacle faces each follow their own diagram of the Hubbell NEMA chart, rotated 180° to show the ground down like the 5-15 drawings; proportions follow the WD 6-2016 dimensions. Body outlines are not to scale. The chart does not tell the two hot contacts apart: the drawings put L1 on the left by convention, on both faces.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -19973,7 +20861,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "No face is drawn: the shapes of the curved blades and slots are not recorded from the figure of WD 6-2016.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -20219,7 +21107,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "No face is drawn: the shapes of the curved blades and slots are not recorded from the figure of WD 6-2016.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -20465,7 +21353,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The rating and the contact positions were checked on the configuration chart of ANSI/NEMA WD 6-2016; its dimensioned figure was not transcribed.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "No face is drawn: the shapes of the curved blades and slots are not recorded from the figure of WD 6-2016.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]
@@ -20736,7 +21624,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "The 30 A rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016. Its 120 V differs from the 125 V marked on receptacles, which is the rated voltage kept here.",
-          "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+          "No face is drawn: which way each 45° blade leans is not recorded from the figure of WD 6-2016, and the Hubbell chart does not show this configuration.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
         ]

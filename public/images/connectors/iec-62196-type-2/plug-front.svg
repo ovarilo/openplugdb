@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 62196 Type 2 plug (male), mating face</title>
+  <desc id="desc">Front view looking at the pins, drawn to scale, flat edge at the top. Top row: PP left, CP right (3 mm pins, 16 mm apart). Middle row: L1, PE, N (6 mm pins, 16 mm between centres). Bottom row: L2, L3 (16 mm apart). Filled circles are pins (male contacts). The two lines are the outer (56 mm) and inner (51 mm) edges of the shroud.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M62.5 20 H137.5 A34.9 34.9 0 0 1 166.4 35.4 A80 80 0 1 1 33.6 35.4 A34.9 34.9 0 0 1 62.5 20 Z"/>
+  </g>
+  <g fill="none" stroke="#1c2430" stroke-width="1">
+    <path d="M63 27.1 H137 A28.6 28.6 0 0 1 160.9 40 A72.9 72.9 0 1 1 39.1 40 A28.6 28.6 0 0 1 63 27.1 Z"/>
+  </g>
+  <g fill="#1c2430">
+    <circle cx="77.1" cy="48" r="4.3"/>
+    <circle cx="122.9" cy="48" r="4.3"/>
+    <circle cx="54.3" cy="80" r="8.6"/>
+    <circle cx="100" cy="80" r="8.6"/>
+    <circle cx="145.7" cy="80" r="8.6"/>
+    <circle cx="77.1" cy="119.7" r="8.6"/>
+    <circle cx="122.9" cy="119.7" r="8.6"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#ffffff">
+    <text x="54.3" y="80">L1</text>
+    <text x="100" y="80">PE</text>
+    <text x="145.7" y="80">N</text>
+    <text x="77.1" y="119.7">L2</text>
+    <text x="122.9" y="119.7">L3</text>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="67.1" y="48" text-anchor="end">PP</text>
+    <text x="132.9" y="48" text-anchor="start">CP</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 14-50R receptacle (female), ground hole down, mating face</title>
+  <desc id="desc">Schematic front view looking into the receptacle, with the ground hole down. Straight vertical neutral slot at the top, vertical hot slots L1 left and L2 right, ground hole at the bottom. Outlined shapes are slots and holes (female contacts), drawn slightly larger than the blades. Proportions follow hot slots 34.9 mm between centres, 12.7 mm by 2.5 mm, a 7.9 mm ground contact 17.4 mm from their line, and a neutral 30.9 mm from the ground. The body outline is not to scale; the ground hole is simplified to a circle. L1 and L2 are the X and Y terminals of the cited chart.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <rect x="25" y="17" width="150" height="160" rx="24"/>
+    <path d="M94.9 44.9 L94.9 84.8 L105.1 84.8 L105.1 44.9 Z"/>
+    <path d="M44.3 84.1 L44.3 123.9 L54.5 123.9 L54.5 84.1 Z"/>
+    <path d="M145.5 84.1 L145.5 123.9 L155.7 123.9 L155.7 84.1 Z"/>
+    <circle cx="100" cy="154.5" r="11.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="100" y="36.8">N</text>
+    <text x="64.4" y="104">L1</text>
+    <text x="135.6" y="104">L2</text>
+    <text x="100" y="134.5">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

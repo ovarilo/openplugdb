@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 62196-6 (Type 6) vehicle connector (female), mating face</title>
+  <desc id="desc">Schematic front view looking into the contacts, key at the bottom. DC+ left and DC− right, 20.7 mm apart. Signal contacts: CAN-H at the top, CP upper left, CAN-L upper right, AUX+ above and AUX− below the DC line. Rings are contact tubes (female contacts). Positions and outline follow standard sheet 6-b, which names CAN-H, CAN-L, AUX+ and AUX− COM1, COM2, AUX1 and AUX2; the signal contacts are slightly enlarged and the depth of the key is approximate.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M42.9 47.2 A67 67 0 0 1 157.1 47.2 A146.8 146.8 0 0 1 177.3 103.3 A43.6 43.6 0 0 1 168.8 135.8 A85.8 85.8 0 0 1 113.2 168.1 V182 H86.8 V168.1 A85.8 85.8 0 0 1 31.2 135.8 A43.6 43.6 0 0 1 22.7 103.3 A146.8 146.8 0 0 1 42.9 47.2 Z"/>
+    <circle cx="65.8" cy="109.4" r="10.4"/>
+    <circle cx="134.2" cy="109.4" r="10.4"/>
+  </g>
+  <g fill="none" stroke="#1c2430" stroke-width="2">
+    <circle cx="100" cy="48.6" r="3.6"/>
+    <circle cx="70.8" cy="65.8" r="3.6"/>
+    <circle cx="129.2" cy="65.8" r="3.6"/>
+    <circle cx="100" cy="82" r="3.6"/>
+    <circle cx="100" cy="136.8" r="3.6"/>
+  </g>
+  <g fill="none" stroke="#1c2430" stroke-width="1">
+    <path d="M132.2 62.8 L160 37.4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="65.8" y="127.4">DC+</text>
+    <text x="134.2" y="127.4">DC−</text>
+    <text x="100" y="65.1">CAN-H</text>
+    <text x="100" y="99">AUX+</text>
+    <text x="100" y="119.8">AUX−</text>
+    <text x="62.8" y="65.8" text-anchor="end">CP</text>
+    <text x="162" y="34.4" text-anchor="start">CAN-L</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

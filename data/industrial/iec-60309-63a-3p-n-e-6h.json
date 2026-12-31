@@ -89,7 +89,19 @@
           "variant": "connector"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-63a-3p-n-e-6h/plug-front.svg",
+          "title": "IEC 60309 63 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     },
     {
       "id": "socket-outlet",
@@ -130,7 +142,19 @@
       ],
       "electricalProfiles": ["ac-3ph"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-63a-3p-n-e-6h/socket-front.svg",
+          "title": "IEC 60309 63 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     },
     {
       "id": "connector",
@@ -176,7 +200,19 @@
           "variant": "appliance-inlet"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-63a-3p-n-e-6h/socket-front.svg",
+          "title": "IEC 60309 63 A 3P+N+E 6h socket-outlet and connector (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     },
     {
       "id": "appliance-inlet",
@@ -215,7 +251,19 @@
       "mechanicalNotes": ["A pilot contact in the centre, shorter than the others, is optional."],
       "electricalProfiles": ["ac-3ph"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-63a-3p-n-e-6h/plug-front.svg",
+          "title": "IEC 60309 63 A 3P+N+E 6h plug and appliance inlet (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -423,7 +471,7 @@
       "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
       "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
       "OCPI, DATEX II and eMIP call this size 64 A. IEC 60309-2 has no such size (series I: 16, 32, 63 and 125 A; series II: 20, 30, 60 and 100 A), so their values are aliases of 63 A. The rating stays 63 A.",
-      "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
+      "Both faces are drawn to scale from IEC 60309-2 edition 4.2: the plug and appliance inlet from standard sheets 2-II and 2-IV, the socket-outlet and connector from sheets 2-I and 2-III, minor ribs and grooves left out. The optional pilot pin is not drawn on the plug; its hole is on the socket face.",
       "The EVicons icon is not attached: it does not show the optional pilot contact."
     ]
   }

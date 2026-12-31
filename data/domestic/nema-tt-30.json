@@ -226,7 +226,7 @@
     "lastVerified": "2026-12-31",
     "notes": [
       "The 30 A rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016. Its 120 V differs from the 125 V marked on receptacles, which is the rated voltage kept here.",
-      "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
+      "No face is drawn: which way each 45° blade leans is not recorded from the figure of WD 6-2016, and the Hubbell chart does not show this configuration.",
       "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
       "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
     ]

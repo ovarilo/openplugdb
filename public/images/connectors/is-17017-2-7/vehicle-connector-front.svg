@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IS 17017-2-7 (Type 7) vehicle connector (female), mating face</title>
+  <desc id="desc">Schematic front view looking into the contacts, flat side at the top. Top row: CP, PP, CAN+, CAN−. Middle row: L, PE, N. Bottom row: DC+, DC−. Each label is below its contact. Rings are contact tubes (female contacts), to the diameters and positions of standard sheet 7B. The outline is the 40.1 mm body, simplified.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M61.5 24 H138.5 A18 18 0 0 1 149.6 27.9 A80 80 0 1 1 50.4 27.9 A18 18 0 0 1 61.5 24 Z"/>
+    <circle cx="58.1" cy="90.6" r="8"/>
+    <circle cx="100" cy="90.6" r="8"/>
+    <circle cx="141.9" cy="90.6" r="8"/>
+    <circle cx="78.1" cy="128.5" r="8"/>
+    <circle cx="121.9" cy="128.5" r="8"/>
+  </g>
+  <g fill="none" stroke="#1c2430" stroke-width="2">
+    <circle cx="60.1" cy="56.7" r="4"/>
+    <circle cx="86.6" cy="56.7" r="4"/>
+    <circle cx="113.4" cy="56.7" r="4"/>
+    <circle cx="139.9" cy="56.7" r="4"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="60.1" y="70.7">CP</text>
+    <text x="86.6" y="70.7">PP</text>
+    <text x="112.4" y="70.7">CAN+</text>
+    <text x="143.9" y="70.7">CAN−</text>
+    <text x="58.1" y="107.1">L</text>
+    <text x="100" y="107.1">PE</text>
+    <text x="141.9" y="107.1">N</text>
+    <text x="78.1" y="145">DC+</text>
+    <text x="121.9" y="145">DC−</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

@@ -128,7 +128,19 @@
       "mechanicalNotes": ["Station end of a detachable charging cable; mode 3 only."],
       "electricalProfiles": ["ac-1ph", "ac-3ph"],
       "matesWith": [{ "family": "iec-62196-type-2", "variant": "socket-outlet" }],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-62196-type-2/plug-front.svg",
+          "title": "IEC 62196 Type 2 plug (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-2-text"]
+        }
+      ]
     },
     {
       "id": "socket-outlet",
@@ -148,7 +160,19 @@
       "mechanicalNotes": ["Charging-station socket-outlet; mode 3 only."],
       "electricalProfiles": ["ac-1ph", "ac-3ph"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-62196-type-2/socket-outlet-front.svg",
+          "title": "IEC 62196 Type 2 socket-outlet (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-2-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -403,13 +427,22 @@
       "url": "https://docs.rs-online.com/9162/A700000013579467.pdf",
       "accessed": "2026-11-08",
       "note": "Used for the inlet face layout only."
+    },
+    {
+      "id": "is-17017-2-2-text",
+      "title": "IS 17017 (Part 2/Sec 2):2020: foreword and standard sheets 2-IIa and 2-IIb",
+      "publisher": "Bureau of Indian Standards (via Internet Archive)",
+      "type": "standard",
+      "url": "https://archive.org/details/gov.in.is.17017.2.2.2020",
+      "accessed": "2026-12-31",
+      "note": "Its foreword says that most requirements correspond to IEC 62196-2:2016. Used for the geometry of the faces; facts only."
     }
   ],
   "verification": {
     "status": "verified",
     "lastVerified": "2026-11-08",
     "notes": [
-      "The socket-outlet contact gender is inferred from its mating with the male plug.",
+      "The plug and socket-outlet faces are drawn to scale from standard sheets 2-IIb and 2-IIa of IS 17017-2-2:2020, which follows IEC 62196-2:2016; the sheets of the 2025 edition of IEC 62196-2 were not reviewed. They confirm the contact tubes of the socket-outlet.",
       "Proximity pilot resistor coding (cable current capability) is not recorded yet: the normative IEC 61851-1 table was not reviewed."
     ]
   }

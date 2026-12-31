@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 62196 Type 2 socket-outlet (female), mating face</title>
+  <desc id="desc">Front view looking into the contacts, drawn to scale, flat edge at the top. Top row: CP left, PP right (16 mm apart). Middle row: N, PE, L1 (16 mm between centres). Bottom row: L3, L2 (16 mm apart). Rings are contact tubes (female contacts) for 6 mm power pins and 3 mm pilot pins. The outline is the 52.2 mm opening; shutters are not drawn.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M59.8 20 H140.2 A31.6 31.6 0 0 1 166.4 34 A80 80 0 1 1 33.6 34 A31.6 31.6 0 0 1 59.8 20 Z"/>
+    <circle cx="75.5" cy="44.2" r="4.6"/>
+    <circle cx="124.5" cy="44.2" r="4.6"/>
+    <circle cx="51" cy="78.5" r="9.2"/>
+    <circle cx="100" cy="78.5" r="9.2"/>
+    <circle cx="149" cy="78.5" r="9.2"/>
+    <circle cx="75.5" cy="121.1" r="9.2"/>
+    <circle cx="124.5" cy="121.1" r="9.2"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="65.5" y="44.2" text-anchor="end">CP</text>
+    <text x="134.5" y="44.2" text-anchor="start">PP</text>
+    <text x="51" y="78.5">N</text>
+    <text x="100" y="78.5">PE</text>
+    <text x="149" y="78.5">L1</text>
+    <text x="75.5" y="121.1">L3</text>
+    <text x="124.5" y="121.1">L2</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

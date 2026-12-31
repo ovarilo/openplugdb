@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 60309 125 A 3P+N+E 6h plug and appliance inlet (male), mating face</title>
+  <desc id="desc">Front view looking at the pins, drawn to scale with the key at the bottom (6 h). Earth pin (PE, larger) at 6 h, N lower left, L3 upper left, L2 upper right and L1 lower right, evenly spaced on a 42.5 mm circle. Filled circles are pins (male contacts): 10 mm, earth 12 mm. The two circles are the outer (81.5 mm) and inner (72.5 mm) edges of the shroud; 87.5 mm high with the key. The optional pilot pin in the centre is not drawn.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M92.6 164.5 A75.4 75.4 0 1 1 107.4 164.5 V168.6 A7.4 7.4 0 0 1 92.6 168.6 Z"/>
+    <circle cx="100" cy="89.4" r="67.1"/>
+  </g>
+  <g fill="#1c2430">
+    <circle cx="62.6" cy="101.6" r="9.3"/>
+    <circle cx="76.9" cy="57.6" r="9.3"/>
+    <circle cx="123.1" cy="57.6" r="9.3"/>
+    <circle cx="137.4" cy="101.6" r="9.3"/>
+    <circle cx="100" cy="128.8" r="11.1"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#ffffff">
+    <text x="62.6" y="101.6">N</text>
+    <text x="76.9" y="57.6">L3</text>
+    <text x="123.1" y="57.6">L2</text>
+    <text x="137.4" y="101.6">L1</text>
+    <text x="100" y="128.8">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

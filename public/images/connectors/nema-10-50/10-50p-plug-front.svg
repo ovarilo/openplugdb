@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 10-50P plug (male), neutral at the top, mating face</title>
+  <desc id="desc">Schematic front view looking at the blades, with the neutral at the top. Straight vertical neutral blade at the top; the two hot blades below it in a V, L1 left and L2 right. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow hot blades 23.4 mm between centres at 45°, 12.7 mm by 2.5 mm, and a neutral 20.2 mm above their centre line. The body outline is not to scale. L1 and L2 are the X and Y terminals of the cited chart.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <circle cx="100" cy="97" r="80"/>
+  </g>
+  <g fill="#1c2430">
+    <path d="M96.2 46.4 L96.2 84.5 L103.8 84.5 L103.8 46.4 Z"/>
+    <path d="M81 136.8 L54.1 109.9 L48.8 115.2 L75.7 142.1 Z"/>
+    <path d="M145.9 109.9 L119 136.8 L124.3 142.1 L151.2 115.2 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="114" y="65.4">N</text>
+    <text x="54.9" y="143">L1</text>
+    <text x="145.1" y="143">L2</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>
