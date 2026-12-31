@@ -136,7 +136,7 @@
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
       "sourceRefs": ["iec-62196-2-2025-sample", "wikipedia-type-3"],
-      "confidence": "high"
+      "confidence": "medium"
     }
   ],
   "mappings": {

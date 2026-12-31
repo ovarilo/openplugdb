@@ -131,6 +131,14 @@ optional `variants` restriction and a `note`. Allowed values live in `mappings/<
 
 `match` compares the external value with the family (or the listed variants): `broader` when the value
 covers more than the family, `narrower` when it covers only part of its use, such as one voltage.
+`exact` means that the value identifies the same physical interface. It does not import the ratings
+that the external name suggests: ratings always come from `electricalProfiles`.
+
+**63 A and 64.** OCPI (`IEC_60309_2_three_64`), DATEX II (`iec60309x2three64`) and eMIP (`36`, and
+`30` in the footprint list) name a 64 A size of the red IEC 60309 connector. The reviewed sources
+only have 16, 32, 63 and 125 A sizes, so these values are aliases of `iec-60309-63a-3p-n-e-6h`,
+mapped as `exact` with a note. When importing, read the rating as 63 A; when exporting, write the
+external value unchanged. `tests/coverage.test.ts` checks both directions.
 
 eMIP has two numberings that must not be mixed. `ConnectorTypeValue` (static data) often adds a phase
 count or a voltage to the connector, hence its `narrower` matches. `ConnectorTypeFootprint` (charge

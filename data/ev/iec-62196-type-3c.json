@@ -150,7 +150,7 @@
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; it does not say which of these apply to the seven-contact version.",
+        "IEC 62196-2:2025 clause 6 rates Type 3 at 250 V, 16 or 32 A single-phase; Schneider Electric gives 32 A for the seven-pin connector.",
         "Single-phase charging uses contacts L1 and N."
       ],
       "contactFunctions": {
@@ -162,7 +162,7 @@
       },
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
-      "sourceRefs": ["iec-62196-2-2025-sample"],
+      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
       "confidence": "medium"
     },
     {
@@ -180,12 +180,12 @@
       },
       "current": {
         "qualifier": "max",
-        "value": 63
+        "value": 32
       },
       "frequencyHz": null,
       "maxPowerKw": null,
       "conditions": [
-        "Rated currents defined for three-phase Type 3 accessories: 32 or 63 A at 480 V (standard sheet 2-IIIc: 63 A, two pilot contacts)."
+        "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
       ],
       "contactFunctions": {
         "L1": "line",
@@ -198,8 +198,8 @@
       },
       "standardRef": "iec-62196-2",
       "jurisdiction": null,
-      "sourceRefs": ["iec-62196-2-2025-sample"],
-      "confidence": "high"
+      "sourceRefs": ["iec-62196-2-2025-sample", "schneider-ev-connection"],
+      "confidence": "medium"
     }
   ],
   "mappings": {
@@ -320,6 +320,15 @@
       "note": "Type 3 ratings, contact positions and the title of each standard sheet; the sheets themselves are not in the sample."
     },
     {
+      "id": "schneider-ev-connection",
+      "title": "Connection system for EV charging stations (in French), comparison of connector types 1, 2 and 3",
+      "publisher": "Schneider Electric (via Éduscol STI)",
+      "type": "manufacturer",
+      "url": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/techniques/928/928-systeme-raccordement-borne-de-recharge.pdf",
+      "accessed": "2026-12-31",
+      "note": "Type 3 with seven pins, single- or three-phase, 32 A, 500 V, with shutters; it does not use the name 3C."
+    },
+    {
       "id": "wikipedia-type-3",
       "title": "Type 3 connector",
       "publisher": "Wikipedia",
@@ -334,6 +343,7 @@
     "lastVerified": "2026-12-31",
     "notes": [
       "IEC 62196-2 does not use the name 3C in the sample reviewed: sheet 2-IIIc is taken as Type 3C because both are three-phase with seven contacts.",
+      "Voltages differ between sources: 250 V and 480 V in IEC 62196-2, 500 V in the Schneider Electric document. The IEC values are kept.",
       "The vehicle side (vehicle connector and inlet) is not modelled: the reviewed sources do not describe it.",
       "Standard sheet 2-IIIb (32 A, 250 V, single-phase, two pilot contacts, no L2 or L3) is not modelled.",
       "Contact 7 is named \"PP or CS\" in IEC 62196-2; it is recorded as PP.",

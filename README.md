@@ -16,7 +16,8 @@ No backend, no database, no external service. Target site: <https://openplugdb.o
 
 The dataset covers 63 families: current and historical EV charging connectors, the domestic plug
 types A to O, NEMA power outlets, and representative industrial and appliance couplers. Every
-connector code of OCPI 2.3.0 has a family.
+connector code of OCPI 2.3.0 is mapped, three of them only approximately (`DOMESTIC_C`,
+`DOMESTIC_D` and `TESLA_S`).
 
 | Family                                        | Category   | Status     |
 | --------------------------------------------- | ---------- | ---------- |

@@ -4,6 +4,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadDataset, ROOT } from '../src/lib/dataset.ts';
+import { vocabularyCoverage } from '../src/lib/coverage.ts';
 import { compileSchema } from '../src/lib/schema.ts';
 import { checkSvg } from '../src/lib/svg.ts';
 import { DRAWINGS_DIR, ICONS_DIR, validateReferences } from '../src/lib/validate.ts';
@@ -66,4 +67,12 @@ if (issues.length > 0) {
 }
 console.log(
   `✓ ${dataset.families.length} families, ${variants} variants, ${referenced.size} SVG files, ${dataset.vocabularies.length} vocabularies: valid`,
+);
+
+const coverage = vocabularyCoverage(dataset, 'ocpi-2.3.0');
+const list = (values: string[]) =>
+  values.length > 0 ? `${values.length} (${values.join(', ')})` : '0';
+console.log(
+  `  OCPI 2.3.0 coverage: ${coverage.exact.length} exact, ${list(coverage.inexact)} approximate, ` +
+    `${list(coverage.unmapped)} unmapped, ${list(coverage.unlisted)} unlisted`,
 );

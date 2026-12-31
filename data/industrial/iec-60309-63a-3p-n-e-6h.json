@@ -248,21 +248,21 @@
       {
         "value": "IEC_60309_2_three_64",
         "match": "exact",
-        "note": "OCPI and other lists name the 63 A size 64."
+        "note": "Names the 63 A size (see docs/data-model.md)."
       }
     ],
     "ocpi-2.2.1": [
       {
         "value": "IEC_60309_2_three_64",
         "match": "exact",
-        "note": "OCPI and other lists name the 63 A size 64."
+        "note": "Names the 63 A size (see docs/data-model.md)."
       }
     ],
     "ocpi-2.3.0": [
       {
         "value": "IEC_60309_2_three_64",
         "match": "exact",
-        "note": "OCPI and other lists name the 63 A size 64."
+        "note": "Names the 63 A size (see docs/data-model.md)."
       }
     ],
     "openchargemap": [
@@ -288,7 +288,7 @@
       {
         "value": "iec60309x2three64",
         "match": "exact",
-        "note": "DATEX II names the 63 A size 64."
+        "note": "Names the 63 A size (see docs/data-model.md)."
       },
       {
         "value": "cee5",
@@ -300,7 +300,7 @@
       {
         "value": "iec60309x2three64",
         "match": "exact",
-        "note": "DATEX II names the 63 A size 64."
+        "note": "Names the 63 A size (see docs/data-model.md)."
       },
       {
         "value": "cee5",
@@ -318,7 +318,8 @@
     "emip-0.7.4": [
       {
         "value": "36",
-        "match": "exact"
+        "match": "exact",
+        "note": "Names the 63 A size (see docs/data-model.md)."
       },
       {
         "value": "6",
@@ -330,7 +331,8 @@
     "emip-0.7.4-footprint": [
       {
         "value": "30",
-        "match": "exact"
+        "match": "exact",
+        "note": "Names the 63 A size (see docs/data-model.md)."
       },
       {
         "value": "6",
@@ -399,7 +401,7 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "OCPI, DATEX II and eMIP call this size 64 A; no 64 A size was found in the reviewed sources, so their values are mapped to 63 A.",
+      "OCPI, DATEX II and eMIP call this size 64 A; no 64 A size was found in the reviewed sources (16, 32, 63 and 125 A), so their values are aliases of 63 A. The rating stays 63 A.",
       "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
       "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
       "The EVicons icon is not attached: it does not show the optional pilot contact."
