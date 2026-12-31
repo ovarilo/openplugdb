@@ -36,15 +36,16 @@ connector page shows icons in their own "Icons" block). See [Icons](#icons) belo
 
 ## Style
 
-| Element            | Rendering                                                            |
-| ------------------ | -------------------------------------------------------------------- |
-| Outline            | stroke `#1c2430`, width 3, no fill                                   |
-| Male contact (pin) | filled circle `#1c2430`, white label inside when it fits             |
-| Female contact     | ring (stroke `#1c2430`, width 3), dark label inside when it fits     |
-| Sexless contact    | filled bar (e.g. Schuko earthing clips)                              |
-| Labels             | `system-ui, sans-serif`, 10 px bold; small contacts labelled outside |
-| Caption            | "MATING FACE · MALE/FEMALE/MIXED", 9 px, `#5a6472`, at the bottom    |
-| Canvas             | `viewBox` 200 wide, no `width`/`height`, transparent background      |
+| Element            | Rendering                                                                                                 |
+| ------------------ | --------------------------------------------------------------------------------------------------------- |
+| Outline            | stroke `#1c2430`, width 3, no fill                                                                        |
+| Male contact (pin) | filled circle `#1c2430`, white label inside when it fits                                                  |
+| Female contact     | ring (stroke `#1c2430`, width 3), dark label inside when it fits                                          |
+| Sexless contact    | filled bar (e.g. Schuko earthing clips)                                                                   |
+| Labels             | `system-ui, sans-serif`, 10 px bold; small contacts labelled outside, with a 1 px leader line when needed |
+| Secondary outline  | stroke width 1 (inner edges, insulating tubes)                                                            |
+| Caption            | "MATING FACE · MALE/FEMALE/MIXED", 9 px, `#5a6472`, at the bottom                                         |
+| Canvas             | `viewBox` 200 wide, no `width`/`height`, transparent background                                           |
 
 Contact labels use the ids of the variant (`L1`, `N`, `PE`, `CP`, `PP`, `DC+`, `DC−`…). Unassigned
 positions use `L/N`. A face that carries male and female contacts together (`contactGender: mixed`,
@@ -56,15 +57,26 @@ the caption "MATING FACE · MIXED". The site shows drawings on a light plate in 
 `accuracy: schematic` means contact positions and the outline are correct **relative to each other**
 and follow the cited sources; dimensions are not to scale. When proportions follow published
 dimensions, the `<desc>` says which ones. `to_scale` is reserved for drawings built from the
-dimensional standard sheets. `basedOn` lists the source ids the drawing was checked against.
+dimensional standard sheets: every contact position, contact diameter and outline drawn follows the
+sheet at one scale, and the `<desc>` gives the main dimensions (the IEC 60309 faces, except the older
+16 A socket faces, and the Type 2 plug and socket-outlet). One approximate or enlarged element is
+enough to keep a drawing `schematic`, and its `<desc>` names that element. `basedOn` lists the source
+ids the drawing was checked against.
 
 A drawing is only published once the layout of that face is shown by a source depicting that face
 (not deduced by mirroring the opposite part), and its outline and proportions are backed by
 published dimensions or primary drawings. When the contact assignment relies on a single secondary
 source, the drawing may be published but the family's `verification.notes` say so (the line and
 neutral sides of BS 546 and BS 1363, for example). Faces without such support stay undrawn and are
-listed in the verification notes (in this iteration: the CCS2 DC and Type 1 vehicle connectors, the
-IEC 60309 plug and appliance-inlet faces, the CEE 7/4 plug, CHAdeMO, MCS and SI 32).
+listed in the verification notes. In this iteration:
+
+- EV: the CCS1 and Type 1 vehicle connectors, the GB/T connectors, plug and socket-outlet, Type 3A
+  and 3C, ChaoJi, MCS, the pantographs, Avcon, SAE J1773 and Tesla Roadster;
+- domestic: NEMA TT-30, SI 32, JIS C 8303, IRAM 2073, the Swiss T12, T15, T23 and T25, the Brazilian
+  NBR parts, the 16 A Italian parts, the AS/NZS 3112 plugs and 15 A socket, the CEE 7/4, CEE 7/6,
+  BS 546, IEC 60906-1, CEI 23-50 and DS 60884-2-D1 plugs, and the TIS 166 class II plug;
+- industrial: NEMA L5-30, L6-30 and L14-30, and AS/NZS 3123;
+- appliance: IEC 60320 C5 to C8, C15, C16, C19 and C20.
 
 ## Structural checks (`src/lib/svg.ts`)
 
