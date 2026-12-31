@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 6-50R receptacle (female), ground hole down, mating face</title>
+  <desc id="desc">Schematic front view looking into the receptacle, with the ground hole down. Narrow vertical hot slot left, wide vertical hot slot right, ground hole below. Outlined shapes are slots and holes (female contacts), drawn slightly larger than the blades. Proportions follow slots 25.4 mm between centres for blades of 12.7 mm and 8 mm and a 7.9 mm ground contact 20.6 mm from the blade line. The body outline is not to scale; the ground hole is simplified to a circle. The cited chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, the same for the plug and the receptacle, so that contacts with the same label mate.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <rect x="25" y="17" width="150" height="160" rx="24"/>
+    <path d="M56.7 58.5 L56.7 85.5 L67.2 85.5 L67.2 58.5 Z"/>
+    <path d="M132.8 51.5 L132.8 92.5 L143.3 92.5 L143.3 51.5 Z"/>
+    <circle cx="100" cy="133.8" r="11.9"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="44.9" y="72">L2</text>
+    <text x="155.1" y="72">L1</text>
+    <text x="100" y="153.8">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

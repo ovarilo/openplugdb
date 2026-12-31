@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 60309 16 A 2P+E 6h plug and appliance inlet (male), mating face</title>
+  <desc id="desc">Front view looking at the pins, drawn to scale with the key at the bottom (6 h). Earth pin (PE, larger) at 6 h, P2 upper left and P1 (L/+) upper right, evenly spaced on a 17.5 mm circle. Filled circles are pins (male contacts): 5 mm, earth 7 mm. The two circles are the outer (43.5 mm) and inner (37.9 mm) edges of the shroud; 47.0 mm high with the key.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M89.7 163.2 A75 75 0 1 1 110.3 163.2 V165.7 A10.3 10.3 0 0 1 89.7 165.7 Z"/>
+    <circle cx="100" cy="89" r="65.3"/>
+  </g>
+  <g fill="#1c2430">
+    <circle cx="73.9" cy="73.9" r="8.6"/>
+    <circle cx="126.1" cy="73.9" r="8.6"/>
+    <circle cx="100" cy="119.1" r="12.1"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#ffffff">
+    <text x="73.9" y="73.9">P2</text>
+    <text x="126.1" y="73.9">P1</text>
+    <text x="100" y="119.1">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

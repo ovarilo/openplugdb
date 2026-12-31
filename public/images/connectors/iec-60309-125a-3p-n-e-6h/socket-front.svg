@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">IEC 60309 125 A 3P+N+E 6h socket-outlet and connector (female), mating face</title>
+  <desc id="desc">Front view looking into the contacts, drawn to scale with the keyway at the bottom (6 h). Earth contact (PE, larger) at 6 h, L1 lower left, L2 upper left, L3 upper right and N lower right, evenly spaced on a 42.5 mm circle. Rings are entry holes (female contacts): 11 mm, earth 14 mm. The outer line is the 83.0 mm bore with its keyway, 89.5 mm high; the inner circle is the 71.0 mm insert. The central hole, 7 mm, receives the optional pilot pin.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M90.9 163.7 A75.1 75.1 0 1 1 109.1 163.7 V166.9 A9.1 9.1 0 0 1 90.9 166.9 Z"/>
+    <circle cx="100" cy="89.1" r="64.3"/>
+    <circle cx="63.4" cy="101" r="10"/>
+    <circle cx="77.4" cy="58" r="10"/>
+    <circle cx="122.6" cy="58" r="10"/>
+    <circle cx="136.6" cy="101" r="10"/>
+    <circle cx="100" cy="127.6" r="12.7"/>
+    <circle cx="100" cy="89.1" r="6.3"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="63.4" y="101">L1</text>
+    <text x="77.4" y="58">L2</text>
+    <text x="122.6" y="58">L3</text>
+    <text x="136.6" y="101">N</text>
+    <text x="100" y="127.6">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

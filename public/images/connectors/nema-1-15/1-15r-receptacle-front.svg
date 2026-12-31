@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 1-15R receptacle (female), mating face</title>
+  <desc id="desc">Schematic front view looking into the receptacle, with the contacts level. Polarised receptacle: taller neutral slot left, hot slot right. Outlined shapes are slots and holes (female contacts), drawn slightly larger than the blades. Proportions follow slots 12.7 mm between centres for blades of 6.4 mm (hot) and 7.9 mm (neutral). The body outline is not to scale.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <rect x="25" y="17" width="150" height="160" rx="24"/>
+    <path d="M68.7 78.9 L68.7 115.1 L78 115.1 L78 78.9 Z"/>
+    <path d="M122 82.1 L122 111.9 L131.3 111.9 L131.3 82.1 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="73.3" y="67">N</text>
+    <text x="126.7" y="70">L</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

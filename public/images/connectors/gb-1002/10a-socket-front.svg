@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">GB 1002 10 A socket-outlet (female), earth at the top, mating face</title>
+  <desc id="desc">Schematic front view looking into the socket-outlet, earth at the top. Vertical earth slot at the top, then the N slot lower left and the L slot lower right, set in a V at 120°. Outlined shapes are slots (female contacts). The slots follow the dimensions of GB 1002-2024: 7.3 mm by 2.0 mm, earth 10.3 mm and the two others 7.9 mm from the centre. The body outline is not to scale.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <rect x="25" y="17" width="150" height="160" rx="24"/>
+    <path d="M95.6 38.6 L95.6 70.7 L104.4 70.7 L104.4 38.6 Z"/>
+    <path d="M81.7 129.1 L65.7 101.3 L58.1 105.7 L74.1 133.5 Z"/>
+    <path d="M134.3 101.3 L118.3 129.1 L125.9 133.5 L141.9 105.7 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="116" y="54.7">PE</text>
+    <text x="56.9" y="125.4">N</text>
+    <text x="143.1" y="125.4">L</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>

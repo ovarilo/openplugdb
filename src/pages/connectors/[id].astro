@@ -128,8 +128,9 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
           <>
             <p class="muted small">
               Front views show the <strong>mating face</strong>: the side you see when looking straight at the part
-              before plugging it in. Male and female parts are drawn separately, never mirrored. Drawings are
-              schematic: contact positions are correct relative to each other, dimensions are not to scale.
+              before plugging it in. Male and female parts are drawn separately, never mirrored. Contact
+              positions are correct relative to each other. Drawings marked “schematic” are not to scale; those
+              marked “to scale” follow the dimensions of the standard sheets.
             </p>
             <div class="grid drawings">
               {drawings.map(({ visual, variant }) => (
@@ -141,7 +142,7 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
                     <strong>{variant.name}</strong>
                     <span class="muted small">
                       {ROLE_LABEL[variant.role]} · {variant.contactGender} contacts · {visual.kind.replace('_', ' ')} ·{' '}
-                      {visual.accuracy}
+                      {visual.accuracy === 'to_scale' ? 'to scale' : 'schematic'}
                     </span>
                     <span class="muted small">
                       {visual.provenance === 'original' ? 'Original drawing' : 'Third-party'} by {visual.author} ·{' '}

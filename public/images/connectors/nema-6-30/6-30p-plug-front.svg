@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 6-30P plug (male), ground pin down, mating face</title>
+  <desc id="desc">Schematic front view looking at the blades, with the ground pin down. Two horizontal hot blades in line, ground pin below the centre. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow blades 25.4 mm between centres, 12.7 mm by 2.5 mm, and a 7.9 mm ground contact 20.6 mm from the blade line. The body outline is not to scale; the ground pin is simplified to a circle. The cited chart does not identify the two hot contacts: L1 and L2 are an illustrative assignment, the same for the plug and the receptacle, so that contacts with the same label mate.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <circle cx="100" cy="97" r="80"/>
+  </g>
+  <g fill="#1c2430">
+    <path d="M81 68.2 L42.9 68.2 L42.9 75.8 L81 75.8 Z"/>
+    <path d="M157.1 68.2 L119 68.2 L119 75.8 L157.1 75.8 Z"/>
+    <circle cx="100" cy="133.8" r="11.9"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="61.9" y="57">L1</text>
+    <text x="138.1" y="57">L2</text>
+    <text x="100" y="153.8">PE</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

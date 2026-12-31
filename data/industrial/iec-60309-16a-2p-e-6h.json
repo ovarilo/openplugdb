@@ -70,7 +70,19 @@
           "variant": "connector"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-16a-2p-e-6h/plug-front.svg",
+          "title": "IEC 60309 16 A 2P+E 6h plug and appliance inlet (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     },
     {
       "id": "socket-outlet",
@@ -198,7 +210,19 @@
       "mechanicalNotes": [],
       "electricalProfiles": ["ac-1ph"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/iec-60309-16a-2p-e-6h/plug-front.svg",
+          "title": "IEC 60309 16 A 2P+E 6h plug and appliance inlet (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "to_scale",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["iec-60309-2-2012-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -361,7 +385,7 @@
       "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. Pin diameters and pitch circle come from its standard sheets. The current edition 5.0 (2021) was not reviewed.",
       "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
       "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter were not dimensioned by these sources, so the drawing is schematic; standard sheet 2-I now gives them.",
-      "No plug or appliance-inlet drawing: no cited source depicts the pin face with the poles identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
+      "The plug and appliance-inlet face is drawn to scale from standard sheets 2-II and 2-IV of IEC 60309-2 edition 4.2, which show the pin face; it is not derived from the socket face.",
       "The line position (next to the earth clockwise, looking into the socket-outlet) is confirmed by standard sheet 2-I of IEC 60309-2:2012. The drawing labels the poles P1/P2 as stored in the data."
     ]
   }

@@ -2,7 +2,7 @@
   "name": "OpenPlugDB",
   "schemaVersion": "1.0.0",
   "datasetVersion": "0.2.0",
-  "datasetRevision": "a74b4453ccd7eed39f600b7476b07bbaa22afb2060a3a7e26340fcd4b0ca96f0",
+  "datasetRevision": "50ec9f97ff88f4ed6ebf91e56676b7a98dfe237efef69e33c8a5db70baff08c2",
   "license": "CC0-1.0",
   "schema": "https://openplugdb.org/schemas/export/v1/mappings.schema.json",
   "systems": [

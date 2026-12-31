@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">NEMA 1-15P plug (male), mating face</title>
+  <desc id="desc">Schematic front view looking at the blades, with the contacts level. Polarised plug: hot blade left, wider neutral blade right. Filled shapes are blades and pins seen end-on (male contacts). Proportions follow blades 12.7 mm between centres, 6.4 mm (hot) and 7.9 mm (neutral) by 1.5 mm. The body outline is not to scale.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <circle cx="100" cy="97" r="80"/>
+  </g>
+  <g fill="#1c2430">
+    <path d="M70.2 83.6 L70.2 110.4 L76.5 110.4 L76.5 83.6 Z"/>
+    <path d="M123.5 80.4 L123.5 113.6 L129.8 113.6 L129.8 80.4 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="73.3" y="71">L</text>
+    <text x="126.7" y="69">N</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

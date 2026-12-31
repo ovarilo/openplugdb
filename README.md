@@ -86,7 +86,7 @@ connector code of OCPI 2.3.0 is mapped, three of them only approximately (`DOMES
 | IEC 60320 C19/C20                             | appliance  | partial    |
 
 `partial` and `incomplete` families are published with their gaps listed in `verification.notes`
-and on their page. 30 mating-face drawings are published under `public/images/connectors/`, and 21
+and on their page. 73 mating-face drawings are published under `public/images/connectors/`, and 21
 UI icons under `public/images/icons/` (8 vendored from EVicons, 13 OpenPlugDB extensions); the
 other faces wait for a source that shows them.
 

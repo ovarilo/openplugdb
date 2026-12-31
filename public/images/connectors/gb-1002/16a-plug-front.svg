@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-labelledby="title desc">
+  <title id="title">GB 1002 16 A plug (male), earth at the top, mating face</title>
+  <desc id="desc">Schematic front view looking at the pins, earth at the top. Vertical earth pin at the top, then the L pin lower left and the N pin lower right, set in a V at 120°. Filled shapes are flat pins seen end-on (male contacts). The pins follow the dimensions of GB 1002-2024: 8.1 mm by 1.8 mm, earth 11.1 mm and the two others 9.5 mm from the centre. The body outline is not to scale.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <circle cx="100" cy="97" r="80"/>
+  </g>
+  <g fill="#1c2430">
+    <path d="M96 33.3 L96 69 L104 69 L104 33.3 Z"/>
+    <path d="M76.1 134.4 L58.3 103.5 L51.5 107.4 L69.3 138.3 Z"/>
+    <path d="M141.7 103.5 L123.9 134.4 L130.7 138.3 L148.5 107.4 Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="116" y="51.2">PE</text>
+    <text x="50.8" y="128.9">L</text>
+    <text x="149.2" y="128.9">N</text>
+  </g>
+  <text x="100" y="202" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · MALE</text>
+</svg>

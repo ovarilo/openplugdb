@@ -90,7 +90,19 @@
           "variant": "vehicle-connector"
         }
       ],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/is-17017-2-7/vehicle-inlet-front.svg",
+          "title": "IS 17017-2-7 (Type 7) vehicle inlet (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-7-text"]
+        }
+      ]
     },
     {
       "id": "vehicle-connector",
@@ -150,7 +162,19 @@
       ],
       "electricalProfiles": ["ac-1ph", "dc"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/is-17017-2-7/vehicle-connector-front.svg",
+          "title": "IS 17017-2-7 (Type 7) vehicle connector (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-7-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -278,7 +302,7 @@
     "notes": [
       "The inlet has the pins and the connector the contact tubes, as drawn on standard sheets 7A and 7B. Wikipedia states the opposite, without a citation.",
       "Frequency is not stated by the standard text reviewed.",
-      "No face is drawn yet: standard sheets 7A and 7B give the layout and dimensions."
+      "The inlet face is drawn from standard sheet 7A and the connector face from sheet 7B; secondary outlines are simplified."
     ]
   }
 }

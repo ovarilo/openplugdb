@@ -60,28 +60,144 @@
       "id": "vehicle-inlet",
       "name": "CHAdeMO vehicle inlet",
       "role": "vehicle_inlet",
-      "contactGender": "unknown",
-      "contacts": null,
-      "keying": null,
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC positive",
+          "gender": "female"
+        },
+        {
+          "id": "DC-",
+          "label": "DC negative",
+          "gender": "female"
+        },
+        {
+          "id": "IM",
+          "label": "Isolation monitor",
+          "gender": "female"
+        },
+        {
+          "id": "CP",
+          "label": "Control pilot",
+          "gender": "female"
+        },
+        {
+          "id": "CP2",
+          "label": "Control pilot 2",
+          "gender": "female"
+        },
+        {
+          "id": "CP3",
+          "label": "Control pilot 3",
+          "gender": "female"
+        },
+        {
+          "id": "CS",
+          "label": "Connection switch",
+          "gender": "female"
+        },
+        {
+          "id": "COM1",
+          "label": "Communication 1 (+)",
+          "gender": "female"
+        },
+        {
+          "id": "COM2",
+          "label": "Communication 2 (−)",
+          "gender": "female"
+        }
+      ],
+      "keying": "Two shoulders in the upper half of the round face (standard sheet 3-Ia of IS 17017-2-3).",
       "mechanicalNotes": [],
       "electricalProfiles": ["dc-iec", "dc-protocol-0-9", "dc-protocol-1-2", "dc-protocol-2-0"],
       "matesWith": [{ "family": "chademo", "variant": "vehicle-connector" }],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/chademo/vehicle-inlet-front.svg",
+          "title": "CHAdeMO vehicle inlet (female), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-3-text"]
+        }
+      ]
     },
     {
       "id": "vehicle-connector",
       "name": "CHAdeMO vehicle connector",
       "role": "vehicle_connector",
-      "contactGender": "unknown",
-      "contacts": null,
-      "keying": "Latch at the top of the circular face.",
+      "contactGender": "male",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC positive",
+          "gender": "male"
+        },
+        {
+          "id": "DC-",
+          "label": "DC negative",
+          "gender": "male"
+        },
+        {
+          "id": "IM",
+          "label": "Isolation monitor",
+          "gender": "male"
+        },
+        {
+          "id": "CP",
+          "label": "Control pilot",
+          "gender": "male"
+        },
+        {
+          "id": "CP2",
+          "label": "Control pilot 2",
+          "gender": "male"
+        },
+        {
+          "id": "CP3",
+          "label": "Control pilot 3",
+          "gender": "male"
+        },
+        {
+          "id": "CS",
+          "label": "Connection switch",
+          "gender": "male"
+        },
+        {
+          "id": "COM1",
+          "label": "Communication 1 (+)",
+          "gender": "male"
+        },
+        {
+          "id": "COM2",
+          "label": "Communication 2 (−)",
+          "gender": "male"
+        }
+      ],
+      "keying": "Two shoulders in the upper half of the round face, latch at the top.",
       "mechanicalNotes": [
         "Ten contact positions: two large DC contacts side by side, a group of four signal positions above and a group of four below; one manufacturer specification marks one upper position as an empty circuit.",
         "Electrically latched to the inlet during charging."
       ],
       "electricalProfiles": ["dc-iec", "dc-protocol-0-9", "dc-protocol-1-2", "dc-protocol-2-0"],
       "matesWith": [],
-      "visuals": []
+      "visuals": [
+        {
+          "kind": "front_view",
+          "file": "connectors/chademo/vehicle-connector-front.svg",
+          "title": "CHAdeMO vehicle connector (male), mating face",
+          "orientation": "mating_face",
+          "accuracy": "schematic",
+          "provenance": "original",
+          "author": "OpenPlugDB contributors",
+          "license": "CC-BY-4.0",
+          "basedOn": ["is-17017-2-3-text"]
+        }
+      ]
     }
   ],
   "electricalProfiles": [
@@ -306,20 +422,29 @@
       "url": "https://en.wikipedia.org/wiki/CHAdeMO",
       "accessed": "2026-11-08",
       "note": "Secondary source for the protocol 0.9 rating only."
+    },
+    {
+      "id": "is-17017-2-3-text",
+      "title": "IS 17017 (Part 2/Sec 3):2020: foreword and standard sheets 3-Ia and 3-Ib",
+      "publisher": "Bureau of Indian Standards (via Internet Archive)",
+      "type": "standard",
+      "url": "https://archive.org/details/gov.in.is.17017.2.3.2020",
+      "accessed": "2026-12-31",
+      "note": "Its foreword says that most requirements correspond to IEC 62196-3:2014. Used for the geometry of the faces; facts only."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "Contacts and genders are not recorded: IEC 62196-3:2022 table 301 lists the configuration AA contact functions without positions, and the manufacturer specification shows the connector positions 1 to 10 without functions or genders. Mapping functions to positions would rely on secondary sources only.",
+      "Contact names and genders come from standard sheets 3-Ia and 3-Ib of IS 17017-2-3:2020: pins on the vehicle connector, contact tubes on the inlet. The left position of the upper group has no name on the sheet and is not recorded as a contact; IEC 62196-3:2022 lists an optional AUX1, and the manufacturer specification an empty circuit. The drawings show this position as a dashed circle: whether a contact is fitted is not confirmed. The sheet names the positions of the connector only.",
       "Protective earth conflict: table 301 gives no PE position for configuration AA, while secondary pinouts describe a frame-ground contact; protectiveEarth is left null.",
-      "No face is drawn: the only reviewed face (JAE FF-00368H, vehicle connector) gives neither contact functions nor genders, and no vehicle inlet face was reviewed.",
+      "Both faces are drawn from those sheets, whose title gives 200 A and 600 V DC, an older rating than the one recorded from IEC 62196-3:2022. The inlet is drawn without contact names, as on its sheet; they are not deduced from the connector.",
       "Protocol versions 1.0 (2012) and 1.1 have no ratings in the reviewed Association pages and are not modelled; 0.9 relies on Wikipedia (confidence medium).",
       "CHAdeMO 3.0 (ChaoJi connector) is out of this family. Association pages give two dates: released to Regular members on 24 April 2020 (CHAdeMO 3.0 page), \"published in April 2021\" (protocol development page).",
       "DC ratings of configuration AA come from the 2022 edition; the increased ratings of IEC 62196-3:2026 are not reviewed yet.",
       "Other standards carrying CHAdeMO (IEC 61851-24 communication, IEEE adoption, Japanese JEVS documents) were not reviewed.",
-      "The EVicons plug-chademo icon (0.11.0) is not attached: no vehicle inlet face was reviewed, and the icon draws 6 of the 10 contact positions recorded for the vehicle connector."
+      "The EVicons plug-chademo icon (0.11.0) is not attached: it draws 6 of the 10 contact positions."
     ]
   }
 }

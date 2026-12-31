@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 290" role="img" aria-labelledby="title desc">
+  <title id="title">CCS Combo 2 vehicle connector (female), mating face</title>
+  <desc id="desc">Schematic front view of the DC vehicle connector. Upper Type 2 section, flat edge at the top: CP left and PP right in the top row, PE in the centre; the AC contact positions are not fitted. Lower DC section: DC+ left, DC− right. Rings are contact tubes (female contacts). Contact positions and openings follow the dimensions of standard sheet 3-IVc; the outline of the DC section is approximate.</desc>
+  <g fill="none" stroke="#1c2430" stroke-width="3">
+    <path d="M61.9 18 H138.1 A29.9 29.9 0 0 1 162.9 31.2 A75.7 75.7 0 1 1 37.1 31.2 A29.9 29.9 0 0 1 61.9 18 Z"/>
+    <path d="M60.9 172.9 H139.2 A44.1 44.1 0 0 1 139.2 261 H60.9 A44.1 44.1 0 0 1 60.9 172.9 Z"/>
+    <circle cx="76.8" cy="40.9" r="4.3"/>
+    <circle cx="123.2" cy="40.9" r="4.3"/>
+    <circle cx="100" cy="73.4" r="8.7"/>
+    <circle cx="60.9" cy="216.9" r="12.5"/>
+    <circle cx="139.2" cy="216.9" r="12.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#1c2430">
+    <text x="66.8" y="40.9" text-anchor="end">CP</text>
+    <text x="133.2" y="40.9" text-anchor="start">PP</text>
+    <text x="100" y="91.4">PE</text>
+    <text x="60.9" y="236.9">DC+</text>
+    <text x="139.2" y="236.9">DC−</text>
+  </g>
+  <text x="100" y="282" font-family="system-ui, sans-serif" font-size="9" fill="#5a6472" text-anchor="middle" letter-spacing="1">MATING FACE · FEMALE</text>
+</svg>
