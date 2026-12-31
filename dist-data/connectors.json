@@ -14093,7 +14093,7 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
+            "IEC 62196-2:2025 clause 6 rates three-phase Type 3 accessories at 480 V, 32 or 63 A, and sheet 2-IIIc is titled 63 A; Schneider Electric gives 32 A for the seven-pin connector. The 63 A rating is not recorded, as no source confirms it for the parts sold as Type 3C."
           ],
           "contactFunctions": {
             "L1": "line",
