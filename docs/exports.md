@@ -59,5 +59,13 @@ Columns:
 | `ocpp_2_0_1`, `ocpp_2_1`, `irve_2_3_0`, `afdc`, `nobil`, `google_places`, `tomtom`, `here`      | mappings                                 |
 | `verification_status`, `last_verified`                                                          | family verification                      |
 
+Read the columns by header name, not by position: a release can insert a column anywhere, next to the
+related ones. Adding a column is not a breaking change; renaming or removing one is, and it is announced
+in the pull request that does it. Readers that need a stable structure should use the JSON.
+
+Mapping cells hold the values without their `match`. They cannot tell an exact value from a `broader` or
+`partial` one, so convert between systems with the JSON
+(see [data-model.md](data-model.md#referencesandmappings)).
+
 The CSV is a flat view for spreadsheets. Contact functions, conditions, sources, mechanical notes
 and visuals are only in the JSON.
