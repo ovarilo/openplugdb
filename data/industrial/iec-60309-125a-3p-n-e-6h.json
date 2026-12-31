@@ -229,7 +229,7 @@
       },
       "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": [],
+      "conditions": ["Series I rating of IEC 60309-2; the same size is rated 100 A in series II."],
       "contactFunctions": {
         "L1": "line",
         "L2": "line",
@@ -239,7 +239,7 @@
       },
       "standardRef": "iec-60309-2",
       "jurisdiction": null,
-      "sourceRefs": ["scame-218-12537", "scame-318-12547"],
+      "sourceRefs": ["iec-60309-2-2012-text", "scame-218-12537", "scame-318-12547"],
       "confidence": "high"
     }
   ],
@@ -345,13 +345,23 @@
       "url": "https://en.wikipedia.org/wiki/IEC_60309",
       "accessed": "2026-12-31",
       "note": "Secondary source for the colour code, the clock system and the pin diameters."
+    },
+    {
+      "id": "iec-60309-2-2012-text",
+      "title": "IEC 60309-2 edition 4.2 (2012-05)",
+      "publisher": "International Electrotechnical Commission (IEC)",
+      "type": "standard",
+      "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+      "accessed": "2026-12-31",
+      "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+      "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+      "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
       "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
       "The EVicons icon is not attached: it does not show the optional pilot contact."
     ]

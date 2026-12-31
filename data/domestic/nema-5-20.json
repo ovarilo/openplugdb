@@ -13,9 +13,9 @@
     {
       "id": "nema-wd-6",
       "designation": "ANSI/NEMA WD 6",
-      "edition": "2021",
+      "edition": "2026",
       "title": "Wiring Devices – Dimensional Specifications",
-      "scope": "Configuration 5-20"
+      "scope": "Configuration 5-20; 2016 edition read, 2026 not reviewed"
     }
   ],
   "relations": [
@@ -113,7 +113,7 @@
         "qualifier": "rated",
         "value": 20
       },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [],
       "contactFunctions": {
@@ -123,7 +123,7 @@
       },
       "standardRef": "nema-wd-6",
       "jurisdiction": "NEMA",
-      "sourceRefs": ["hubbell-hbl5362", "wikipedia-nema"],
+      "sourceRefs": ["nema-wd-6-2016", "hubbell-hbl5362", "wikipedia-nema"],
       "confidence": "medium"
     }
   ],
@@ -246,14 +246,33 @@
       "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
       "accessed": "2026-12-31",
       "note": "Used to confirm the number of poles and wires and the ratings."
+    },
+    {
+      "id": "nema-wd-6-2016",
+      "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+      "publisher": "NEMA",
+      "type": "standard",
+      "url": "https://archive.org/details/NEMA-WD-6-2016",
+      "accessed": "2026-12-31",
+      "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+    },
+    {
+      "id": "ansi-nema-wd-6-2026",
+      "title": "ANSI/NEMA WD 00006-2026 store record",
+      "publisher": "ANSI Webstore",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+      "accessed": "2026-12-31",
+      "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-      "Frequency is not stated by the cited sources.",
+      "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+      "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+      "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
       "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
     ]
   }

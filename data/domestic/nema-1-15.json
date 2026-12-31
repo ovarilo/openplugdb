@@ -13,9 +13,9 @@
     {
       "id": "nema-wd-6",
       "designation": "ANSI/NEMA WD 6",
-      "edition": "2021",
+      "edition": "2026",
       "title": "Wiring Devices – Dimensional Specifications",
-      "scope": "Configuration 1-15 dimensions"
+      "scope": "Configuration 1-15 dimensions; 2016 edition read, 2026 not reviewed"
     },
     {
       "id": "iec-tr-60083",
@@ -92,16 +92,13 @@
       "protectiveEarth": false,
       "voltage": { "qualifier": "rated", "value": 125, "reference": "line_to_neutral" },
       "current": { "qualifier": "rated", "value": 15 },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": [
-        "The rating comes from secondary sources; ANSI/NEMA WD 6 was not reviewed.",
-        "On unpolarised plugs line and neutral can be on either blade."
-      ],
+      "conditions": ["On unpolarised plugs line and neutral can be on either blade."],
       "contactFunctions": { "L": "line", "N": "neutral" },
       "standardRef": "nema-wd-6",
       "jurisdiction": "NEMA",
-      "sourceRefs": ["wikipedia-nema", "wikipedia-ac-plugs"],
+      "sourceRefs": ["nema-wd-6-2016", "wikipedia-nema", "wikipedia-ac-plugs"],
       "confidence": "medium"
     }
   ],
@@ -182,14 +179,34 @@
       "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
       "accessed": "2026-11-08",
       "note": "Secondary source: NEMA 1 rated 15 A at 125 V."
+    },
+    {
+      "id": "nema-wd-6-2016",
+      "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+      "publisher": "NEMA",
+      "type": "standard",
+      "url": "https://archive.org/details/NEMA-WD-6-2016",
+      "accessed": "2026-12-31",
+      "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+    },
+    {
+      "id": "ansi-nema-wd-6-2026",
+      "title": "ANSI/NEMA WD 00006-2026 store record",
+      "publisher": "ANSI Webstore",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+      "accessed": "2026-12-31",
+      "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "Ratings and dimensions rely on secondary sources; ANSI/NEMA WD 6 was not reviewed.",
-      "Frequency is not stated by the cited sources.",
+      "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+      "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+      "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
+      "The dimensions rely on secondary sources.",
       "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
       "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
       "No front view is drawn: the receptacle exists in polarised and unpolarised forms and no reviewed source fixes one face layout to draw."

@@ -5,7 +5,7 @@
   "aliases": ["TT-30P", "TT-30R", "Travel trailer plug", "RV 30 A plug"],
   "category": "domestic",
   "subcategory": "power-outlet",
-  "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 125 V.",
+  "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 120 V.",
   "status": "current",
   "regions": ["north_america"],
   "countries": ["US", "CA"],
@@ -13,9 +13,9 @@
     {
       "id": "nema-wd-6",
       "designation": "ANSI/NEMA WD 6",
-      "edition": "2021",
+      "edition": "2026",
       "title": "Wiring Devices – Dimensional Specifications",
-      "scope": "Configuration TT-30"
+      "scope": "Configuration TT-30; 2016 edition read, 2026 not reviewed"
     }
   ],
   "relations": [],
@@ -95,16 +95,18 @@
       "protectiveEarth": true,
       "voltage": {
         "qualifier": "rated",
-        "value": 125,
+        "value": 120,
         "reference": "line_to_neutral"
       },
       "current": {
         "qualifier": "rated",
         "value": 30
       },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
-      "conditions": [],
+      "conditions": [
+        "The WD 6-2016 configuration chart gives 120 V AC. Receptacles are marked 125 V (Leviton 7313), which is the accessory rating."
+      ],
       "contactFunctions": {
         "L": "line",
         "N": "neutral",
@@ -112,7 +114,7 @@
       },
       "standardRef": "nema-wd-6",
       "jurisdiction": "NEMA",
-      "sourceRefs": ["leviton-7313", "wikipedia-nema"],
+      "sourceRefs": ["nema-wd-6-2016", "leviton-7313", "wikipedia-nema"],
       "confidence": "medium"
     }
   ],
@@ -186,14 +188,33 @@
       "url": "https://en.wikipedia.org/wiki/NEMA_connector",
       "accessed": "2026-12-31",
       "note": "Secondary source."
+    },
+    {
+      "id": "nema-wd-6-2016",
+      "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+      "publisher": "NEMA",
+      "type": "standard",
+      "url": "https://archive.org/details/NEMA-WD-6-2016",
+      "accessed": "2026-12-31",
+      "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+    },
+    {
+      "id": "ansi-nema-wd-6-2026",
+      "title": "ANSI/NEMA WD 00006-2026 store record",
+      "publisher": "ANSI Webstore",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+      "accessed": "2026-12-31",
+      "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
     }
   ],
   "verification": {
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-      "Frequency is not stated by the cited sources.",
+      "The 120 V rating comes from the WD 6-2016 configuration chart, read as OCR text, against 125 V on the Leviton receptacle; confidence stays medium.",
+      "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+      "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
     ]
   }

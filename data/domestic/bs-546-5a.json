@@ -13,10 +13,10 @@
     {
       "id": "bs-546",
       "designation": "BS 546",
-      "edition": "1950",
-      "title": "Specification. Two-pole and earthing-pin plugs, socket-outlets and socket-outlet adaptors",
-      "scope": "5 A size",
-      "url": "https://knowledge.bsigroup.com/products/specification-two-pole-and-earthing-pin-plugs-socket-outlets-and-socket-outlet-adaptors"
+      "edition": "2025",
+      "title": "Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification",
+      "scope": "5 A size; scope read, supersedes BS 546:1950",
+      "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf"
     },
     {
       "id": "is-1293",
@@ -116,17 +116,23 @@
       "protectiveEarth": true,
       "voltage": { "qualifier": "max", "value": 250, "reference": "line_to_neutral" },
       "current": { "qualifier": "rated", "value": 5 },
-      "frequencyHz": null,
+      "frequencyHz": [50, 60],
       "maxPowerKw": null,
       "conditions": [
-        "The rating comes from secondary sources; the BS 546 text was not reviewed. The 250 V limit is stated for the whole BS 546 family.",
+        "The scope of BS 546:2025 lists the 5 A size, for AC circuits up to 250 V and 50 Hz to 60 Hz.",
         "The Indian IS 1293 version of the same plug is rated 6 A; WorldStandards gives 6 A for type D."
       ],
       "contactFunctions": { "L": "line", "N": "neutral", "PE": "protective_earth" },
       "standardRef": "bs-546",
       "jurisdiction": null,
-      "sourceRefs": ["wikipedia-bs-546", "wikipedia-ac-plugs", "worldstandards-type-d"],
-      "confidence": "medium"
+      "sourceRefs": [
+        "bs-546-2025-preview",
+        "mk-round-pin",
+        "wikipedia-bs-546",
+        "wikipedia-ac-plugs",
+        "worldstandards-type-d"
+      ],
+      "confidence": "high"
     }
   ],
   "mappings": {
@@ -259,16 +265,33 @@
       "url": "https://www.worldstandards.eu/electricity/plugs-and-sockets/d/",
       "accessed": "2026-11-08",
       "note": "Facts only (dimensions, 6 A rating); no text or image reused."
+    },
+    {
+      "id": "bs-546-2025-preview",
+      "title": "BS 546:2025 Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification (preview)",
+      "publisher": "BSI",
+      "type": "standard_abstract",
+      "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf",
+      "accessed": "2026-12-31",
+      "note": "Scope: 2 A, 5 A, 15 A and 30 A, AC circuits up to 250 V RMS, 50 Hz to 60 Hz. In effect since 2025-06-30, supersedes BS 546:1950."
+    },
+    {
+      "id": "mk-round-pin",
+      "title": "Round pin socket-outlets, technical data",
+      "publisher": "MK Electric",
+      "type": "manufacturer",
+      "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/SocketsRnd.pdf",
+      "accessed": "2026-12-31",
+      "note": "2 A, 5 A and 15 A socket-outlets, 250 V AC, BS 546:1950."
     }
   ],
   "verification": {
     "status": "partial",
-    "lastVerified": "2026-11-08",
+    "lastVerified": "2026-12-31",
     "notes": [
-      "Ratings and dimensions rely on secondary sources; the BS 546 text was not reviewed.",
-      "Source conflict on the current rating: Wikipedia gives 5 A for the BS 546 size, WorldStandards gives 6 A for type D (the IS 1293 value). The profile records 5 A.",
-      "Status conflict: the BSI record lists BS 546:1950 as current, while some resellers list it as superseded or withdrawn.",
-      "Frequency is not stated by the cited sources.",
+      "The rating comes from the scope of BS 546:2025; the dimensions rely on secondary sources that predate this edition.",
+      "WorldStandards gives 6 A for type D: that is the Indian IS 1293 value, not the BS 546 one.",
+      "BS 546:1950, which BSI and resellers listed with different statuses, is superseded by BS 546:2025.",
       "The line and neutral positions of the socket face rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
       "The plug face is not drawn: no reviewed source depicts it separately.",
       "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled.",

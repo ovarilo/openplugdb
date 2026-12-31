@@ -88,6 +88,11 @@
             {
               "family": "as-nzs-3112",
               "variant": "15a-socket"
+            },
+            {
+              "family": "gb-1002",
+              "variant": "10a-socket",
+              "note": "Physical fit reported by Interpower, which advises against it."
             }
           ],
           "visuals": [],
@@ -161,7 +166,8 @@
             },
             {
               "family": "gb-1002",
-              "variant": "10a-plug"
+              "variant": "10a-plug",
+              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same."
             }
           ]
         },
@@ -263,8 +269,9 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "The 10 A rating comes from secondary sources; the AS/NZS 3112 text was not reviewed.",
-            "The cited sources give the nominal supply (230 V, 240 V in Western Australia), not a rated voltage of the configuration."
+            "The 10 A rating is confirmed by a manufacturer datasheet; the AS/NZS 3112 text was not reviewed.",
+            "The cited sources give the nominal supply (230 V, 240 V in Western Australia), not a rated voltage of the configuration.",
+            "Product example: a Clipsal 10 A socket-outlet is rated 250 V AC, 50 Hz."
           ],
           "contactFunctions": {
             "A": "line",
@@ -274,6 +281,7 @@
           "standardRef": "as-nzs-3112-2017",
           "jurisdiction": null,
           "sourceRefs": [
+            "clipsal-56so310",
             "wikipedia-ac-plugs",
             "wikipedia-as-nzs-3112",
             "osm-wiki-socket"
@@ -296,7 +304,8 @@
           "frequencyHz": null,
           "maxPowerKw": null,
           "conditions": [
-            "The 15 A rating comes from secondary sources; the AS/NZS 3112 text was not reviewed."
+            "The 15 A rating is confirmed by a manufacturer datasheet; the AS/NZS 3112 text was not reviewed.",
+            "Product example: a Clipsal 15 A socket-outlet is rated 250 V AC, 50 Hz."
           ],
           "contactFunctions": {
             "A": "line",
@@ -306,6 +315,7 @@
           "standardRef": "as-nzs-3112-2017",
           "jurisdiction": null,
           "sourceRefs": [
+            "clipsal-413-15",
             "wikipedia-ac-plugs",
             "wikipedia-as-nzs-3112",
             "osm-wiki-socket"
@@ -558,16 +568,42 @@
           "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
           "accessed": "2026-11-08",
           "note": "Key name and the 10 A / 15 A ratings only; wiki text (CC BY-SA 2.0) not reproduced."
+        },
+        {
+          "id": "clipsal-56so310",
+          "title": "56SO310 surface socket-outlet 10 A datasheet",
+          "publisher": "Clipsal",
+          "type": "manufacturer",
+          "url": "https://assets.cef.co.uk/downloads/pdg/clipsal_56so310-cg_datasheet/clipsal_56so310-cg_datasheet.pdf",
+          "accessed": "2026-12-31",
+          "note": "10 A, 250 V AC, 50 Hz, AS/NZS 3112."
+        },
+        {
+          "id": "clipsal-413-15",
+          "title": "413/15 surface socket-outlet 15 A datasheet",
+          "publisher": "Clipsal",
+          "type": "manufacturer",
+          "url": "https://assets.cef.co.uk/downloads/pdg/clipsal_413-15-we_datasheet/clipsal_413-15-we_datasheet.pdf",
+          "accessed": "2026-12-31",
+          "note": "15 A, 250 V AC, 50 Hz, AS/NZS 3112."
+        },
+        {
+          "id": "interpower-ar-au-cn",
+          "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+          "publisher": "Interpower",
+          "type": "manufacturer",
+          "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+          "accessed": "2026-12-31",
+          "note": "An Australian plug fits the Chinese socket-outlet; line and neutral are reversed in Argentina."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings and dimensions rely on secondary sources citing AS/NZS 3112:2017; neither the 2017 nor the current 2025 edition was reviewed.",
-          "Rated voltage is not stated by the cited sources (they give the nominal supply only), so it is null.",
-          "Frequency is not stated for the configuration (the sources give 50 Hz as the supply frequency of the countries).",
-          "Active/neutral sides conflict between two secondary sources: one puts the active on the left looking into the socket with the earth down, the other says the top-right pin is active. The drawing therefore labels both blade slots L/N.",
+          "Current ratings are confirmed by manufacturer datasheets; the dimensions rely on secondary sources citing AS/NZS 3112:2017. Neither the 2017 nor the current 2025 edition was reviewed.",
+          "Rated voltage and frequency are not stated by a normative source and are null; products are marked 250 V, 50 Hz.",
+          "Active/neutral sides conflict between two secondary sources: one puts the active on the left looking into the socket with the earth down, the other says the top-right pin is active. GB 1002-2024 puts live on the left in that position and Interpower describes Argentina, not China, as reversed from Australia, which supports the first; no AS/NZS text confirms it, so the drawing keeps L/N on both slots.",
           "The 20 A, 25 A and 32 A variants (wider pins, L- or U-shaped earth pin) are not modelled yet.",
           "Argentina (IRAM 2073) and China (GB 1002) use a near-identical layout with different pin lengths and, in Argentina, reversed polarity; they are the iram-2073 and gb-1002 families."
         ]
@@ -1233,7 +1269,7 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "13 A comes from the BS 1363 part titles; the 250 V limit comes from a secondary source only.",
+            "13 A comes from the BS 1363 part titles; the 250 V limit comes from a secondary source and is confirmed by a manufacturer (MK Electric).",
             "50 Hz to 60 Hz is in the scope of the 2023 editions.",
             "A plug's marked rating can be lower: it follows the BS 1362 fuse fitted (3 A and 13 A are common). The fuse rating is not the interface rating."
           ],
@@ -1247,6 +1283,7 @@
           "sourceRefs": [
             "bsi-bs-1363-1",
             "bsi-bs-1363-2023-changes",
+            "mk-logic-plus",
             "wikipedia-bs-1363"
           ],
           "confidence": "medium"
@@ -1420,13 +1457,22 @@
           "url": "https://www.worldstandards.eu/electricity/plugs-and-sockets/g/",
           "accessed": "2026-11-08",
           "note": "Facts only (pin dimensions, fuses); no text or image reused."
+        },
+        {
+          "id": "mk-logic-plus",
+          "title": "Logic Plus technical data",
+          "publisher": "MK Electric",
+          "type": "manufacturer",
+          "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/LOGIC_PLUS_tech.pdf",
+          "accessed": "2026-12-31",
+          "note": "13 A socket-outlets to BS 1363-2, 250 V AC."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "The 250 V limit and all dimensions rely on secondary sources; the BS 1363 texts were not reviewed.",
+          "The 250 V limit relies on a secondary source and a manufacturer, all dimensions on secondary sources; the BS 1363 texts were not reviewed.",
           "Source conflict on the earth pin length: 22.3 mm (Wikipedia, citing BS 1363-1) against 22.7 mm (WorldStandards). Not stored as a value.",
           "The line and neutral positions of both faces rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
           "Fused connection units and adaptors (BS 1363-3, -4, -5) are not modelled."
@@ -1457,9 +1503,10 @@
         {
           "id": "bs-546",
           "designation": "BS 546",
-          "edition": null,
-          "title": null,
-          "scope": "British round-pin system in 2, 5, 15 and 30 A sizes; the 15 A size is IEC type M; not reviewed"
+          "edition": "2025",
+          "title": "Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification",
+          "scope": "15 A size, IEC type M; scope read, supersedes BS 546:1950",
+          "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf"
         },
         {
           "id": "sans-164-1",
@@ -1598,7 +1645,7 @@
           "neutral": true,
           "protectiveEarth": true,
           "voltage": {
-            "qualifier": "rated",
+            "qualifier": "max",
             "value": 250,
             "reference": "line_to_neutral"
           },
@@ -1606,11 +1653,14 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Unfused plug: protection comes from the installation.",
-            "Values come from a secondary source; BS 546 was not reviewed."
+            "The scope of BS 546:2025 lists the 15 A size, for AC circuits up to 250 V and 50 Hz to 60 Hz."
           ],
           "contactFunctions": {
             "L": "line",
@@ -1620,9 +1670,11 @@
           "standardRef": "bs-546",
           "jurisdiction": "BS",
           "sourceRefs": [
+            "bs-546-2025-preview",
+            "mk-round-pin",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "id": "sans-164-1-16a",
@@ -1810,15 +1862,33 @@
           "url": "https://plugsocketmuseum.nl/SouthAfrica1.html",
           "accessed": "2026-11-08",
           "note": "Facts only (SANS 164-1 pin dimensions, 16 A 250 V rating, shutters); no text or image reused."
+        },
+        {
+          "id": "bs-546-2025-preview",
+          "title": "BS 546:2025 Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification (preview)",
+          "publisher": "BSI",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf",
+          "accessed": "2026-12-31",
+          "note": "Scope: 2 A, 5 A, 15 A and 30 A, AC circuits up to 250 V RMS, 50 Hz to 60 Hz. In effect since 2025-06-30, supersedes BS 546:1950."
+        },
+        {
+          "id": "mk-round-pin",
+          "title": "Round pin socket-outlets, technical data",
+          "publisher": "MK Electric",
+          "type": "manufacturer",
+          "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/SocketsRnd.pdf",
+          "accessed": "2026-12-31",
+          "note": "2 A, 5 A and 15 A socket-outlets, 250 V AC, BS 546:1950."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
+          "The BS 546 rating comes from the scope of BS 546:2025; the SANS 164-1 rating and all dimensions rely on secondary sources, and the SANS 164-1 edition is not recorded.",
+          "Frequency is not stated for SANS 164-1.",
           "Type M designates the BS 546 15 A configuration; SANS 164-1 is the same plug re-rated 16 A in South Africa. Both ratings are kept as separate profiles.",
-          "Ratings and dimensions rely on secondary sources; BS 546 and SANS 164-1 were not reviewed, and their editions are not recorded.",
-          "Frequency is not stated by the cited sources.",
           "Which side carries the line is not stated by the cited sources: the drawing labels both holes L/N.",
           "The Indian IS 1293 16 A plug, a related design, is not linked.",
           "Other countries using Type M are not recorded."
@@ -1855,10 +1925,10 @@
         {
           "id": "bs-546",
           "designation": "BS 546",
-          "edition": "1950",
-          "title": "Specification. Two-pole and earthing-pin plugs, socket-outlets and socket-outlet adaptors",
-          "scope": "5 A size",
-          "url": "https://knowledge.bsigroup.com/products/specification-two-pole-and-earthing-pin-plugs-socket-outlets-and-socket-outlet-adaptors"
+          "edition": "2025",
+          "title": "Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification",
+          "scope": "5 A size; scope read, supersedes BS 546:1950",
+          "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf"
         },
         {
           "id": "is-1293",
@@ -2013,10 +2083,13 @@
             "qualifier": "rated",
             "value": 5
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "The rating comes from secondary sources; the BS 546 text was not reviewed. The 250 V limit is stated for the whole BS 546 family.",
+            "The scope of BS 546:2025 lists the 5 A size, for AC circuits up to 250 V and 50 Hz to 60 Hz.",
             "The Indian IS 1293 version of the same plug is rated 6 A; WorldStandards gives 6 A for type D."
           ],
           "contactFunctions": {
@@ -2027,11 +2100,13 @@
           "standardRef": "bs-546",
           "jurisdiction": null,
           "sourceRefs": [
+            "bs-546-2025-preview",
+            "mk-round-pin",
             "wikipedia-bs-546",
             "wikipedia-ac-plugs",
             "worldstandards-type-d"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -2180,16 +2255,33 @@
           "url": "https://www.worldstandards.eu/electricity/plugs-and-sockets/d/",
           "accessed": "2026-11-08",
           "note": "Facts only (dimensions, 6 A rating); no text or image reused."
+        },
+        {
+          "id": "bs-546-2025-preview",
+          "title": "BS 546:2025 Two-pole and earthing-pin plugs, socket-outlets and adaptors – Specification (preview)",
+          "publisher": "BSI",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/preview-pages/BSI/preview_30471278.pdf",
+          "accessed": "2026-12-31",
+          "note": "Scope: 2 A, 5 A, 15 A and 30 A, AC circuits up to 250 V RMS, 50 Hz to 60 Hz. In effect since 2025-06-30, supersedes BS 546:1950."
+        },
+        {
+          "id": "mk-round-pin",
+          "title": "Round pin socket-outlets, technical data",
+          "publisher": "MK Electric",
+          "type": "manufacturer",
+          "url": "https://www.tlc-direct.co.uk/Technical/DataSheets/MK/SocketsRnd.pdf",
+          "accessed": "2026-12-31",
+          "note": "2 A, 5 A and 15 A socket-outlets, 250 V AC, BS 546:1950."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings and dimensions rely on secondary sources; the BS 546 text was not reviewed.",
-          "Source conflict on the current rating: Wikipedia gives 5 A for the BS 546 size, WorldStandards gives 6 A for type D (the IS 1293 value). The profile records 5 A.",
-          "Status conflict: the BSI record lists BS 546:1950 as current, while some resellers list it as superseded or withdrawn.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the scope of BS 546:2025; the dimensions rely on secondary sources that predate this edition.",
+          "WorldStandards gives 6 A for type D: that is the Indian IS 1293 value, not the BS 546 one.",
+          "BS 546:1950, which BSI and resellers listed with different statuses, is superseded by BS 546:2025.",
           "The line and neutral positions of the socket face rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
           "The plug face is not drawn: no reviewed source depicts it separately.",
           "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled.",
@@ -6247,16 +6339,16 @@
         {
           "id": "gb-1002",
           "designation": "GB 1002",
-          "edition": null,
-          "title": null,
-          "scope": "Types and dimensions"
+          "edition": "2024",
+          "title": "家用和类似用途单相插头插座 型式、基本参数和尺寸 (Single-phase plugs and socket-outlets for household and similar purposes: types, basic parameters and dimensions)",
+          "scope": "Types and dimensions, 250 V, 50 Hz, up to 32 A; in force since 2025-08-01, replaces GB/T 1002-2021"
         },
         {
           "id": "gb-2099-1",
-          "designation": "GB 2099.1",
-          "edition": null,
+          "designation": "GB/T 2099.1",
+          "edition": "2021",
           "title": null,
-          "scope": "General requirements"
+          "scope": "General requirements; edition cited by GB 1002-2024, not reviewed"
         }
       ],
       "relations": [
@@ -6297,7 +6389,8 @@
           ],
           "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
           "mechanicalNotes": [
-            "Live and neutral pins 6.4 × 1.55 mm, 18 mm long, 7.9 mm from the centre; earth pin 21 mm long."
+            "Live and neutral pins 6.4 × 1.55 mm, 18 mm long, 7.9 mm from the centre; earth pin 21 mm long, 10.3 mm from the centre.",
+            "GB 1002-2024 requires insulating sleeves on the live and neutral pins."
           ],
           "electricalProfiles": [
             "ac-1ph-10a"
@@ -6309,11 +6402,13 @@
             },
             {
               "family": "as-nzs-3112",
-              "variant": "10a-socket"
+              "variant": "10a-socket",
+              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same."
             },
             {
               "family": "iram-2073",
-              "variant": "10a-socket"
+              "variant": "10a-socket",
+              "note": "Physical fit only, from a secondary source; live and neutral are reversed."
             }
           ],
           "visuals": [],
@@ -6343,13 +6438,20 @@
             }
           ],
           "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Slots 7.3 × 2.0 mm: the 8.1 mm pins of the 16 A plug do not enter."
+          ],
           "electricalProfiles": [
             "ac-1ph-10a"
           ],
           "matesWith": [],
           "visuals": [],
           "matedBy": [
+            {
+              "family": "as-nzs-3112",
+              "variant": "10a-plug",
+              "note": "Physical fit reported by Interpower, which advises against it."
+            },
             {
               "family": "gb-1002",
               "variant": "10a-plug"
@@ -6381,7 +6483,8 @@
           ],
           "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
           "mechanicalNotes": [
-            "Live and neutral pins 8.1 × 1.8 mm, 9.5 mm from the centre; earth pin 11.1 mm from the centre."
+            "Live and neutral pins 8.1 × 1.8 mm, 18 mm long, 9.5 mm from the centre; earth pin 21 mm long, 11.1 mm from the centre.",
+            "GB 1002-2024 requires insulating sleeves on the live and neutral pins."
           ],
           "electricalProfiles": [
             "ac-1ph-16a"
@@ -6419,7 +6522,9 @@
             }
           ],
           "keying": "Flat live and neutral slots set in a V, vertical flat earth slot.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Slots 9.0 × 2.4 mm."
+          ],
           "electricalProfiles": [
             "ac-1ph-16a"
           ],
@@ -6451,22 +6556,26 @@
             "qualifier": "rated",
             "value": 10
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "Chinese socket-outlets are usually mounted with the earth on top."
+            "GB 1002-2024, clause 4.1.4: facing the socket-outlet with the earth on top, neutral is on the left and live on the right."
           ],
           "contactFunctions": {
             "L": "line",
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": null,
+          "standardRef": "gb-1002",
           "jurisdiction": null,
           "sourceRefs": [
+            "gb-1002-2024-text",
+            "wto-gb-1002-draft",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "id": "ac-1ph-16a",
@@ -6485,22 +6594,26 @@
             "qualifier": "rated",
             "value": 16
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "Chinese socket-outlets are usually mounted with the earth on top."
+            "GB 1002-2024, clause 4.1.4: facing the socket-outlet with the earth on top, neutral is on the left and live on the right."
           ],
           "contactFunctions": {
             "L": "line",
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": null,
+          "standardRef": "gb-1002",
           "jurisdiction": null,
           "sourceRefs": [
+            "gb-1002-2024-text",
+            "wto-gb-1002-draft",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -6581,6 +6694,33 @@
       },
       "sources": [
         {
+          "id": "gb-1002-2024-text",
+          "title": "GB 1002-2024",
+          "publisher": "Standardization Administration of China (SAC)",
+          "type": "standard",
+          "url": "https://fong.azurewebsites.net/Travel-adapters/GB1002-2024.pdf",
+          "accessed": "2026-12-31",
+          "note": "Third-party copy of the published standard. Clause 1, clause 4.1.4 and figures 3 to 6 read from extracted text."
+        },
+        {
+          "id": "wto-gb-1002-draft",
+          "title": "GB 1002-20XX, draft notified to the WTO",
+          "publisher": "World Trade Organization (TBT notification, China)",
+          "type": "regulation",
+          "url": "https://members.wto.org/crnattachments/2024/TBT/CHN/24_02217_00_x.pdf",
+          "accessed": "2026-12-31",
+          "note": "Draft of the 2024 edition; same scope, and same 10 A and 16 A pin spacing."
+        },
+        {
+          "id": "interpower-ar-au-cn",
+          "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+          "publisher": "Interpower",
+          "type": "manufacturer",
+          "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+          "accessed": "2026-12-31",
+          "note": "Pin lengths; an Australian plug fits the Chinese socket-outlet."
+        },
+        {
           "id": "wikipedia-ac-plugs",
           "title": "AC power plugs and sockets",
           "publisher": "Wikipedia",
@@ -6594,10 +6734,11 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
+          "Ratings, polarity and dimensions were checked against a third-party copy of GB 1002-2024, read as extracted text; the figures themselves were not viewed.",
+          "GB 1002-2024 also defines a 32 A earthed plug and socket-outlet, not modelled yet.",
+          "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
           "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
           "The unearthed two-pin plugs of GB 1002 are not modelled.",
-          "Everything rests on a single secondary source; the national standards were not reviewed.",
-          "Frequency is not stated for the configuration.",
           "No face is drawn: no reviewed source shows this mating face in enough detail.",
           "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
         ]
@@ -7819,7 +7960,9 @@
             60
           ],
           "maxPowerKw": null,
-          "conditions": [],
+          "conditions": [
+            "Series I rating of IEC 60309-2; the same size is rated 100 A in series II."
+          ],
           "contactFunctions": {
             "L1": "line",
             "L2": "line",
@@ -7830,6 +7973,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "scame-218-12537",
             "scame-318-12547"
           ],
@@ -7948,13 +8092,23 @@
           "url": "https://en.wikipedia.org/wiki/IEC_60309",
           "accessed": "2026-12-31",
           "note": "Secondary source for the colour code, the clock system and the pin diameters."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
           "The EVicons icon is not attached: it does not show the optional pilot contact."
         ]
@@ -8222,7 +8376,8 @@
           "maxPowerKw": null,
           "conditions": [
             "Looking into the socket-outlet, the line (P1) is the pole next to the earth contact clockwise and the second pole (P2) follows (Mennekes front view, Wikipedia).",
-            "P2 is the neutral or a second line depending on the installation, so its function is not recorded."
+            "P2 is the neutral or a second line depending on the installation, so its function is not recorded.",
+            "Series I rating of IEC 60309-2; the same size is rated 20 A in series II."
           ],
           "contactFunctions": {
             "P1": "line_or_neutral",
@@ -8232,6 +8387,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "pce-9136",
             "wikipedia-iec-60309",
             "mennekes-clock-positions"
@@ -8395,16 +8551,26 @@
           "url": "https://www.mennekes.org/industry/knowledge/for-electrical-engineers/protective-conductor-contact-clock-position-and-plug-colours/",
           "accessed": "2026-11-08",
           "note": "Front-view figure of the socket contact arrangement (2P+E, 3P+E, 3P+N+E); facts only, no image reused."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "The socket-outlet and connector face is drawn from the Mennekes front-view figure of the 2P+E contact arrangement (earth at 6 h, pole marked L/+ upper left) and the Wikipedia caption 'clockwise from bottom: PE, L, N'; P1 is placed at the position both sources give to the line. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
           "No plug or appliance-inlet drawing: no cited source depicts the pin face with the poles identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
-          "The line position (next to the earth clockwise, looking into the socket-outlet) comes from the Mennekes figure and Wikipedia; the IEC 60309-2 sheets were not reviewed to confirm it. The drawing labels the poles P1/P2 as stored in the data.",
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from a manufacturer datasheet."
+          "The line position (next to the earth clockwise, looking into the socket-outlet) comes from the Mennekes figure and Wikipedia; the IEC 60309-2 sheets were not reviewed to confirm it. The drawing labels the poles P1/P2 as stored in the data."
         ]
       }
     },
@@ -8715,7 +8881,8 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "346–415 V is the rating of the 3P+N+E version; the 3P+E version without neutral is rated 380–415 V."
+            "346–415 V is the rating of the 3P+N+E version; the 3P+E version without neutral is rated 380–415 V.",
+            "Series I rating of IEC 60309-2; the same size is rated 20 A in series II."
           ],
           "contactFunctions": {
             "L1": "line",
@@ -8727,6 +8894,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "abb-416-c6",
             "wikipedia-iec-60309"
           ],
@@ -8893,15 +9061,25 @@
           "url": "https://www.mennekes.org/industry/knowledge/for-electrical-engineers/protective-conductor-contact-clock-position-and-plug-colours/",
           "accessed": "2026-11-08",
           "note": "Front-view figures of the socket contact arrangement, including a 6 h 3P+N+E example; facts only, no image reused."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "The socket-outlet and connector face is drawn from the Mennekes front-view figures (earth at 6 h, then L1, L2, L3, N clockwise; contact tubes of sockets and connectors arranged clockwise as viewed from the front), consistent with the Wikipedia caption 'clockwise from bottom: PE, L1, L2, L3, N'. Contact angles and pitch-circle diameter are not dimensioned by these sources (schematic drawing).",
-          "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring).",
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from a manufacturer datasheet."
+          "No plug or appliance-inlet drawing: no cited source depicts the pin face with the contacts identified (sources only state that the pins are arranged the opposite way, which would mean deriving the face by mirroring)."
         ]
       }
     },
@@ -9141,7 +9319,8 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "The poles are not assigned to line and neutral by the reviewed sources."
+            "The poles are not assigned to line and neutral by the reviewed sources.",
+            "Series I rating of IEC 60309-2; the same size is rated 30 A in series II."
           ],
           "contactFunctions": {
             "P1": "line_or_neutral",
@@ -9151,6 +9330,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "abb-232bu6",
             "scame-218-3233"
           ],
@@ -9264,14 +9444,24 @@
           "url": "https://en.wikipedia.org/wiki/IEC_60309",
           "accessed": "2026-12-31",
           "note": "Secondary source for the colour code, the clock system and the pin diameters."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200 V to 250 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L/+ and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "OpenStreetMap socket:cee_blue is documented for 16 A only and is not mapped.",
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
         ]
       }
@@ -9551,7 +9741,9 @@
             60
           ],
           "maxPowerKw": null,
-          "conditions": [],
+          "conditions": [
+            "Series I rating of IEC 60309-2; the same size is rated 30 A in series II."
+          ],
           "contactFunctions": {
             "L1": "line",
             "L2": "line",
@@ -9562,6 +9754,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "abb-432ep6",
             "pce-225-6"
           ],
@@ -9721,13 +9914,23 @@
           "url": "https://en.wikipedia.org/wiki/IEC_60309",
           "accessed": "2026-12-31",
           "note": "Secondary source for the colour code, the clock system and the pin diameters."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement."
         ]
       }
@@ -10001,7 +10204,9 @@
             60
           ],
           "maxPowerKw": null,
-          "conditions": [],
+          "conditions": [
+            "Series I rating of IEC 60309-2; the same size is rated 60 A in series II."
+          ],
           "contactFunctions": {
             "L1": "line",
             "L2": "line",
@@ -10012,6 +10217,7 @@
           "standardRef": "iec-60309-2",
           "jurisdiction": null,
           "sourceRefs": [
+            "iec-60309-2-2012-text",
             "scame-218-6337",
             "scame-318-6347"
           ],
@@ -10180,14 +10386,24 @@
           "url": "https://en.wikipedia.org/wiki/IEC_60309",
           "accessed": "2026-12-31",
           "note": "Secondary source for the colour code, the clock system and the pin diameters."
+        },
+        {
+          "id": "iec-60309-2-2012-text",
+          "title": "IEC 60309-2 edition 4.2 (2012-05)",
+          "publisher": "International Electrotechnical Commission (IEC)",
+          "type": "standard",
+          "url": "https://law.resource.org/pub/us/cfr/ibr/inc/iec/iec.60309-2.2012.pdf",
+          "accessed": "2026-12-31",
+          "note": "Copy published by Public.Resource.Org, read as extracted text: tables 101 and 104, clauses 7.5 and 8.2. Superseded by edition 5.0 (2021)."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "OCPI, DATEX II and eMIP call this size 64 A; no 64 A size was found in the reviewed sources (16, 32, 63 and 125 A), so their values are aliases of 63 A. The rating stays 63 A.",
-          "The IEC 60309-2 standard sheets were not reviewed; ratings come from manufacturer datasheets.",
+          "Checked against IEC 60309-2 edition 4.2 (2012): 200/346 V to 240/415 V at 50/60 Hz has the earth contact at 6 h, and the contacts are marked L1, L2, L3 and N, clockwise looking into the socket-outlet. The current edition 5.0 (2021) and the dimensions of the standard sheets were not reviewed.",
+          "Clause 8.2 forbids engagement between accessories of different ratings or contact combinations, so no mating between current sizes is recorded.",
+          "OCPI, DATEX II and eMIP call this size 64 A. IEC 60309-2 has no such size (series I: 16, 32, 63 and 125 A; series II: 20, 30, 60 and 100 A), so their values are aliases of 63 A. The rating stays 63 A.",
           "No front view is drawn: the socket face of the 16 A family shows the same contact arrangement, without the optional pilot contact.",
           "The EVicons icon is not attached: it does not show the optional pilot contact."
         ]
@@ -14299,9 +14515,16 @@
         {
           "id": "iram-2073",
           "designation": "IRAM 2073",
-          "edition": null,
-          "title": null,
-          "scope": "Earthed plugs, 10 A and 20 A"
+          "edition": "2009",
+          "title": "Fichas bipolares con toma de tierra para usos domiciliarios y similares, de 10 A y 20 A, 250 V de corriente alterna",
+          "scope": "Earthed plugs, 10 A and 20 A; edition listed by IRAM, text not reviewed"
+        },
+        {
+          "id": "iram-2071",
+          "designation": "IRAM 2071",
+          "edition": "2009",
+          "title": "Tomacorrientes bipolares con toma de tierra para uso en instalaciones fijas domiciliarias, de 10 A y 20 A, 250 V de corriente alterna",
+          "scope": "Earthed socket-outlets for fixed installations, 10 A and 20 A; edition listed by IRAM, text not reviewed"
         }
       ],
       "relations": [
@@ -14337,7 +14560,7 @@
           ],
           "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
           "mechanicalNotes": [
-            "Live and neutral pins 6.25 × 1.55 mm, 18.2 mm long, 7.92 mm from the centre; earth pin 21.4 mm long."
+            "Live and neutral pins 6.25 × 1.55 mm, 18.2 ± 0.2 mm long, 7.92 mm from the centre; earth pin 21.4 ± 0.2 mm long."
           ],
           "electricalProfiles": [
             "ac-1ph-10a"
@@ -14384,7 +14607,8 @@
           "matedBy": [
             {
               "family": "gb-1002",
-              "variant": "10a-plug"
+              "variant": "10a-plug",
+              "note": "Physical fit only, from a secondary source; live and neutral are reversed."
             },
             {
               "family": "iram-2073",
@@ -14415,7 +14639,7 @@
               "form": "earth_pin"
             }
           ],
-          "keying": "Flat live and neutral pins set in a V, vertical flat earth pin.",
+          "keying": "Flat live and neutral pins set in a V, vertical flat earth pin. The wider pins do not enter a 10 A socket-outlet.",
           "mechanicalNotes": [
             "Live and neutral pins 8.0 × 1.9 mm, 17.8 mm long, 9.53 mm from the centre; earth pin 21.8 mm long."
           ],
@@ -14497,12 +14721,14 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": null,
+          "standardRef": "iram-2073",
           "jurisdiction": null,
           "sourceRefs": [
+            "iram-panorama",
+            "icc-cs09-22",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "id": "ac-1ph-20a",
@@ -14531,12 +14757,15 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": null,
+          "standardRef": "iram-2073",
           "jurisdiction": null,
           "sourceRefs": [
+            "iram-panorama",
+            "scame-137-6426",
+            "jeluz-20a",
             "wikipedia-ac-plugs"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -14620,6 +14849,60 @@
       },
       "sources": [
         {
+          "id": "iram-panorama",
+          "title": "Panorama del sistema de conexión temporal de baja tensión",
+          "publisher": "IRAM, in Ingeniería Eléctrica (Editores SRL)",
+          "type": "standard_abstract",
+          "url": "https://editores-srl.com.ar/sites/default/files/ie345_iram_panorama_del_sistema_de_conexion_temporal_de_baja_tension.pdf",
+          "accessed": "2026-12-31",
+          "note": "Titles, editions and ratings of IRAM 2063, 2071 and 2073:2009, listed by the standards body."
+        },
+        {
+          "id": "capo-recomendaciones",
+          "title": "Recomendaciones (ac9)",
+          "publisher": "Editores SRL",
+          "type": "other",
+          "url": "https://editores-srl.com.ar/sites/default/files/ac9_capo_recomendaciones.pdf",
+          "accessed": "2026-12-31",
+          "note": "States that the 20 A IRAM 2073 plug does not enter the 10 A IRAM 2071 socket-outlet."
+        },
+        {
+          "id": "interpower-ar-au-cn",
+          "title": "Comparing 10 A/250 V plugs and sockets in Argentina, Australia and China",
+          "publisher": "Interpower",
+          "type": "manufacturer",
+          "url": "https://www.azom.com/article.aspx?ArticleID=25149",
+          "accessed": "2026-12-31",
+          "note": "10 A pin lengths with tolerances; live and neutral reversed."
+        },
+        {
+          "id": "icc-cs09-22",
+          "title": "Catalog CS09, page 22: Argentine power cords",
+          "publisher": "International Configurations",
+          "type": "manufacturer",
+          "url": "https://internationalconfigurations.com/docs/Catalog_CS09/CS09_22.pdf",
+          "accessed": "2026-12-31",
+          "note": "Cites IRAM 2073:1996; line and neutral reversed from the Australian and Chinese plugs."
+        },
+        {
+          "id": "scame-137-6426",
+          "title": "Protecta socket-outlet, Argentinian standard, 20 A (137.6426)",
+          "publisher": "Scame",
+          "type": "manufacturer",
+          "url": "https://www.scame.com/web/scame-global/p/137.6426",
+          "accessed": "2026-12-31",
+          "note": "20 A, 250 V, IRAM 2071."
+        },
+        {
+          "id": "jeluz-20a",
+          "title": "Fichas eléctricas de 20 A",
+          "publisher": "Jeluz",
+          "type": "manufacturer",
+          "url": "https://editores-srl.com.ar/sites/default/files/jeluz_20231215_fichas_electricas_de_20a.pdf",
+          "accessed": "2026-12-31",
+          "note": "20 A, 250 V AC plug to IRAM 2073."
+        },
+        {
           "id": "wikipedia-ac-plugs",
           "title": "AC power plugs and sockets",
           "publisher": "Wikipedia",
@@ -14633,9 +14916,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The 10 A and 20 A plugs do not fit each other's socket-outlets.",
+          "Voltage and current come from the titles of IRAM 2073:2009 and IRAM 2071:2009, as listed by IRAM; the texts were not reviewed, and whether 2009 is still the current edition was not checked.",
+          "The 10 A pin lengths and the reversed polarity are confirmed by manufacturers; the pin sections, the 20 A dimensions and the side of the live pin rely on a secondary source.",
+          "The 10 A and 20 A plugs do not fit each other's socket-outlets: a trade publication confirms it for the 20 A plug, a secondary source for both.",
           "The unearthed plug of IRAM 2063 is not modelled.",
-          "Everything rests on a single secondary source; the national standards were not reviewed.",
           "Frequency is not stated for the configuration.",
           "No face is drawn: no reviewed source shows this mating face in enough detail.",
           "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
@@ -14978,9 +15262,9 @@
         {
           "id": "jis-c-8303",
           "designation": "JIS C 8303",
-          "edition": null,
-          "title": null,
-          "scope": "Two-blade (class II) and earthed (class I) plugs and socket-outlets"
+          "edition": "2007 (reconfirmed 2022)",
+          "title": "配線用差込接続器 (Plugs and receptacles for domestic and similar general use)",
+          "scope": "AC up to 250 V, 50/60 Hz; text not reviewed"
         }
       ],
       "relations": [
@@ -15022,6 +15306,11 @@
             {
               "family": "jis-c-8303",
               "variant": "2-pin-socket"
+            },
+            {
+              "family": "jis-c-8303",
+              "variant": "earthed-socket",
+              "note": "The earth hole stays unused."
             }
           ],
           "visuals": [],
@@ -15045,7 +15334,9 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Facing the socket-outlet, the neutral slot is on the left and 2 mm longer than the line slot."
+          ],
           "electricalProfiles": [
             "ac-1ph"
           ],
@@ -15119,13 +15410,20 @@
             }
           ],
           "keying": null,
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "Facing the socket-outlet, the neutral slot is on the left and 2 mm longer than the line slot."
+          ],
           "electricalProfiles": [
             "ac-1ph-earthed"
           ],
           "matesWith": [],
           "visuals": [],
           "matedBy": [
+            {
+              "family": "jis-c-8303",
+              "variant": "2-pin-plug",
+              "note": "The earth hole stays unused."
+            },
             {
               "family": "jis-c-8303",
               "variant": "earthed-plug"
@@ -15151,10 +15449,13 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."
+            "Accessory rating. The nominal supply is 100 V, at 50 Hz in the east of Japan and 60 Hz in the west."
           ],
           "contactFunctions": {
             "L": "line",
@@ -15163,6 +15464,7 @@
           "standardRef": "jis-c-8303",
           "jurisdiction": null,
           "sourceRefs": [
+            "denzai-jis-c-8303",
             "wikipedia-ac-plugs"
           ],
           "confidence": "medium"
@@ -15184,10 +15486,13 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "The Japanese supply is 100 V, at 50 Hz in the east and 60 Hz in the west."
+            "Accessory rating. The nominal supply is 100 V, at 50 Hz in the east of Japan and 60 Hz in the west."
           ],
           "contactFunctions": {
             "L": "line",
@@ -15197,6 +15502,9 @@
           "standardRef": "jis-c-8303",
           "jurisdiction": null,
           "sourceRefs": [
+            "panasonic-wk3001w",
+            "panasonic-wk3004w",
+            "denzai-jis-c-8303",
             "wikipedia-ac-plugs"
           ],
           "confidence": "medium"
@@ -15264,6 +15572,42 @@
       },
       "sources": [
         {
+          "id": "panasonic-wk3001w",
+          "title": "WK3001W earthed socket-outlet specification",
+          "publisher": "Panasonic",
+          "type": "manufacturer",
+          "url": "https://docs.rs-online.com/0ccd/0900766b813ae908.pdf",
+          "accessed": "2026-12-31",
+          "note": "15 A, 125 V, two poles and earth, JIS C 8303."
+        },
+        {
+          "id": "panasonic-wk3004w",
+          "title": "WK3004W earthed double socket-outlet specification",
+          "publisher": "Panasonic",
+          "type": "manufacturer",
+          "url": "https://docs.rs-online.com/8b1c/0900766b813ae920.pdf",
+          "accessed": "2026-12-31",
+          "note": "15 A, 125 V, JIS C 8303; gives a retention force for earthed and for unearthed two-pole plugs."
+        },
+        {
+          "id": "panasonic-outlet-basics",
+          "title": "電気の基本：コンセント",
+          "publisher": "Panasonic",
+          "type": "manufacturer",
+          "url": "https://www2.panasonic.biz/jp/basics/electric/electricity/electrical-outlet/",
+          "accessed": "2026-12-31",
+          "note": "Neutral on the left, in a slot 2 mm longer, marked W; 100 V supply."
+        },
+        {
+          "id": "denzai-jis-c-8303",
+          "title": "コンセント・プラグの規格（JIS C 8303）とは",
+          "publisher": "Matsumoto Dengyo (Denzai Search)",
+          "type": "other",
+          "url": "https://denzaisearch.com/guide/jis-c8303-outlet-plug-standard/",
+          "accessed": "2026-12-31",
+          "note": "Edition, reconfirmation and scope of the standard, from its public preview."
+        },
+        {
           "id": "wikipedia-ac-plugs",
           "title": "AC power plugs and sockets",
           "publisher": "Wikipedia",
@@ -15277,8 +15621,9 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Everything rests on a single secondary source; JIS C 8303 was not reviewed.",
-          "Mating with NEMA parts is not recorded: the housing dimensions differ and no reviewed source confirms the fit.",
+          "JIS C 8303 was not reviewed: the JSA site that publishes its preview is closed until 2027-01-04. The earthed rating is confirmed by Panasonic specifications; the two-blade rating, the edition and the frequency come from secondary sources.",
+          "Mating with NEMA parts is not recorded: Interpower reports that Japanese plugs fit American socket-outlets, without saying which ones, and calls the Japanese dimensions tighter.",
+          "Many two-blade plugs are not polarised (two blades of the same width).",
           "The 200 V and 20 A Japanese configurations are not modelled.",
           "No face is drawn: no reviewed source shows this mating face in enough detail.",
           "The type A and type B values of OCPI, DATEX II and eMIP are not mapped here: they identify NEMA 1-15 and NEMA 5-15, and a value that identifies one family is not listed by another."
@@ -15548,9 +15893,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 1-15 dimensions"
+          "scope": "Configuration 1-15 dimensions; 2016 edition read, 2026 not reviewed"
         },
         {
           "id": "iec-tr-60083",
@@ -15662,10 +16007,12 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
-            "The rating comes from secondary sources; ANSI/NEMA WD 6 was not reviewed.",
             "On unpolarised plugs line and neutral can be on either blade."
           ],
           "contactFunctions": {
@@ -15675,6 +16022,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "wikipedia-nema",
             "wikipedia-ac-plugs"
           ],
@@ -15819,14 +16167,34 @@
           "url": "https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets",
           "accessed": "2026-11-08",
           "note": "Secondary source: NEMA 1 rated 15 A at 125 V."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings and dimensions rely on secondary sources; ANSI/NEMA WD 6 was not reviewed.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
+          "The dimensions rely on secondary sources.",
           "IEC type A also covers other national plugs ; the Japanese one is the jis-c-8303 family.",
           "The IEC World Plugs page could not be retrieved (HTTP 403) and the WorldStandards type A page returned HTTP 404.",
           "No front view is drawn: the receptacle exists in polarised and unpolarised forms and no reviewed source fixes one face layout to draw."
@@ -15856,9 +16224,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 10-30"
+          "scope": "Configuration 10-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [
@@ -15960,7 +16328,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral.",
@@ -15974,10 +16345,11 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "leviton-5207",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -16096,14 +16468,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
@@ -16132,9 +16523,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 10-50"
+          "scope": "Configuration 10-50; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [
@@ -16236,7 +16627,10 @@
             "qualifier": "rated",
             "value": 50
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral.",
@@ -16250,10 +16644,11 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "leviton-5206",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -16372,14 +16767,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "Older installations keep it, and receptacles are still sold; status obsolete reflects its replacement by the grounding 14 series.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
@@ -16408,9 +16822,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 14-30"
+          "scope": "Configuration 14-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -16518,7 +16932,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral.",
@@ -16533,6 +16950,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "leviton-1278",
             "wikipedia-nema"
           ],
@@ -16671,14 +17089,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -16706,9 +17143,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 14-50"
+          "scope": "Configuration 14-50; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [
@@ -16822,7 +17259,10 @@
             "qualifier": "rated",
             "value": 50
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral.",
@@ -16837,6 +17277,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "leviton-1450r",
             "wikipedia-nema"
           ],
@@ -16983,14 +17424,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -17020,9 +17480,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 5-15 dimensions"
+          "scope": "Configuration 5-15 dimensions; 2016 edition read, 2026 not reviewed"
         },
         {
           "id": "ul-498",
@@ -17188,11 +17648,12 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
-          "maxPowerKw": null,
-          "conditions": [
-            "The rating comes from secondary sources; ANSI/NEMA WD 6 was not reviewed."
+          "frequencyHz": [
+            50,
+            60
           ],
+          "maxPowerKw": null,
+          "conditions": [],
           "contactFunctions": {
             "L": "line",
             "N": "neutral",
@@ -17201,6 +17662,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "wikipedia-nema",
             "worldstandards-type-b"
           ],
@@ -17361,14 +17823,34 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-11-08",
           "note": "Face diagrams of receptacles (open slots) and plugs (closed slots) with the neutral (W) and ground (G) terminals marked; facts only, no image reused."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings rely on secondary sources and the face layout on secondary sources and a manufacturer chart; ANSI/NEMA WD 6 was not reviewed.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
+          "The face layout relies on secondary sources and a manufacturer chart.",
           "The receptacle drawing shows the ground hole as a circle: its exact D shape is not drawn.",
           "The hot and neutral sides of the receptacle drawing follow Wikipedia and the 5-15R face diagram of the Hubbell NEMA configuration chart (neutral W marked); the dimensions come from WorldStandards.",
           "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale.",
@@ -17399,9 +17881,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 5-20"
+          "scope": "Configuration 5-20; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [
@@ -17510,7 +17992,10 @@
             "qualifier": "rated",
             "value": 20
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [],
           "contactFunctions": {
@@ -17521,6 +18006,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl5362",
             "wikipedia-nema"
           ],
@@ -17666,14 +18152,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -17701,9 +18206,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-15"
+          "scope": "Configuration 6-15; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -17806,7 +18311,10 @@
             "qualifier": "rated",
             "value": 15
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Also used on two phases of a 208 V three-phase supply."
@@ -17819,6 +18327,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl5661",
             "wikipedia-nema"
           ],
@@ -17906,14 +18415,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -17941,9 +18469,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-20"
+          "scope": "Configuration 6-20; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [
@@ -18052,7 +18580,10 @@
             "qualifier": "rated",
             "value": 20
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Also used on two phases of a 208 V three-phase supply."
@@ -18065,6 +18596,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-5462",
             "wikipedia-nema"
           ],
@@ -18152,14 +18684,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -18187,9 +18738,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-30"
+          "scope": "Configuration 6-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -18287,7 +18838,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Also used on two phases of a 208 V three-phase supply."
@@ -18300,6 +18854,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl9330",
             "wikipedia-nema"
           ],
@@ -18422,14 +18977,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -18457,9 +19031,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-50"
+          "scope": "Configuration 6-50; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -18557,7 +19131,10 @@
             "qualifier": "rated",
             "value": 50
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Also used on two phases of a 208 V three-phase supply."
@@ -18570,6 +19147,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl9367",
             "wikipedia-nema"
           ],
@@ -18692,14 +19270,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -18727,9 +19324,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L14-30"
+          "scope": "Configuration L14-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -18837,7 +19434,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [
             "Rated 125/250 V: 250 V between the hot contacts, 125 V from each of them to neutral."
@@ -18851,10 +19451,11 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl2710",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -18921,14 +19522,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -18956,9 +19576,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L5-30"
+          "scope": "Configuration L5-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -19056,7 +19676,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [],
           "contactFunctions": {
@@ -19067,6 +19690,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl2610",
             "wikipedia-nema"
           ],
@@ -19137,14 +19761,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating comes from the sources above; the WD 6-2016 configuration chart was only partly legible, so confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -19172,9 +19815,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L6-30"
+          "scope": "Configuration L6-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -19272,7 +19915,10 @@
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
           "conditions": [],
           "contactFunctions": {
@@ -19283,10 +19929,11 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "hubbell-hbl2620",
             "wikipedia-nema"
           ],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "mappings": {
@@ -19353,14 +20000,33 @@
           "url": "https://hubbellcdn.com/ohwassets/HCI/WiringDevice/Catalog/NEMA_2017.pdf",
           "accessed": "2026-12-31",
           "note": "Used to confirm the number of poles and wires and the ratings."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The rating is stated by the figure heading of ANSI/NEMA WD 6-2016.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn yet: the Hubbell chart shows the faces, but the blade dimensions were not reviewed."
         ]
       }
@@ -19376,7 +20042,7 @@
       ],
       "category": "domestic",
       "subcategory": "power-outlet",
-      "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 125 V.",
+      "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 120 V.",
       "status": "current",
       "regions": [
         "north_america"
@@ -19389,9 +20055,9 @@
         {
           "id": "nema-wd-6",
           "designation": "ANSI/NEMA WD 6",
-          "edition": "2021",
+          "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration TT-30"
+          "scope": "Configuration TT-30; 2016 edition read, 2026 not reviewed"
         }
       ],
       "relations": [],
@@ -19482,16 +20148,21 @@
           "protectiveEarth": true,
           "voltage": {
             "qualifier": "rated",
-            "value": 125,
+            "value": 120,
             "reference": "line_to_neutral"
           },
           "current": {
             "qualifier": "rated",
             "value": 30
           },
-          "frequencyHz": null,
+          "frequencyHz": [
+            50,
+            60
+          ],
           "maxPowerKw": null,
-          "conditions": [],
+          "conditions": [
+            "The WD 6-2016 configuration chart gives 120 V AC. Receptacles are marked 125 V (Leviton 7313), which is the accessory rating."
+          ],
           "contactFunctions": {
             "L": "line",
             "N": "neutral",
@@ -19500,6 +20171,7 @@
           "standardRef": "nema-wd-6",
           "jurisdiction": "NEMA",
           "sourceRefs": [
+            "nema-wd-6-2016",
             "leviton-7313",
             "wikipedia-nema"
           ],
@@ -19586,14 +20258,33 @@
           "url": "https://en.wikipedia.org/wiki/NEMA_connector",
           "accessed": "2026-12-31",
           "note": "Secondary source."
+        },
+        {
+          "id": "nema-wd-6-2016",
+          "title": "ANSI/NEMA WD 6-2016 Wiring Devices – Dimensional Specifications",
+          "publisher": "NEMA",
+          "type": "standard",
+          "url": "https://archive.org/details/NEMA-WD-6-2016",
+          "accessed": "2026-12-31",
+          "note": "Archived copy, read as OCR text: introduction, figure headings and configuration charts. The drawings and their dimensions were not legible."
+        },
+        {
+          "id": "ansi-nema-wd-6-2026",
+          "title": "ANSI/NEMA WD 00006-2026 store record",
+          "publisher": "ANSI Webstore",
+          "type": "standard_abstract",
+          "url": "https://webstore.ansi.org/standards/nema/ansinemawd000062026",
+          "accessed": "2026-12-31",
+          "note": "Current edition, revises ANSI/NEMA WD 6-2021; scope only."
         }
       ],
       "verification": {
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "ANSI/NEMA WD 6 was not reviewed; ratings come from a manufacturer datasheet and Wikipedia.",
-          "Frequency is not stated by the cited sources.",
+          "The 120 V rating comes from the WD 6-2016 configuration chart, read as OCR text, against 125 V on the Leviton receptacle; confidence stays medium.",
+          "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
+          "The 2026 edition of ANSI/NEMA WD 6 was not reviewed.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
       }
@@ -21568,7 +22259,7 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Values come from secondary sources citing SEV 1011:2009; SN 441011 was not reviewed.",
+            "The ESTI sheet on SN 441011-1:2019 rates T12 and T13 250 V, 10 A; the 50 Hz comes from secondary sources and the standard text was not reviewed.",
             "Single-phase plugs also fit the three-phase Type 15 socket (family sn-441011-three-phase)."
           ],
           "contactFunctions": {
@@ -21579,6 +22270,7 @@
           "standardRef": "sn-441011-2019",
           "jurisdiction": null,
           "sourceRefs": [
+            "esti-info-sn-441011",
             "wikipedia-sn-441011",
             "osm-wiki-socket"
           ],
@@ -21606,7 +22298,8 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Values come from secondary sources citing SEV 1011:2009; SN 441011 was not reviewed."
+            "The ESTI sheet on SN 441011-1:2019 rates T23 250 V, 16 A; the 50 Hz comes from secondary sources and the standard text was not reviewed.",
+            "Product example: the ABB M1011-T23 socket-outlet is marked 250 V, 16 A, 50/60 Hz."
           ],
           "contactFunctions": {
             "L": "line",
@@ -21616,6 +22309,8 @@
           "standardRef": "sn-441011-2019",
           "jurisdiction": null,
           "sourceRefs": [
+            "esti-info-sn-441011",
+            "abb-m1011-t23",
             "wikipedia-sn-441011",
             "osm-wiki-socket"
           ],
@@ -21897,16 +22592,34 @@
           "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
           "accessed": "2026-11-08",
           "note": "Key names and the T13 10 A / T23 16 A ratings only; wiki text (CC BY-SA 2.0) not reproduced."
+        },
+        {
+          "id": "esti-info-sn-441011",
+          "title": "CH-Stecker-System SN 441011 IP 20 (SN 441011-1_2019), information sheet",
+          "publisher": "Swiss Federal Inspectorate for Heavy Current Installations (ESTI)",
+          "type": "regulation",
+          "url": "https://www.esti.admin.ch/inhalte/Info_SN_441011_de-fr-it-en.pdf",
+          "accessed": "2026-12-31",
+          "note": "Sheet dated 2025-09-28. Poles, voltage and current of types 11 to 25; the pin dimensions are not stated."
+        },
+        {
+          "id": "abb-m1011-t23",
+          "title": "M1011-T23 modular socket-outlet datasheet",
+          "publisher": "ABB",
+          "type": "manufacturer",
+          "url": "https://docs.rs-online.com/a4b4/A700000016239186.pdf",
+          "accessed": "2026-12-31",
+          "note": "Declares SN 441011-1:2019 and IEC 60884-1."
         }
       ],
       "verification": {
         "status": "partial",
-        "lastVerified": "2026-11-08",
+        "lastVerified": "2026-12-31",
         "notes": [
-          "Ratings and dimensions rely on secondary sources citing SEV 1011:2009; the SN 441011 parts were not reviewed.",
+          "Voltage and current are confirmed by the ESTI information sheet on SN 441011-1:2019; the frequency and all dimensions still rely on secondary sources, as the SN 441011 parts were not reviewed.",
+          "Unearthed plugs (T11, T21) and the flush T12 socket, not allowed in new installations since 2016-12-31 (ESTI), are not modelled; the three-phase T15 and T25 types are the sn-441011-three-phase family.",
           "Line on the right looking into a T13 socket with the earth hole down relies on a single secondary source (Wikipedia); the drawing follows it.",
           "The Type 13 socket also accepts the Europlug (Type C, CEE 7/16); the mating is stored on the 'europlug' family.",
-          "Unearthed plugs (T11, T21) and the obsolete flush T12 socket are not modelled; the three-phase T15 and T25 types are the sn-441011-three-phase family.",
           "IEC 60906-1 (Type N) derives from this design but is not compatible: reversed polarity and a 3 mm earth offset."
         ]
       }
@@ -22043,7 +22756,9 @@
             }
           ],
           "keying": "Offset earth contact in the middle of the four others.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "L1 and N are 19 mm apart with the earth offset 5 mm from their line, as on the single-phase types; L2 (13 mm from L1) and L3 (13 mm from N) are on the other side, 8 mm from the earth contact (secondary source)."
+          ],
           "electricalProfiles": [
             "ac-3ph-10a"
           ],
@@ -22144,7 +22859,9 @@
             }
           ],
           "keying": "Offset earth contact in the middle of the four others.",
-          "mechanicalNotes": [],
+          "mechanicalNotes": [
+            "L1 and N are 19 mm apart with the earth offset 5 mm from their line, as on the single-phase types; L2 (13 mm from L1) and L3 (13 mm from N) are on the other side, 8 mm from the earth contact (secondary source)."
+          ],
           "electricalProfiles": [
             "ac-3ph-16a"
           ],
@@ -22194,7 +22911,9 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+            "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+            "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
+            "The 50 Hz comes from a secondary source."
           ],
           "contactFunctions": {
             "L1": "line",
@@ -22206,6 +22925,8 @@
           "standardRef": "sn-441011-2019",
           "jurisdiction": null,
           "sourceRefs": [
+            "esti-info-sn-441011",
+            "max-hauri-164706",
             "wikipedia-sn-441011"
           ],
           "confidence": "medium"
@@ -22232,7 +22953,9 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Rated 250/440 V. Values come from a secondary source; SN 441011 was not reviewed."
+            "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+            "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
+            "The 50 Hz comes from a secondary source."
           ],
           "contactFunctions": {
             "L1": "line",
@@ -22244,6 +22967,10 @@
           "standardRef": "sn-441011-2019",
           "jurisdiction": null,
           "sourceRefs": [
+            "esti-info-sn-441011",
+            "max-hauri-164707",
+            "elbro-t25-plug",
+            "abb-m1011-t25",
             "wikipedia-sn-441011"
           ],
           "confidence": "medium"
@@ -22325,6 +23052,60 @@
       },
       "sources": [
         {
+          "id": "esti-info-sn-441011",
+          "title": "CH-Stecker-System SN 441011 IP 20 (SN 441011-1_2019), information sheet",
+          "publisher": "Swiss Federal Inspectorate for Heavy Current Installations (ESTI)",
+          "type": "regulation",
+          "url": "https://www.esti.admin.ch/inhalte/Info_SN_441011_de-fr-it-en.pdf",
+          "accessed": "2026-12-31",
+          "note": "Sheet dated 2025-09-28. Poles, voltage and current of types 11 to 25; the pin dimensions are not stated."
+        },
+        {
+          "id": "max-hauri-164706",
+          "title": "Built-in socket-outlet type 15 IP55, article 164706",
+          "publisher": "Max Hauri AG",
+          "type": "manufacturer",
+          "url": "https://www.ottofischer.ch/pim/9d6fbc24-e261-44d9-bf43-cc9264ad0db8/164706.pdf",
+          "accessed": "2026-12-31",
+          "note": "Marked 10 A, 440 V, five poles."
+        },
+        {
+          "id": "max-hauri-164707",
+          "title": "Built-in socket-outlet type 25 IP55, article 164707",
+          "publisher": "Max Hauri AG",
+          "type": "manufacturer",
+          "url": "https://www.ottofischer.ch/pim/ee6e06e6-b233-4cf2-80ce-03090dafc8f6/164707.pdf",
+          "accessed": "2026-12-31",
+          "note": "Marked 16 A, 440 V, five poles."
+        },
+        {
+          "id": "elbro-t25-plug",
+          "title": "Plug T25 IP54, article 2117-01",
+          "publisher": "ELBRO AG",
+          "type": "manufacturer",
+          "url": "https://www.ottofischer.ch/out/media/1178_D_0356642.pdf",
+          "accessed": "2026-12-31",
+          "note": "Nominal voltage up to 250/440 V, 16 A; contacts marked L1, L2, L3, N, PE."
+        },
+        {
+          "id": "abb-m1011-t25",
+          "title": "M1011-T25 modular socket-outlet datasheet",
+          "publisher": "ABB",
+          "type": "manufacturer",
+          "url": "https://asset.conrad.com/media10/add/160267/c1/-/de/003118924DS00/karta-katalogowa-3118924-abb-2csm220715r0721-gniazdko-1-szt.pdf",
+          "accessed": "2026-12-31",
+          "note": "Declares SN 441011-1:2019 and IEC 60884-1."
+        },
+        {
+          "id": "plugsocketmuseum-swiss-3ph",
+          "title": "Switzerland: heavy-duty and three-phase plugs and sockets",
+          "publisher": "Museum of Plugs and Sockets",
+          "type": "other",
+          "url": "https://plugsocketmuseum.nl/Swiss_3hd.html",
+          "accessed": "2026-12-31",
+          "note": "Which plugs fit which socket-outlets; collection site."
+        },
+        {
           "id": "wikipedia-sn-441011",
           "title": "SN 441011",
           "publisher": "Wikipedia",
@@ -22338,9 +23119,10 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Everything rests on a single secondary source.",
-          "The positions of L1, L2 and L3 are not stated by the source.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The 440 V between lines is confirmed by product markings only: the ESTI sheet gives 400 V, and the standard text was not reviewed.",
+          "Contact positions and pin dimensions rest on a single secondary source (Wikipedia).",
+          "Physical mating (a T15 plug fits T25 but not the reverse; single-phase plugs fit both) comes from secondary sources.",
+          "No face is drawn yet."
         ]
       }
     },
