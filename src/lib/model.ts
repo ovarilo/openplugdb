@@ -120,10 +120,17 @@ export interface ElectricalProfile {
   confidence: Confidence;
 }
 
+export interface MappingContext {
+  regions?: string[];
+  countries?: string[];
+}
+
 export interface MappingEntry {
   value: string;
   match: 'exact' | 'broader' | 'narrower' | 'partial';
   variants?: string[];
+  /** Where the external value can mean this family. Absent: everywhere. */
+  context?: MappingContext;
   note?: string;
 }
 
@@ -199,5 +206,19 @@ export interface Vocabulary {
   note?: string;
   source: { url: string; revision: string; accessed: string };
   licenseNote: string;
-  values: { value: string; label?: string }[];
+  values: VocabularyValue[];
+}
+
+export const UNMAPPED_REASONS = ['sentinel', 'not_connector', 'ambiguous', 'no_family'] as const;
+export type UnmappedReason = (typeof UNMAPPED_REASONS)[number];
+
+export interface VocabularyValue {
+  value: string;
+  label?: string;
+  /** The external system has deprecated the value: read it, never write it. */
+  deprecated?: true;
+  /** The value names several connectors at once. */
+  composite?: true;
+  /** Why no family lists the value. */
+  unmapped?: { reason: UnmappedReason; note: string };
 }

@@ -21,7 +21,8 @@ mise exec -- bun run ci            # everything CI runs, in order
 - Never invent an electrical value or normative fact: every value cites a `sources[]` entry; use
   `null` when unknown. `null` = unknown (key required), absent key = not applicable.
   See docs/data-model.md and docs/provenance.md.
-- `dist-data/connectors.{json,csv}` are committed; `export:check` fails CI when they are stale.
+- `dist-data/` and `schemas/export/` are generated and committed; `export:check` fails CI when they are stale.
+  `schemas/export/` is a published contract: follow the versioning policy of docs/exports.md.
 - Drawings: the opposite gender is its own file, never mirrored (docs/svg.md).
 - `public/images/icons/evicons/` is vendored byte-identical from `@evicons/svg`: never edit it,
   reference the icon then run `bun run icons:sync`. Our icons go in `icons/evicons-extension/`.

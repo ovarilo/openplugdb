@@ -250,9 +250,33 @@
     }
   ],
   "mappings": {
-    "ocpi-2.1.1": [],
-    "ocpi-2.2.1": [],
-    "ocpi-2.3.0": [],
+    "ocpi-2.1.1": [
+      {
+        "value": "DOMESTIC_I",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
+    "ocpi-2.2.1": [
+      {
+        "value": "DOMESTIC_I",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
+    "ocpi-2.3.0": [
+      {
+        "value": "DOMESTIC_I",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
     "openchargemap": [],
     "openstreetmap": [
       {
@@ -262,11 +286,43 @@
         "note": "The key does not separate the current ratings."
       }
     ],
-    "datex2-3": [],
-    "datex2-afir-3.7": [],
+    "datex2-3": [
+      {
+        "value": "domesticI",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "domesticIType",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
     "oicp-2.3": [],
-    "emip-0.7.4": [],
-    "emip-0.7.4-footprint": [],
+    "emip-0.7.4": [
+      {
+        "value": "34",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "28",
+        "match": "partial",
+        "variants": ["10a-plug", "10a-socket"],
+        "context": { "countries": ["CN"] },
+        "note": "The value names type I, whose reference is AS/NZS 3112; this is a national version of the same layout."
+      }
+    ],
     "ocpp-2.0.1": [
       {
         "value": "Other1PhMax16A",
@@ -357,8 +413,7 @@
       "Whether a 10 A plug enters a 16 A socket-outlet is not stated by the standard; it is not recorded as a mating.",
       "The source also reports that the 16 A plug fits Argentine 20 A socket-outlets; the polarity is reversed.",
       "The unearthed two-pin plugs of GB 1002 are not modelled.",
-      "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry.",
-      "The type I values of OCPI, DATEX II and eMIP are not mapped here: they identify AS/NZS 3112, and a value that identifies one family is not listed by another."
+      "No face is drawn yet: figures 3 and 4 of GB 1002-2024 give the geometry."
     ]
   }
 }

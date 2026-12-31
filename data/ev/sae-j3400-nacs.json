@@ -288,6 +288,7 @@
       {
         "value": "Tesla",
         "match": "partial",
+        "context": { "regions": ["north_america"] },
         "note": "Regional value: Tesla's own connector in North America, a modified Type 2 in Europe."
       }
     ],

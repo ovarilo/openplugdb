@@ -12,7 +12,11 @@
   "licenseNote": "Identifiers only, for interoperability. The OCPP documents are CC BY-ND 4.0 and their descriptions are not reproduced here.",
   "values": [
     {
-      "value": "bBatterySlot"
+      "value": "bBatterySlot",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "A battery swapping slot, not a connector."
+      }
     },
     {
       "value": "cCCS1"
@@ -39,13 +43,25 @@
       "value": "cNACS"
     },
     {
-      "value": "cNACS-CCS1"
+      "value": "cNACS-CCS1",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Names NACS and CCS Combo 1 together, which no single family describes."
+      }
     },
     {
-      "value": "cCCS1-NACS"
+      "value": "cCCS1-NACS",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Names CCS Combo 1 and NACS together, which no single family describes."
+      }
     },
     {
-      "value": "cTesla"
+      "value": "cTesla",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+      }
     },
     {
       "value": "cType1"
@@ -54,7 +70,11 @@
       "value": "cType2"
     },
     {
-      "value": "cUltraChaoJi"
+      "value": "cUltraChaoJi",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "Ultra-ChaoJi is not described in OpenPlugDB."
+      }
     },
     {
       "value": "s309-1P-16A"
@@ -75,7 +95,11 @@
       "value": "sCEE-7-7"
     },
     {
-      "value": "sType1"
+      "value": "sType1",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "A Type 1 socket-outlet: the Type 1 family has no such variant."
+      }
     },
     {
       "value": "sType2"
@@ -84,10 +108,18 @@
       "value": "sType3"
     },
     {
-      "value": "wInductive"
+      "value": "wInductive",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Wireless power transfer: there is no coupler to describe."
+      }
     },
     {
-      "value": "wResonant"
+      "value": "wResonant",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Wireless power transfer: there is no coupler to describe."
+      }
     },
     {
       "value": "OppCharge"
@@ -105,10 +137,18 @@
       "value": "Pan"
     },
     {
-      "value": "Undetermined"
+      "value": "Undetermined",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
-      "value": "Unknown"
+      "value": "Unknown",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     }
   ]
 }

@@ -13,7 +13,11 @@
   "values": [
     {
       "value": "0",
-      "label": "Unknown"
+      "label": "Unknown",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
       "value": "1",
@@ -81,11 +85,19 @@
     },
     {
       "value": "18",
-      "label": "CEE+ 7 Pin"
+      "label": "CEE+ 7 Pin",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "The 7-pin CEE+ connector is not described in OpenPlugDB."
+      }
     },
     {
       "value": "21",
-      "label": "XLR Plug (4 pin)"
+      "label": "XLR Plug (4 pin)",
+      "unmapped": {
+        "reason": "no_family",
+        "note": "XLR connectors are not described in OpenPlugDB."
+      }
     },
     {
       "value": "22",
@@ -97,7 +109,11 @@
     },
     {
       "value": "24",
-      "label": "Wireless Charging"
+      "label": "Wireless Charging",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Wireless power transfer: there is no coupler to describe."
+      }
     },
     {
       "value": "25",
@@ -121,11 +137,19 @@
     },
     {
       "value": "30",
-      "label": "Tesla (Model S/X)"
+      "label": "Tesla (Model S/X)",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Tesla Model S/X without a region: a modified Type 2 or the North American connector."
+      }
     },
     {
       "value": "31",
-      "label": "Tesla Battery Swap"
+      "label": "Tesla Battery Swap",
+      "unmapped": {
+        "reason": "not_connector",
+        "note": "Battery swapping, not a connector."
+      }
     },
     {
       "value": "32",

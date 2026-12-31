@@ -141,10 +141,18 @@
       "value": "socket:gb1002"
     },
     {
-      "value": "socket:domestic"
+      "value": "socket:domestic",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Any domestic socket, without its type."
+      }
     },
     {
-      "value": "socket:unknown"
+      "value": "socket:unknown",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     }
   ]
 }

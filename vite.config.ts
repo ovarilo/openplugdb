@@ -17,6 +17,9 @@ export default defineConfig({
     ignorePatterns: [
       'dist/**',
       'dist-data/**',
+      'schemas/export/**',
+      'tests/coverage-baseline.json',
+      'tests/contract/**',
       '.astro/**',
       'bun.lock',
       'public/images/icons/evicons/**',

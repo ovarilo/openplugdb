@@ -1,0 +1,1881 @@
+{
+  "ocpi-2.1.1": {
+    "mapped": {
+      "CHADEMO": [
+        "chademo: exact, identity, direct"
+      ],
+      "DOMESTIC_A": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15: exact, default, direct"
+      ],
+      "DOMESTIC_B": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15: exact, default, direct"
+      ],
+      "DOMESTIC_C": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "DOMESTIC_D": [
+        "bs-546-5a: broader, candidate, lossy"
+      ],
+      "DOMESTIC_E": [
+        "cee-7-type-e[cee-7-5-socket, cee-7-6-plug]: exact, identity, direct"
+      ],
+      "DOMESTIC_F": [
+        "cee-7-schuko[cee-7-3-socket, cee-7-4-plug]: exact, identity, direct",
+        "cee-7-schuko[cee-7-7-plug]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_G": [
+        "bs-1363: exact, identity, direct"
+      ],
+      "DOMESTIC_H": [
+        "si-32: exact, identity, direct"
+      ],
+      "DOMESTIC_I": [
+        "as-nzs-3112[10a-plug, 10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "DOMESTIC_J": [
+        "sn-441011[t12-plug, t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_K": [
+        "ds-60884-2-d1: exact, identity, direct"
+      ],
+      "DOMESTIC_L": [
+        "cei-23-50: exact, identity, direct"
+      ],
+      "IEC_60309_2_single_16": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_16": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_32": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_64": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_62196_T1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "IEC_62196_T1_COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "IEC_62196_T2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "IEC_62196_T2_COMBO": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "IEC_62196_T3A": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "IEC_62196_T3C": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "TESLA_R": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "TESLA_S": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {},
+    "unlisted": []
+  },
+  "ocpi-2.2.1": {
+    "mapped": {
+      "CHADEMO": [
+        "chademo: exact, identity, direct"
+      ],
+      "CHAOJI": [
+        "chaoji: exact, identity, direct"
+      ],
+      "DOMESTIC_A": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15: exact, default, direct"
+      ],
+      "DOMESTIC_B": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15: exact, default, direct"
+      ],
+      "DOMESTIC_C": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "DOMESTIC_D": [
+        "bs-546-5a: broader, candidate, lossy"
+      ],
+      "DOMESTIC_E": [
+        "cee-7-type-e[cee-7-5-socket, cee-7-6-plug]: exact, identity, direct"
+      ],
+      "DOMESTIC_F": [
+        "cee-7-schuko[cee-7-3-socket, cee-7-4-plug]: exact, identity, direct",
+        "cee-7-schuko[cee-7-7-plug]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_G": [
+        "bs-1363: exact, identity, direct"
+      ],
+      "DOMESTIC_H": [
+        "si-32: exact, identity, direct"
+      ],
+      "DOMESTIC_I": [
+        "as-nzs-3112[10a-plug, 10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "DOMESTIC_J": [
+        "sn-441011[t12-plug, t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_K": [
+        "ds-60884-2-d1: exact, identity, direct"
+      ],
+      "DOMESTIC_L": [
+        "cei-23-50: exact, identity, direct"
+      ],
+      "DOMESTIC_M": [
+        "bs-546-15a: exact, identity, direct"
+      ],
+      "DOMESTIC_N": [
+        "iec-60906-1: exact, identity, direct"
+      ],
+      "DOMESTIC_O": [
+        "tis-166[class-ii-plug]: partial, candidate, conditional",
+        "tis-166[earthed-plug, socket]: exact, identity, direct"
+      ],
+      "GBT_AC": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "GBT_DC": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "IEC_60309_2_single_16": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_16": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_32": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_64": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_62196_T1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "IEC_62196_T1_COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "IEC_62196_T2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "IEC_62196_T2_COMBO": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "IEC_62196_T3A": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "IEC_62196_T3C": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "NEMA_5_20": [
+        "nema-5-20: exact, identity, direct"
+      ],
+      "NEMA_6_30": [
+        "nema-6-30: exact, identity, direct"
+      ],
+      "NEMA_6_50": [
+        "nema-6-50: exact, identity, direct"
+      ],
+      "NEMA_10_30": [
+        "nema-10-30: exact, identity, direct"
+      ],
+      "NEMA_10_50": [
+        "nema-10-50: exact, identity, direct"
+      ],
+      "NEMA_14_30": [
+        "nema-14-30: exact, identity, direct"
+      ],
+      "NEMA_14_50": [
+        "nema-14-50: exact, identity, direct"
+      ],
+      "PANTOGRAPH_BOTTOM_UP": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "PANTOGRAPH_TOP_DOWN": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "TESLA_R": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "TESLA_S": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {},
+    "unlisted": []
+  },
+  "ocpi-2.3.0": {
+    "mapped": {
+      "CHADEMO": [
+        "chademo: exact, identity, direct"
+      ],
+      "CHAOJI": [
+        "chaoji: exact, identity, direct"
+      ],
+      "DOMESTIC_A": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15: exact, default, direct"
+      ],
+      "DOMESTIC_B": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15: exact, default, direct"
+      ],
+      "DOMESTIC_C": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "DOMESTIC_D": [
+        "bs-546-5a: broader, candidate, lossy"
+      ],
+      "DOMESTIC_E": [
+        "cee-7-type-e[cee-7-5-socket, cee-7-6-plug]: exact, identity, direct"
+      ],
+      "DOMESTIC_F": [
+        "cee-7-schuko[cee-7-3-socket, cee-7-4-plug]: exact, identity, direct",
+        "cee-7-schuko[cee-7-7-plug]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_G": [
+        "bs-1363: exact, identity, direct"
+      ],
+      "DOMESTIC_H": [
+        "si-32: exact, identity, direct"
+      ],
+      "DOMESTIC_I": [
+        "as-nzs-3112[10a-plug, 10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "DOMESTIC_J": [
+        "sn-441011[t12-plug, t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "DOMESTIC_K": [
+        "ds-60884-2-d1: exact, identity, direct"
+      ],
+      "DOMESTIC_L": [
+        "cei-23-50: exact, identity, direct"
+      ],
+      "DOMESTIC_M": [
+        "bs-546-15a: exact, identity, direct"
+      ],
+      "DOMESTIC_N": [
+        "iec-60906-1: exact, identity, direct"
+      ],
+      "DOMESTIC_O": [
+        "tis-166[class-ii-plug]: partial, candidate, conditional",
+        "tis-166[earthed-plug, socket]: exact, identity, direct"
+      ],
+      "GBT_AC": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "GBT_DC": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "IEC_60309_2_single_16": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_16": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_32": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_60309_2_three_64": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "IEC_62196_T1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "IEC_62196_T1_COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "IEC_62196_T2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "IEC_62196_T2_COMBO": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "IEC_62196_T3A": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "IEC_62196_T3C": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "MCS": [
+        "mcs: exact, identity, direct"
+      ],
+      "NEMA_10_30": [
+        "nema-10-30: exact, identity, direct"
+      ],
+      "NEMA_10_50": [
+        "nema-10-50: exact, identity, direct"
+      ],
+      "NEMA_14_30": [
+        "nema-14-30: exact, identity, direct"
+      ],
+      "NEMA_14_50": [
+        "nema-14-50: exact, identity, direct"
+      ],
+      "NEMA_5_20": [
+        "nema-5-20: exact, identity, direct"
+      ],
+      "NEMA_6_30": [
+        "nema-6-30: exact, identity, direct"
+      ],
+      "NEMA_6_50": [
+        "nema-6-50: exact, identity, direct"
+      ],
+      "PANTOGRAPH_BOTTOM_UP": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "PANTOGRAPH_TOP_DOWN": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "SAE_J3400": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ],
+      "TESLA_R": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "TESLA_S": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {},
+    "unlisted": []
+  },
+  "openchargemap": {
+    "mapped": {
+      "1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "2": [
+        "chademo: exact, identity, direct"
+      ],
+      "3": [
+        "bs-1363: exact, identity, direct"
+      ],
+      "4": [
+        "iec-60309-16a-2p-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h: broader, candidate, lossy"
+      ],
+      "5": [
+        "sae-j1773[large-paddle, large-paddle-inlet]: exact, identity, direct"
+      ],
+      "6": [
+        "sae-j1773[small-paddle, small-paddle-inlet]: exact, identity, direct"
+      ],
+      "7": [
+        "avcon: exact, identity, direct"
+      ],
+      "8": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "9": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "10": [
+        "nema-14-30[14-30r-receptacle]: exact, identity, direct"
+      ],
+      "11": [
+        "nema-14-50[14-50r-receptacle]: exact, identity, direct"
+      ],
+      "13": [
+        "europlug: exact, identity, direct"
+      ],
+      "14": [
+        "nema-6-20[6-20r-receptacle]: exact, identity, direct"
+      ],
+      "15": [
+        "nema-6-15[6-15r-receptacle]: exact, identity, direct"
+      ],
+      "16": [
+        "iec-60309-16a-2p-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h: broader, candidate, lossy"
+      ],
+      "17": [
+        "iec-60309-125a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "22": [
+        "nema-5-15[5-15r-receptacle]: exact, identity, direct"
+      ],
+      "23": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "25": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "26": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "27": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ],
+      "28": [
+        "cee-7-schuko[cee-7-3-socket, cee-7-4-plug]: exact, identity, direct"
+      ],
+      "29": [
+        "as-nzs-3112[10a-socket]: exact, identity, direct"
+      ],
+      "32": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "33": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "34": [
+        "iec-60309-16a-2p-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h: broader, candidate, lossy"
+      ],
+      "35": [
+        "iec-60309-125a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "36": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "1036": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "1037": [
+        "sn-441011[t13-socket]: exact, identity, direct"
+      ],
+      "1038": [
+        "gb-t-20234-2-ac[socket-outlet]: exact, identity, direct"
+      ],
+      "1039": [
+        "gb-t-20234-2-ac[vehicle-connector]: exact, identity, direct"
+      ],
+      "1040": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "1041": [
+        "as-nzs-3123-32a-5-pin: broader, candidate, lossy"
+      ],
+      "1042": [
+        "nema-tt-30[tt-30r-receptacle]: exact, identity, direct"
+      ],
+      "1043": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "1044": [
+        "chaoji: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "0": "sentinel",
+      "18": "no_family",
+      "21": "no_family",
+      "24": "not_connector",
+      "30": "ambiguous",
+      "31": "not_connector"
+    },
+    "unlisted": []
+  },
+  "openstreetmap": {
+    "mapped": {
+      "socket:type1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "socket:type1_combo": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "socket:type2": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:type2_cable": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "socket:type2_combo": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "socket:chademo": [
+        "chademo: exact, identity, direct"
+      ],
+      "socket:nacs": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ],
+      "socket:gb_ac": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "socket:gb_dc": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "socket:mcs": [
+        "mcs: exact, identity, direct"
+      ],
+      "socket:schuko": [
+        "cee-7-schuko[cee-7-3-socket]: exact, identity, direct"
+      ],
+      "socket:typec": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "socket:typee": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "socket:bs1363": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "socket:as3112": [
+        "as-nzs-3112[10a-socket, 15a-socket]: broader, candidate, lossy"
+      ],
+      "socket:sev1011_t13": [
+        "sn-441011[t13-socket]: exact, identity, direct"
+      ],
+      "socket:sev1011_t23": [
+        "sn-441011[t23-socket]: exact, identity, direct"
+      ],
+      "socket:typek": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "socket:typeL": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: broader, candidate, lossy"
+      ],
+      "socket:cee_blue": [
+        "iec-60309-16a-2p-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:cee_red_16a": [
+        "iec-60309-16a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:cee_red_32a": [
+        "iec-60309-32a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:cee_red_63a": [
+        "iec-60309-63a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:cee_red_125a": [
+        "iec-60309-125a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:nema_1_15": [
+        "nema-1-15[1-15r-receptacle]: exact, identity, direct"
+      ],
+      "socket:nema_5_15": [
+        "nema-5-15[5-15r-receptacle]: exact, identity, direct"
+      ],
+      "socket:nema_5_20": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "socket:type3a": [
+        "iec-62196-type-3a[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:type3c": [
+        "iec-62196-type-3c[socket-outlet]: exact, identity, direct"
+      ],
+      "socket:chaoji": [
+        "chaoji: exact, identity, direct"
+      ],
+      "socket:tesla_roadster": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "socket:magne_charge": [
+        "sae-j1773: exact, identity, direct"
+      ],
+      "socket:type6": [
+        "iec-62196-6: exact, identity, direct"
+      ],
+      "socket:type7": [
+        "is-17017-2-7: exact, identity, direct"
+      ],
+      "socket:j3105-1": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "socket:j3105-2": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "socket:nema_14_30": [
+        "nema-14-30[14-30r-receptacle]: exact, identity, direct"
+      ],
+      "socket:nema_14_50": [
+        "nema-14-50[14-50r-receptacle]: exact, identity, direct"
+      ],
+      "socket:nema_TT_30": [
+        "nema-tt-30[tt-30r-receptacle]: exact, identity, direct"
+      ],
+      "socket:as3123_5pin": [
+        "as-nzs-3123-32a-5-pin[socket-outlet]: broader, candidate, lossy"
+      ],
+      "socket:sev1011_t15": [
+        "sn-441011-three-phase[t15-socket]: exact, identity, direct"
+      ],
+      "socket:sev1011_t25": [
+        "sn-441011-three-phase[t25-socket]: exact, identity, direct"
+      ],
+      "socket:gb1002": [
+        "gb-1002[10a-socket, 16a-socket]: broader, candidate, lossy"
+      ]
+    },
+    "unmapped": {
+      "socket:domestic": "ambiguous",
+      "socket:unknown": "sentinel"
+    },
+    "unlisted": []
+  },
+  "datex2-3": {
+    "mapped": {
+      "chademo": [
+        "chademo: exact, identity, direct"
+      ],
+      "cee3": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "cee5": [
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "domesticA": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15[1-15r-receptacle]: exact, default, direct"
+      ],
+      "domesticB": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15[5-15r-receptacle]: exact, default, direct"
+      ],
+      "domesticC": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "domesticD": [
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy"
+      ],
+      "domesticE": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "domesticF": [
+        "cee-7-schuko[cee-7-3-socket]: exact, identity, direct"
+      ],
+      "domesticG": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "domesticH": [
+        "si-32[si-32-socket]: exact, identity, direct"
+      ],
+      "domesticI": [
+        "as-nzs-3112[10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "domesticJ": [
+        "sn-441011[t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "domesticK": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "domesticL": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: exact, identity, direct"
+      ],
+      "domesticM": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "domesticN": [
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: exact, identity, direct"
+      ],
+      "domesticO": [
+        "tis-166[socket]: exact, identity, direct"
+      ],
+      "iec60309x2single16": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three16": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three32": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three64": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec62196T1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "iec62196T1COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "iec62196T2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "iec62196T2COMBO": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "iec62196T3A": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "iec62196T3C": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "pantographBottomUp": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "pantographTopDown": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "teslaConnectorEurope": [
+        "iec-62196-type-2[vehicle-connector]: partial, candidate, conditional"
+      ],
+      "teslaConnectorAmerica": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ],
+      "teslaR": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "teslaS": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {
+      "yazaki": "ambiguous",
+      "domestic": "ambiguous",
+      "other": "sentinel"
+    },
+    "unlisted": []
+  },
+  "datex2-afir-3.7": {
+    "mapped": {
+      "chademo": [
+        "chademo: exact, identity, direct"
+      ],
+      "cee3": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "cee5": [
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "domesticAType": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15[1-15r-receptacle]: exact, default, direct"
+      ],
+      "domesticBType": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15[5-15r-receptacle]: exact, default, direct"
+      ],
+      "domesticCType": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "domesticDType": [
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy"
+      ],
+      "domesticEType": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "domesticFType": [
+        "cee-7-schuko[cee-7-3-socket]: exact, identity, direct"
+      ],
+      "domesticGType": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "domesticHType": [
+        "si-32[si-32-socket]: exact, identity, direct"
+      ],
+      "domesticIType": [
+        "as-nzs-3112[10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "domesticJType": [
+        "sn-441011[t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "domesticKType": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "domesticLType": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: exact, identity, direct"
+      ],
+      "domesticMType": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "domesticNType": [
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: exact, identity, direct"
+      ],
+      "domesticOType": [
+        "tis-166[socket]: exact, identity, direct"
+      ],
+      "iec60309x2single16": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three16": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three32": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec60309x2three64": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "iec62196T1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "iec62196T1COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "iec62196T2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "iec62196T2COMBO": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "iec62196T3A": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "iec62196T3C": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "mcs": [
+        "mcs: exact, identity, direct"
+      ],
+      "pantographBottomUp": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "pantographTopDown": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "teslaConnectorEurope": [
+        "iec-62196-type-2[vehicle-connector]: partial, candidate, conditional"
+      ],
+      "teslaConnectorAmerica": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ],
+      "teslaR": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "teslaS": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {
+      "yazaki": "ambiguous",
+      "domestic": "ambiguous",
+      "other": "sentinel"
+    },
+    "unlisted": []
+  },
+  "oicp-2.3": {
+    "mapped": {
+      "Small Paddle Inductive": [
+        "sae-j1773[small-paddle, small-paddle-inlet]: exact, identity, direct"
+      ],
+      "Large Paddle Inductive": [
+        "sae-j1773[large-paddle, large-paddle-inlet]: exact, identity, direct"
+      ],
+      "AVCON Connector": [
+        "avcon[vehicle-connector]: exact, identity, direct"
+      ],
+      "NEMA 5-20": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "Type E French Standard": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "Type F Schuko": [
+        "cee-7-schuko[cee-7-3-socket, cee-7-4-plug]: exact, identity, direct"
+      ],
+      "Type G British Standard": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "Type J Swiss Standard": [
+        "sn-441011[t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "Type 1 Connector (Cable Attached)": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "Type 2 Outlet": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "Type 2 Connector (Cable Attached)": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "Type 3 Outlet": [
+        "iec-62196-type-3a[socket-outlet]: broader, candidate, lossy",
+        "iec-62196-type-3c[socket-outlet]: broader, candidate, lossy"
+      ],
+      "IEC 60309 Single Phase": [
+        "iec-60309-16a-2p-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h: broader, candidate, lossy"
+      ],
+      "IEC 60309 Three Phase": [
+        "iec-60309-125a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "CCS Combo 2 Plug (Cable Attached)": [
+        "ccs-combo-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "CCS Combo 1 Plug (Cable Attached)": [
+        "ccs-combo-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "CHAdeMO": [
+        "chademo: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "Tesla Connector": "ambiguous"
+    },
+    "unlisted": []
+  },
+  "emip-0.7.4": {
+    "mapped": {
+      "1": [
+        "iec-62196-type-2[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "2": [
+        "chademo[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "3": [
+        "ccs-combo-2[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "4": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy"
+      ],
+      "5": [
+        "iec-60309-16a-2p-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h[socket-outlet]: broader, candidate, lossy"
+      ],
+      "6": [
+        "iec-60309-125a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy"
+      ],
+      "7": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "8": [
+        "iec-62196-type-2[socket-outlet]: narrower, identity, conditional"
+      ],
+      "9": [
+        "iec-62196-type-2[socket-outlet]: narrower, identity, conditional"
+      ],
+      "10": [
+        "iec-62196-type-3c[socket-outlet]: narrower, identity, conditional"
+      ],
+      "11": [
+        "iec-62196-type-2[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "12": [
+        "iec-62196-type-3a[socket-outlet]: exact, identity, direct"
+      ],
+      "13": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "14": [
+        "avcon[vehicle-connector]: exact, identity, direct"
+      ],
+      "16": [
+        "tesla-roadster[vehicle-connector]: exact, identity, direct"
+      ],
+      "17": [
+        "iec-62196-type-3c[socket-outlet]: narrower, identity, conditional"
+      ],
+      "18": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "19": [
+        "sn-441011[t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "20": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "21": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: exact, identity, direct"
+      ],
+      "22": [
+        "chademo[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "23": [
+        "ccs-combo-2[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "24": [
+        "chademo[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "25": [
+        "ccs-combo-2[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "26": [
+        "iec-62196-type-2[vehicle-connector]: partial, candidate, conditional"
+      ],
+      "27": [
+        "iec-62196-type-2[vehicle-connector]: partial, candidate, conditional"
+      ],
+      "28": [
+        "gb-t-20234-3-dc[vehicle-connector]: narrower, identity, conditional"
+      ],
+      "29": [
+        "jis-c-8303[2-pin-plug, 2-pin-socket]: partial, candidate, conditional: in JP",
+        "nema-1-15[1-15r-receptacle]: exact, default, direct"
+      ],
+      "30": [
+        "jis-c-8303[earthed-plug, earthed-socket]: partial, candidate, conditional: in JP",
+        "nema-5-15[5-15r-receptacle]: exact, default, direct"
+      ],
+      "31": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "32": [
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy"
+      ],
+      "33": [
+        "si-32[si-32-socket]: exact, identity, direct"
+      ],
+      "34": [
+        "as-nzs-3112[10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "35": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "36": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "37": [
+        "ccs-combo-1: narrower, identity, conditional"
+      ],
+      "38": [
+        "chaoji: exact, identity, direct"
+      ],
+      "39": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "40": [
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: exact, identity, direct"
+      ],
+      "41": [
+        "tis-166[socket]: exact, identity, direct"
+      ],
+      "42": [
+        "gb-t-20234-2-ac: narrower, identity, conditional"
+      ],
+      "43": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "44": [
+        "nema-6-30[6-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "45": [
+        "nema-6-30[6-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "46": [
+        "nema-6-50[6-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "47": [
+        "nema-6-50[6-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "48": [
+        "nema-10-30[10-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "49": [
+        "nema-10-30[10-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "50": [
+        "nema-10-50[10-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "51": [
+        "nema-10-50[10-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "52": [
+        "nema-14-30[14-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "53": [
+        "nema-14-30[14-30r-receptacle]: narrower, identity, conditional"
+      ],
+      "54": [
+        "nema-14-50[14-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "55": [
+        "nema-14-50[14-50r-receptacle]: narrower, identity, conditional"
+      ],
+      "56": [
+        "pantograph-bottom-up: narrower, identity, conditional"
+      ],
+      "57": [
+        "pantograph-top-down: narrower, identity, conditional"
+      ]
+    },
+    "unmapped": {
+      "0": "sentinel",
+      "15": "ambiguous"
+    },
+    "unlisted": []
+  },
+  "emip-0.7.4-footprint": {
+    "mapped": {
+      "2": [
+        "chademo[vehicle-connector]: exact, identity, direct"
+      ],
+      "3": [
+        "ccs-combo-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "4": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy"
+      ],
+      "5": [
+        "iec-60309-16a-2p-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h[socket-outlet]: broader, candidate, lossy"
+      ],
+      "6": [
+        "iec-60309-125a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy"
+      ],
+      "7": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "9": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "10": [
+        "iec-62196-type-3c[socket-outlet]: exact, identity, direct"
+      ],
+      "11": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "12": [
+        "iec-62196-type-3a[socket-outlet]: exact, identity, direct"
+      ],
+      "14": [
+        "avcon[vehicle-connector]: exact, identity, direct"
+      ],
+      "16": [
+        "tesla-roadster[vehicle-connector]: exact, identity, direct"
+      ],
+      "18": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "19": [
+        "sn-441011[t13-socket]: exact, identity, direct",
+        "sn-441011[t23-socket]: partial, candidate, conditional"
+      ],
+      "20": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "21": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: exact, identity, direct"
+      ],
+      "22": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "23": [
+        "nema-1-15[1-15r-receptacle]: exact, identity, direct"
+      ],
+      "28": [
+        "as-nzs-3112[10a-socket]: exact, default, direct",
+        "as-nzs-3112[15a-socket]: partial, candidate, conditional",
+        "gb-1002[10a-plug, 10a-socket]: partial, candidate, conditional: in CN",
+        "iram-2073[10a-plug, 10a-socket]: partial, candidate, conditional: in AR"
+      ],
+      "29": [
+        "iec-60309-32a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "30": [
+        "iec-60309-63a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "31": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "32": [
+        "chaoji: exact, identity, direct"
+      ],
+      "33": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "34": [
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: exact, identity, direct"
+      ],
+      "35": [
+        "tis-166[socket]: exact, identity, direct"
+      ],
+      "36": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "37": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "38": [
+        "nema-6-30[6-30r-receptacle]: exact, identity, direct"
+      ],
+      "39": [
+        "nema-6-50[6-50r-receptacle]: exact, identity, direct"
+      ],
+      "40": [
+        "nema-10-30[10-30r-receptacle]: exact, identity, direct"
+      ],
+      "41": [
+        "nema-10-50[10-50r-receptacle]: exact, identity, direct"
+      ],
+      "42": [
+        "nema-14-30[14-30r-receptacle]: exact, identity, direct"
+      ],
+      "43": [
+        "nema-14-50[14-50r-receptacle]: exact, identity, direct"
+      ],
+      "44": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "45": [
+        "pantograph-top-down: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "0": "sentinel",
+      "15": "ambiguous",
+      "24": "ambiguous",
+      "25": "ambiguous",
+      "26": "ambiguous",
+      "27": "ambiguous"
+    },
+    "unlisted": []
+  },
+  "ocpp-2.0.1": {
+    "mapped": {
+      "cCCS1": [
+        "ccs-combo-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "cCCS2": [
+        "ccs-combo-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "cG105": [
+        "chademo[vehicle-connector]: exact, identity, direct"
+      ],
+      "cType1": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "cType2": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "s309-1P-16A": [
+        "iec-60309-16a-2p-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-1P-32A": [
+        "iec-60309-32a-2p-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-3P-16A": [
+        "iec-60309-16a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-3P-32A": [
+        "iec-60309-32a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "sBS1361": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "sCEE-7-7": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy"
+      ],
+      "sType2": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "sType3": [
+        "iec-62196-type-3a[socket-outlet]: broader, candidate, lossy",
+        "iec-62196-type-3c[socket-outlet]: broader, candidate, lossy"
+      ],
+      "Other1PhMax16A": [
+        "as-nzs-3112[10a-socket, 15a-socket]: broader, candidate, lossy",
+        "bs-546-15a[socket]: broader, candidate, lossy",
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy",
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: broader, candidate, lossy",
+        "ds-60884-2-d1[earthed-socket]: broader, candidate, lossy",
+        "gb-1002[10a-socket, 16a-socket]: broader, candidate, lossy",
+        "iec-60906-1[iec-socket, nbr-10a-socket]: broader, candidate, lossy",
+        "iram-2073[10a-socket]: broader, candidate, lossy",
+        "jis-c-8303[2-pin-socket, earthed-socket]: broader, candidate, lossy",
+        "nema-1-15[1-15r-receptacle]: broader, candidate, lossy",
+        "nema-5-15[5-15r-receptacle]: broader, candidate, lossy",
+        "nema-6-15[6-15r-receptacle]: broader, candidate, lossy",
+        "si-32[si-32-socket]: broader, candidate, lossy",
+        "sn-441011[t13-socket, t23-socket]: broader, candidate, lossy",
+        "tis-166[socket]: broader, candidate, lossy"
+      ],
+      "Other1PhOver16A": [
+        "iec-60906-1[nbr-20a-socket]: broader, candidate, lossy",
+        "iram-2073[20a-socket]: broader, candidate, lossy",
+        "nema-10-30[10-30r-receptacle]: broader, candidate, lossy",
+        "nema-10-50[10-50r-receptacle]: broader, candidate, lossy",
+        "nema-14-30[14-30r-receptacle]: broader, candidate, lossy",
+        "nema-14-50[14-50r-receptacle]: broader, candidate, lossy",
+        "nema-5-20[5-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-20[6-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-30[6-30r-receptacle]: broader, candidate, lossy",
+        "nema-6-50[6-50r-receptacle]: broader, candidate, lossy",
+        "nema-l14-30[l14-30r-receptacle]: broader, candidate, lossy",
+        "nema-l5-30[l5-30r-receptacle]: broader, candidate, lossy",
+        "nema-l6-30[l6-30r-receptacle]: broader, candidate, lossy",
+        "nema-tt-30[tt-30r-receptacle]: broader, candidate, lossy"
+      ],
+      "Other3Ph": [
+        "as-nzs-3123-32a-5-pin[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-125a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "sn-441011-three-phase[t15-socket, t25-socket]: broader, candidate, lossy"
+      ],
+      "Pan": [
+        "pantograph-bottom-up[infrastructure-side]: broader, candidate, lossy",
+        "pantograph-top-down[infrastructure-side]: broader, candidate, lossy"
+      ]
+    },
+    "unmapped": {
+      "cTesla": "ambiguous",
+      "wInductive": "not_connector",
+      "wResonant": "not_connector",
+      "Undetermined": "sentinel",
+      "Unknown": "sentinel"
+    },
+    "unlisted": []
+  },
+  "ocpp-2.1": {
+    "mapped": {
+      "cCCS1": [
+        "ccs-combo-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "cCCS2": [
+        "ccs-combo-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "cChaoJi": [
+        "chaoji[vehicle-connector]: exact, identity, direct"
+      ],
+      "cG105": [
+        "chademo[vehicle-connector]: exact, identity, direct"
+      ],
+      "cGBT-DC": [
+        "gb-t-20234-3-dc[vehicle-connector]: exact, identity, direct"
+      ],
+      "cLECCS": [
+        "is-17017-2-7[vehicle-connector]: exact, identity, direct"
+      ],
+      "cMCS": [
+        "mcs[vehicle-connector]: exact, identity, direct"
+      ],
+      "cNACS": [
+        "sae-j3400-nacs[vehicle-connector]: exact, identity, direct"
+      ],
+      "cType1": [
+        "iec-62196-type-1[vehicle-connector]: exact, identity, direct"
+      ],
+      "cType2": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "s309-1P-16A": [
+        "iec-60309-16a-2p-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-1P-32A": [
+        "iec-60309-32a-2p-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-3P-16A": [
+        "iec-60309-16a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "s309-3P-32A": [
+        "iec-60309-32a-3p-n-e-6h[socket-outlet]: exact, identity, direct"
+      ],
+      "sBS1361": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "sCEE-7-7": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy"
+      ],
+      "sType2": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "sType3": [
+        "iec-62196-type-3a[socket-outlet]: broader, candidate, lossy",
+        "iec-62196-type-3c[socket-outlet]: broader, candidate, lossy"
+      ],
+      "OppCharge": [
+        "pantograph-top-down[infrastructure-side]: exact, identity, direct"
+      ],
+      "Other1PhMax16A": [
+        "as-nzs-3112[10a-socket, 15a-socket]: broader, candidate, lossy",
+        "bs-546-15a[socket]: broader, candidate, lossy",
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy",
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: broader, candidate, lossy",
+        "ds-60884-2-d1[earthed-socket]: broader, candidate, lossy",
+        "gb-1002[10a-socket, 16a-socket]: broader, candidate, lossy",
+        "iec-60906-1[iec-socket, nbr-10a-socket]: broader, candidate, lossy",
+        "iram-2073[10a-socket]: broader, candidate, lossy",
+        "jis-c-8303[2-pin-socket, earthed-socket]: broader, candidate, lossy",
+        "nema-1-15[1-15r-receptacle]: broader, candidate, lossy",
+        "nema-5-15[5-15r-receptacle]: broader, candidate, lossy",
+        "nema-6-15[6-15r-receptacle]: broader, candidate, lossy",
+        "si-32[si-32-socket]: broader, candidate, lossy",
+        "sn-441011[t13-socket, t23-socket]: broader, candidate, lossy",
+        "tis-166[socket]: broader, candidate, lossy"
+      ],
+      "Other1PhOver16A": [
+        "iec-60906-1[nbr-20a-socket]: broader, candidate, lossy",
+        "iram-2073[20a-socket]: broader, candidate, lossy",
+        "nema-10-30[10-30r-receptacle]: broader, candidate, lossy",
+        "nema-10-50[10-50r-receptacle]: broader, candidate, lossy",
+        "nema-14-30[14-30r-receptacle]: broader, candidate, lossy",
+        "nema-14-50[14-50r-receptacle]: broader, candidate, lossy",
+        "nema-5-20[5-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-20[6-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-30[6-30r-receptacle]: broader, candidate, lossy",
+        "nema-6-50[6-50r-receptacle]: broader, candidate, lossy",
+        "nema-l14-30[l14-30r-receptacle]: broader, candidate, lossy",
+        "nema-l5-30[l5-30r-receptacle]: broader, candidate, lossy",
+        "nema-l6-30[l6-30r-receptacle]: broader, candidate, lossy",
+        "nema-tt-30[tt-30r-receptacle]: broader, candidate, lossy"
+      ],
+      "Other3Ph": [
+        "as-nzs-3123-32a-5-pin[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-125a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h[socket-outlet]: broader, candidate, lossy",
+        "sn-441011-three-phase[t15-socket, t25-socket]: broader, candidate, lossy"
+      ],
+      "Pan": [
+        "pantograph-bottom-up[infrastructure-side]: broader, candidate, lossy",
+        "pantograph-top-down[infrastructure-side]: broader, candidate, lossy"
+      ]
+    },
+    "unmapped": {
+      "bBatterySlot": "not_connector",
+      "cNACS-CCS1": "ambiguous",
+      "cCCS1-NACS": "ambiguous",
+      "cTesla": "ambiguous",
+      "cUltraChaoJi": "no_family",
+      "sType1": "no_family",
+      "wInductive": "not_connector",
+      "wResonant": "not_connector",
+      "Undetermined": "sentinel",
+      "Unknown": "sentinel"
+    },
+    "unlisted": []
+  },
+  "irve-2.3.0": {
+    "mapped": {
+      "prise_type_ef": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy"
+      ],
+      "prise_type_2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "prise_type_combo_ccs": [
+        "ccs-combo-2: broader, candidate, lossy"
+      ],
+      "prise_type_chademo": [
+        "chademo: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "prise_type_autre": "sentinel"
+    },
+    "unlisted": []
+  },
+  "afdc": {
+    "mapped": {
+      "NEMA1450": [
+        "nema-14-50[14-50r-receptacle]: exact, identity, direct"
+      ],
+      "NEMA515": [
+        "nema-5-15[5-15r-receptacle]: exact, identity, direct"
+      ],
+      "NEMA520": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "J1772": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "TESLA": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ],
+      "J1772COMBO": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "CHADEMO": [
+        "chademo: exact, identity, direct"
+      ],
+      "J3271": [
+        "mcs: exact, identity, direct"
+      ]
+    },
+    "unmapped": {},
+    "unlisted": []
+  },
+  "nobil": {
+    "mapped": {
+      "30": [
+        "chademo: exact, identity, direct"
+      ],
+      "31": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "32": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "39": [
+        "ccs-combo-2: broader, candidate, lossy"
+      ],
+      "50": [
+        "cee-7-schuko[cee-7-3-socket]: broader, component, conditional",
+        "iec-62196-type-2: broader, component, conditional"
+      ],
+      "60": [
+        "iec-62196-type-1: broader, component, conditional",
+        "iec-62196-type-2: broader, component, conditional"
+      ],
+      "87": [
+        "mcs: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "0": "sentinel",
+      "40": "ambiguous",
+      "70": "not_connector",
+      "82": "not_connector"
+    },
+    "unlisted": []
+  },
+  "google-places": {
+    "mapped": {
+      "EV_CONNECTOR_TYPE_J1772": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "EV_CONNECTOR_TYPE_TYPE_2": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "EV_CONNECTOR_TYPE_CHADEMO": [
+        "chademo: exact, identity, direct"
+      ],
+      "EV_CONNECTOR_TYPE_CCS_COMBO_1": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "EV_CONNECTOR_TYPE_CCS_COMBO_2": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_GB_T": [
+        "gb-t-20234-2-ac: broader, candidate, lossy",
+        "gb-t-20234-3-dc: broader, candidate, lossy"
+      ],
+      "EV_CONNECTOR_TYPE_UNSPECIFIED_WALL_OUTLET": [
+        "as-nzs-3112[10a-socket, 15a-socket]: broader, candidate, lossy",
+        "bs-1363[bs-1363-socket]: broader, candidate, lossy",
+        "bs-546-15a[socket]: broader, candidate, lossy",
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy",
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy",
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: broader, candidate, lossy",
+        "ds-60884-2-d1[earthed-socket]: broader, candidate, lossy",
+        "gb-1002[10a-socket, 16a-socket]: broader, candidate, lossy",
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: broader, candidate, lossy",
+        "iram-2073[10a-socket, 20a-socket]: broader, candidate, lossy",
+        "jis-c-8303[2-pin-socket, earthed-socket]: broader, candidate, lossy",
+        "nema-1-15[1-15r-receptacle]: broader, candidate, lossy",
+        "nema-10-30[10-30r-receptacle]: broader, candidate, lossy",
+        "nema-10-50[10-50r-receptacle]: broader, candidate, lossy",
+        "nema-14-30[14-30r-receptacle]: broader, candidate, lossy",
+        "nema-14-50[14-50r-receptacle]: broader, candidate, lossy",
+        "nema-5-15[5-15r-receptacle]: broader, candidate, lossy",
+        "nema-5-20[5-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-15[6-15r-receptacle]: broader, candidate, lossy",
+        "nema-6-20[6-20r-receptacle]: broader, candidate, lossy",
+        "nema-6-30[6-30r-receptacle]: broader, candidate, lossy",
+        "nema-6-50[6-50r-receptacle]: broader, candidate, lossy",
+        "nema-tt-30[tt-30r-receptacle]: broader, candidate, lossy",
+        "si-32[si-32-socket]: broader, candidate, lossy",
+        "sn-441011[t13-socket, t23-socket]: broader, candidate, lossy",
+        "tis-166[socket]: broader, candidate, lossy"
+      ],
+      "EV_CONNECTOR_TYPE_NACS": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "EV_CONNECTOR_TYPE_UNSPECIFIED": "sentinel",
+      "EV_CONNECTOR_TYPE_OTHER": "sentinel",
+      "EV_CONNECTOR_TYPE_TESLA": "ambiguous"
+    },
+    "unlisted": []
+  },
+  "tomtom": {
+    "mapped": {
+      "StandardHouseholdCountrySpecific": [
+        "as-nzs-3112[10a-socket, 15a-socket]: broader, candidate, lossy",
+        "bs-1363[bs-1363-socket]: broader, candidate, lossy",
+        "bs-546-15a[socket]: broader, candidate, lossy",
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy",
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, lossy",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, lossy",
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: broader, candidate, lossy",
+        "ds-60884-2-d1[earthed-socket]: broader, candidate, lossy",
+        "gb-1002[10a-socket, 16a-socket]: broader, candidate, lossy",
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: broader, candidate, lossy",
+        "iram-2073[10a-socket]: broader, candidate, lossy",
+        "jis-c-8303[2-pin-socket, earthed-socket]: broader, candidate, lossy",
+        "nema-1-15[1-15r-receptacle]: broader, candidate, lossy",
+        "nema-5-15[5-15r-receptacle]: broader, candidate, lossy",
+        "si-32[si-32-socket]: broader, candidate, lossy",
+        "sn-441011[t13-socket, t23-socket]: broader, candidate, lossy",
+        "tis-166[socket]: broader, candidate, lossy"
+      ],
+      "IEC62196Type1": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "IEC62196Type1CCS": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "IEC62196Type2CableAttached": [
+        "iec-62196-type-2[vehicle-connector]: exact, identity, direct"
+      ],
+      "IEC62196Type2Outlet": [
+        "iec-62196-type-2[socket-outlet]: exact, identity, direct"
+      ],
+      "IEC62196Type2CCS": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "IEC62196Type3": [
+        "iec-62196-type-3a: broader, candidate, lossy",
+        "iec-62196-type-3c: broader, candidate, lossy"
+      ],
+      "Chademo": [
+        "chademo: exact, identity, direct"
+      ],
+      "GBT20234Part2": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "GBT20234Part3": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "IEC60309AC3PhaseRed": [
+        "iec-60309-125a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-16a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-3p-n-e-6h: broader, candidate, lossy",
+        "iec-60309-63a-3p-n-e-6h: broader, candidate, lossy"
+      ],
+      "IEC60309AC1PhaseBlue": [
+        "iec-60309-16a-2p-e-6h: broader, candidate, lossy",
+        "iec-60309-32a-2p-e-6h: broader, candidate, lossy"
+      ],
+      "Tesla": [
+        "iec-62196-type-2[vehicle-connector]: partial, candidate, conditional: in europe",
+        "sae-j3400-nacs: partial, candidate, conditional: in north_america"
+      ],
+      "MCS": [
+        "mcs: exact, identity, direct"
+      ]
+    },
+    "unmapped": {
+      "IEC60309DCWhite": "no_family"
+    },
+    "unlisted": []
+  },
+  "here": {
+    "mapped": {
+      "3": [
+        "sae-j1773[small-paddle, small-paddle-inlet]: exact, identity, never"
+      ],
+      "4": [
+        "sae-j1773[large-paddle, large-paddle-inlet]: exact, identity, never"
+      ],
+      "5": [
+        "nema-5-15[5-15r-receptacle]: exact, identity, direct"
+      ],
+      "6": [
+        "nema-5-20[5-20r-receptacle]: exact, identity, direct"
+      ],
+      "7": [
+        "bs-546-5a[bs-546-5a-socket]: broader, candidate, lossy"
+      ],
+      "8": [
+        "cee-7-type-e[cee-7-5-socket]: exact, identity, direct"
+      ],
+      "9": [
+        "cee-7-schuko[cee-7-3-socket]: exact, identity, direct"
+      ],
+      "10": [
+        "cee-7-schuko[cee-7-3-socket]: broader, candidate, never",
+        "cee-7-type-e[cee-7-5-socket]: broader, candidate, never"
+      ],
+      "11": [
+        "bs-1363[bs-1363-socket]: exact, identity, direct"
+      ],
+      "12": [
+        "si-32[si-32-socket]: exact, identity, direct"
+      ],
+      "13": [
+        "as-nzs-3112[10a-socket]: exact, identity, direct"
+      ],
+      "14": [
+        "gb-1002: exact, identity, never"
+      ],
+      "15": [
+        "iram-2073: exact, identity, never"
+      ],
+      "16": [
+        "sn-441011[t13-socket]: exact, identity, never"
+      ],
+      "17": [
+        "sn-441011-three-phase[t15-plug, t15-socket]: exact, identity, never"
+      ],
+      "18": [
+        "sn-441011[t23-socket]: exact, identity, never"
+      ],
+      "19": [
+        "sn-441011-three-phase[t25-plug, t25-socket]: exact, identity, never"
+      ],
+      "20": [
+        "ds-60884-2-d1[earthed-socket]: exact, identity, direct"
+      ],
+      "21": [
+        "tis-166[socket]: exact, identity, never"
+      ],
+      "22": [
+        "cei-23-50[10a-socket, 16a-socket, bipasso-socket]: exact, identity, direct"
+      ],
+      "23": [
+        "bs-546-15a[socket]: exact, identity, never"
+      ],
+      "24": [
+        "iec-60906-1[iec-socket]: exact, identity, never"
+      ],
+      "25": [
+        "avcon: exact, identity, never"
+      ],
+      "29": [
+        "chademo: exact, identity, direct"
+      ],
+      "30": [
+        "iec-62196-type-1: exact, identity, direct"
+      ],
+      "31": [
+        "iec-62196-type-2: exact, identity, direct"
+      ],
+      "32": [
+        "iec-62196-type-3c: exact, identity, direct"
+      ],
+      "33": [
+        "ccs-combo-1: exact, identity, direct"
+      ],
+      "34": [
+        "ccs-combo-2: exact, identity, direct"
+      ],
+      "35": [
+        "iec-60309-16a-2p-e-6h: exact, identity, direct"
+      ],
+      "36": [
+        "iec-60309-16a-3p-n-e-6h: exact, identity, direct"
+      ],
+      "42": [
+        "sn-441011[t13-socket, t23-socket]: exact, identity, direct"
+      ],
+      "43": [
+        "sae-j3400-nacs: exact, identity, direct"
+      ],
+      "47": [
+        "as-nzs-3112[15a-socket]: exact, identity, never"
+      ],
+      "48": [
+        "nema-1-15[1-15r-receptacle]: exact, identity, direct"
+      ],
+      "49": [
+        "europlug: partial, candidate, conditional"
+      ],
+      "50": [
+        "iec-62196-type-3a: exact, identity, direct"
+      ],
+      "51": [
+        "nema-14-50[14-50r-receptacle]: exact, identity, direct"
+      ],
+      "52": [
+        "gb-t-20234-2-ac: exact, identity, direct"
+      ],
+      "53": [
+        "gb-t-20234-3-dc: exact, identity, direct"
+      ],
+      "54": [
+        "iec-62196-type-2: exact, identity, never"
+      ],
+      "55": [
+        "nema-6-50[6-50r-receptacle]: exact, identity, direct"
+      ],
+      "56": [
+        "chaoji: exact, identity, direct"
+      ],
+      "57": [
+        "iec-60906-1[iec-socket, nbr-10a-socket, nbr-20a-socket]: exact, identity, direct"
+      ],
+      "58": [
+        "tis-166[socket]: exact, identity, direct"
+      ],
+      "59": [
+        "nema-6-30[6-30r-receptacle]: exact, identity, direct"
+      ],
+      "60": [
+        "nema-10-30[10-30r-receptacle]: exact, identity, direct"
+      ],
+      "61": [
+        "nema-10-50[10-50r-receptacle]: exact, identity, direct"
+      ],
+      "62": [
+        "nema-14-30[14-30r-receptacle]: exact, identity, direct"
+      ],
+      "63": [
+        "pantograph-bottom-up: exact, identity, direct"
+      ],
+      "64": [
+        "pantograph-top-down: exact, identity, direct"
+      ],
+      "65": [
+        "tesla-roadster: exact, identity, direct"
+      ],
+      "66": [
+        "bs-546-15a[socket]: exact, identity, direct"
+      ],
+      "67": [
+        "mcs: exact, identity, direct"
+      ],
+      "68": [
+        "sae-j3400-nacs: partial, candidate, conditional"
+      ]
+    },
+    "unmapped": {
+      "0": "sentinel",
+      "1": "sentinel",
+      "2": "sentinel",
+      "26": "ambiguous",
+      "27": "ambiguous",
+      "28": "ambiguous",
+      "37": "ambiguous",
+      "38": "no_family",
+      "39": "no_family",
+      "40": "no_family",
+      "41": "no_family",
+      "44": "not_connector",
+      "45": "ambiguous",
+      "46": "no_family"
+    },
+    "unlisted": []
+  }
+}

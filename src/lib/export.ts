@@ -1,11 +1,15 @@
+import { createHash } from 'node:crypto';
 import { matingIndex, variantKey, type Dataset } from './dataset.ts';
-import type {
-  ConnectorFamily,
-  ElectricalProfile,
-  MappingSystem,
-  Quantity,
-  Standard,
-  Variant,
+import { mappingIndex, type DirectedMapping, type IndexedSystem } from './mappings.ts';
+import {
+  MAPPING_SYSTEMS,
+  type ConnectorFamily,
+  type ElectricalProfile,
+  type MappingSystem,
+  type Quantity,
+  type Standard,
+  type Variant,
+  type VariantRef,
 } from './model.ts';
 
 export interface ExportMeta {
@@ -13,19 +17,54 @@ export interface ExportMeta {
 }
 
 export const DATA_LICENSE = 'CC0-1.0';
-export const SCHEMA_URL = 'https://openplugdb.org/schemas/connector-family.schema.json';
+/** Public address of the site, used in the schema identifiers. */
+export const SITE_URL = 'https://openplugdb.org';
+/** Version of the JSON contract, independent from the data. Policy: docs/exports.md. */
+export const SCHEMA_VERSION = '1.0.0';
+export const EXPORT_SCHEMAS = {
+  connectors: `${SITE_URL}/schemas/export/v1/connectors.schema.json`,
+  mappings: `${SITE_URL}/schemas/export/v1/mappings.schema.json`,
+} as const;
 
 /** Value written in the CSV for a documented-but-unknown value (JSON null). */
 export const UNKNOWN = 'unknown';
 /** Separator for multiple values inside one CSV cell. */
 export const MULTI = '|';
 
+export type ExportedFamily = Omit<ConnectorFamily, '$schema' | 'variants' | 'mappings'> & {
+  variants: (Variant & { matedBy: VariantRef[] })[];
+  mappings: Record<MappingSystem, DirectedMapping[]>;
+};
+
+/** Mapping entries of a family with their reading and writing rules. */
+function directedMappings(
+  family: ConnectorFamily,
+  index: IndexedSystem[],
+): Record<MappingSystem, DirectedMapping[]> {
+  const directed = (system: MappingSystem): DirectedMapping[] => {
+    const values = index.find((s) => s.system === system)?.values ?? [];
+    return family.mappings[system].map((entry) => {
+      const value = values.find((v) => v.value === entry.value);
+      // Same order as the entries of the family that hold this value.
+      const position = family.mappings[system]
+        .filter((m) => m.value === entry.value)
+        .indexOf(entry);
+      const own = value!.candidates.filter((c) => c.family === family.id)[position]!;
+      const { family: _family, ...mapping } = own;
+      return { value: entry.value, ...mapping };
+    });
+  };
+  return Object.fromEntries(MAPPING_SYSTEMS.map((s) => [s, directed(s)])) as Record<
+    MappingSystem,
+    DirectedMapping[]
+  >;
+}
+
 /**
- * connectors.json: the source families, sorted by id, without the editor-only
- * `$schema` key, and with the derived reverse matings (`matedBy`).
- * No timestamp, so the same sources always give the same bytes.
+ * The source families, sorted by id, without the editor-only `$schema` key, and with the derived
+ * fields: reverse matings (`matedBy`) and mapping directions (`inbound`, `outbound`).
  */
-export function buildJson(dataset: Dataset, meta: ExportMeta): string {
+export function exportFamilies(dataset: Dataset): ExportedFamily[] {
   const families = dataset.families.map((l) => l.family);
   const declared = new Set(
     families.flatMap((f) =>
@@ -33,25 +72,56 @@ export function buildJson(dataset: Dataset, meta: ExportMeta): string {
     ),
   );
   const matings = matingIndex(families);
-
-  const out = {
-    name: 'OpenPlugDB',
-    datasetVersion: meta.version,
-    license: DATA_LICENSE,
-    schema: SCHEMA_URL,
-    families: families.map(({ $schema: _schema, ...family }) => ({
-      ...family,
-      variants: family.variants.map((v) => {
-        const self = `${family.id}/${v.id}`;
-        const matedBy = (matings.get(self) ?? []).filter(
-          (r) => !declared.has(`${self}->${variantKey(r)}`),
-        );
-        return { ...v, matedBy };
-      }),
-    })),
-  };
-  return `${JSON.stringify(out, null, 2)}\n`;
+  const index = mappingIndex(dataset);
+  return families.map(({ $schema, ...family }) => ({
+    ...family,
+    variants: family.variants.map((v) => {
+      const self = `${family.id}/${v.id}`;
+      const matedBy = (matings.get(self) ?? []).filter(
+        (r) => !declared.has(`${self}->${variantKey(r)}`),
+      );
+      return { ...v, matedBy };
+    }),
+    mappings: directedMappings({ $schema, ...family }, index),
+  }));
 }
+
+export type JsonExport = 'connectors.json' | 'mappings.json';
+
+/**
+ * The two JSON files, from the same sources and with the same `datasetRevision`:
+ * connectors.json holds every exported family, mappings.json every external value with its candidate
+ * families (docs/data-model.md). No timestamp, so the same sources always give the same bytes.
+ */
+export function buildJsonExports(dataset: Dataset, meta: ExportMeta): Record<JsonExport, string> {
+  const families = exportFamilies(dataset);
+  const systems = mappingIndex(dataset).map((vocabulary) => {
+    const { $schema: _schema, ...system } = vocabulary as typeof vocabulary & { $schema?: string };
+    return system;
+  });
+  const revision = createHash('sha256')
+    .update(JSON.stringify([families, systems]))
+    .digest('hex');
+  const toJson = (schema: string, content: object) => {
+    const header = {
+      name: 'OpenPlugDB',
+      schemaVersion: SCHEMA_VERSION,
+      datasetVersion: meta.version,
+      datasetRevision: revision,
+      license: DATA_LICENSE,
+      schema,
+    };
+    return `${JSON.stringify({ ...header, ...content }, null, 2)}\n`;
+  };
+  return {
+    'connectors.json': toJson(EXPORT_SCHEMAS.connectors, { families }),
+    'mappings.json': toJson(EXPORT_SCHEMAS.mappings, { systems }),
+  };
+}
+
+/** connectors.json alone. */
+export const buildJson = (dataset: Dataset, meta: ExportMeta): string =>
+  buildJsonExports(dataset, meta)['connectors.json'];
 
 export const CSV_COLUMNS = [
   'family_id',

@@ -13,7 +13,11 @@
   "values": [
     {
       "value": "0",
-      "label": "Unknown"
+      "label": "Unknown",
+      "unmapped": {
+        "reason": "sentinel",
+        "note": "The connector is unknown or not specified."
+      }
     },
     {
       "value": "2",
@@ -61,7 +65,11 @@
     },
     {
       "value": "15",
-      "label": "Tesla Model S, attached cable"
+      "label": "Tesla Model S, attached cable",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Tesla Model S without a region: a modified Type 2 or the North American connector."
+      }
     },
     {
       "value": "16",
@@ -93,19 +101,35 @@
     },
     {
       "value": "24",
-      "label": "Type A"
+      "label": "Type A",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Labelled type A like 23, although the other domestic types are missing from the list: this looks like an error in the specification."
+      }
     },
     {
       "value": "25",
-      "label": "Type A"
+      "label": "Type A",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Labelled type A like 23, although the other domestic types are missing from the list: this looks like an error in the specification."
+      }
     },
     {
       "value": "26",
-      "label": "Type A"
+      "label": "Type A",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Labelled type A like 23, although the other domestic types are missing from the list: this looks like an error in the specification."
+      }
     },
     {
       "value": "27",
-      "label": "Type A"
+      "label": "Type A",
+      "unmapped": {
+        "reason": "ambiguous",
+        "note": "Labelled type A like 23, although the other domestic types are missing from the list: this looks like an error in the specification."
+      }
     },
     {
       "value": "28",

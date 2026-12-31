@@ -12,6 +12,7 @@ import {
   url,
   yesNo,
 } from '../../lib/format.ts';
+import { exportFamilies } from '../../lib/export.ts';
 import type { ConnectorFamily, MappingSystem } from '../../lib/model.ts';
 import { dataset, families, findFamily, matings } from '../../lib/site-data.ts';
 
@@ -48,6 +49,7 @@ const SYSTEM_LABEL: Record<MappingSystem, string> = {
   tomtom: 'TomTom',
   here: 'HERE',
 };
+const { mappings } = exportFamilies(dataset()).find((f) => f.id === family.id)!;
 const { drawings, icons } = splitVisuals(family.variants);
 const relations = family.relations.map((r) => ({ ...r, target: findFamily(r.family) }));
 const editUrl = `https://github.com/ovarilo/openplugdb/blob/main/data/${family.category}/${family.id}.json`;
@@ -432,21 +434,26 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
 
     <section aria-labelledby="mappings">
       <h2 id="mappings">External mappings</h2>
+      <p class="muted small">
+        Reading says whether the value identifies this family; writing says whether it can stand for it. See the{' '}
+        <a href="https://github.com/ovarilo/openplugdb/blob/main/docs/data-model.md#reading-and-writing-external-values">
+          conversion rules</a>.
+      </p>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th scope="col">System</th><th scope="col">Value</th><th scope="col">Match</th><th scope="col">Notes</th></tr>
+            <tr><th scope="col">System</th><th scope="col">Value</th><th scope="col">Match</th><th scope="col">Reading</th><th scope="col">Writing</th><th scope="col">Notes</th></tr>
           </thead>
           <tbody>
             {
               (Object.keys(SYSTEM_LABEL) as MappingSystem[]).map((system) =>
-                family.mappings[system].length === 0 ? (
+                mappings[system].length === 0 ? (
                   <tr>
                     <td>{SYSTEM_LABEL[system]}</td>
-                    <td class="muted" colspan="3">no equivalent value</td>
+                    <td class="muted" colspan="5">no equivalent value</td>
                   </tr>
                 ) : (
-                  family.mappings[system].map((m) => (
+                  mappings[system].map((m) => (
                     <tr>
                       <td>{SYSTEM_LABEL[system]}</td>
                       <td>
@@ -456,8 +463,13 @@ const jsonUrl = url(`/data/families/${family.id}.json`);
                         )}
                       </td>
                       <td>{m.match}</td>
+                      <td>{m.inbound}</td>
+                      <td>{m.outbound}</td>
                       <td class="small">
                         {m.variants && <div>Variants: {m.variants.join(', ')}</div>}
+                        {m.context && (
+                          <div>Used in: {[...(m.context.regions ?? []), ...(m.context.countries ?? [])].join(', ').replaceAll('_', ' ')}</div>
+                        )}
                         {m.note}
                       </td>
                     </tr>
