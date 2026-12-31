@@ -5322,42 +5322,42 @@
           "id": "vehicle-inlet",
           "name": "ChaoJi vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
+          "contactGender": "unknown",
           "contacts": [
             {
               "id": "DC+",
               "label": "DC+",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "DC-",
               "label": "DC−",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "PE",
               "label": "PE",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "CC1",
               "label": "CC1",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "CC2",
               "label": "CC2",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "S+",
               "label": "S+",
-              "gender": "female"
+              "gender": "unknown"
             },
             {
               "id": "S-",
               "label": "S−",
-              "gender": "female"
+              "gender": "unknown"
             }
           ],
           "keying": null,
@@ -5381,42 +5381,42 @@
           "id": "vehicle-connector",
           "name": "ChaoJi vehicle connector",
           "role": "vehicle_connector",
-          "contactGender": "male",
+          "contactGender": "unknown",
           "contacts": [
             {
               "id": "DC+",
               "label": "DC+",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "DC-",
               "label": "DC−",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "PE",
               "label": "PE",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "CC1",
               "label": "CC1",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "CC2",
               "label": "CC2",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "S+",
               "label": "S+",
-              "gender": "male"
+              "gender": "unknown"
             },
             {
               "id": "S-",
               "label": "S−",
-              "gender": "male"
+              "gender": "unknown"
             }
           ],
           "keying": null,
@@ -5628,7 +5628,7 @@
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/ChaoJi",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the genders, citing a 2019 CHAdeMO presentation that could not be opened."
+          "note": "Secondary source; says that the inlet is female, citing a 2019 CHAdeMO presentation that could not be opened."
         },
         {
           "id": "worldstandards-chaoji",
@@ -5644,7 +5644,7 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Contact genders rest on secondary sources: Wikipedia for both parts, WorldStandards for the female inlet. The standards text reviewed does not state them.",
+          "Contact genders are unknown. Wikipedia and WorldStandards call the inlet female, but Wikipedia says the same of the Type 6 and Type 7 inlets, whose standards draw pins on the inlet. The standards text reviewed for ChaoJi does not state the genders.",
           "Table 3 of GB/T 20234.4-2023 (contact ratings) and Annex AA.43 of IEC 62196-3:2026 (contacts of configuration GG) were not reviewed.",
           "Ultra-ChaoJi, a larger coupler under development, is a different interface and is not modelled.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
@@ -12267,62 +12267,6 @@
           "id": "vehicle-inlet",
           "name": "Light EV DC vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
-          "contacts": [
-            {
-              "id": "DC+",
-              "label": "DC+",
-              "gender": "female"
-            },
-            {
-              "id": "DC-",
-              "label": "DC−",
-              "gender": "female"
-            },
-            {
-              "id": "CP",
-              "label": "CPW",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-H",
-              "label": "CAN HI",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-L",
-              "label": "CAN LO",
-              "gender": "female"
-            },
-            {
-              "id": "AUX+",
-              "label": "+12 V",
-              "gender": "female"
-            },
-            {
-              "id": "AUX-",
-              "label": "0 V",
-              "gender": "female"
-            }
-          ],
-          "keying": null,
-          "mechanicalNotes": [],
-          "electricalProfiles": [
-            "dc"
-          ],
-          "matesWith": [
-            {
-              "family": "iec-62196-6",
-              "variant": "vehicle-connector"
-            }
-          ],
-          "visuals": [],
-          "matedBy": []
-        },
-        {
-          "id": "vehicle-connector",
-          "name": "Light EV DC vehicle connector",
-          "role": "vehicle_connector",
           "contactGender": "male",
           "contacts": [
             {
@@ -12361,7 +12305,65 @@
               "gender": "male"
             }
           ],
-          "keying": null,
+          "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
+          "mechanicalNotes": [
+            "Recessed pins with an insulating cap on the power contacts (standard sheet 6-a of IS 17017-2-6)."
+          ],
+          "electricalProfiles": [
+            "dc"
+          ],
+          "matesWith": [
+            {
+              "family": "iec-62196-6",
+              "variant": "vehicle-connector"
+            }
+          ],
+          "visuals": [],
+          "matedBy": []
+        },
+        {
+          "id": "vehicle-connector",
+          "name": "Light EV DC vehicle connector",
+          "role": "vehicle_connector",
+          "contactGender": "female",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "female"
+            },
+            {
+              "id": "CP",
+              "label": "CPW",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-H",
+              "label": "CAN HI",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-L",
+              "label": "CAN LO",
+              "gender": "female"
+            },
+            {
+              "id": "AUX+",
+              "label": "+12 V",
+              "gender": "female"
+            },
+            {
+              "id": "AUX-",
+              "label": "0 V",
+              "gender": "female"
+            }
+          ],
+          "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
           "mechanicalNotes": [
             "The latching device is on the vehicle connector (IEC 62196-6 clause 14.601)."
           ],
@@ -12465,12 +12467,12 @@
         },
         {
           "id": "is-17017-2-6-text",
-          "title": "IS 17017 (Part 2/Sec 6):2021: foreword and table 601",
+          "title": "IS 17017 (Part 2/Sec 6):2021: foreword, table 601 and standard sheets 6-a and 6-b",
           "publisher": "Bureau of Indian Standards (via Internet Archive)",
           "type": "standard",
           "url": "https://archive.org/details/gov.in.is.17017.2.6.2021",
           "accessed": "2026-12-31",
-          "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. Facts only."
+          "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. The sheets show the pins on the inlet and the contact tubes on the connector. Facts only."
         },
         {
           "id": "bis-is-17017-2-6",
@@ -12497,18 +12499,18 @@
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/Type_6_connector",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the genders, which the page states without a citation."
+          "note": "Secondary source for the name Type 6; its contact genders and list of contacts contradict the standard and are not used."
         }
       ],
       "verification": {
-        "status": "partial",
+        "status": "verified",
         "lastVerified": "2026-12-31",
         "notes": [
           "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared.",
           "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
-          "Contact genders (female inlet, male connector) rest on Wikipedia.",
           "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "The inlet has the pins and the connector the contact tubes, as drawn on the standard sheets of IS 17017-2-6. Wikipedia states the opposite, without a citation.",
+          "No face is drawn yet: standard sheets 6-a and 6-b of IS 17017-2-6 give the layout and dimensions."
         ]
       }
     },
@@ -14834,75 +14836,6 @@
           "id": "vehicle-inlet",
           "name": "LECCS vehicle inlet",
           "role": "vehicle_inlet",
-          "contactGender": "female",
-          "contacts": [
-            {
-              "id": "DC+",
-              "label": "DC+",
-              "gender": "female"
-            },
-            {
-              "id": "DC-",
-              "label": "DC−",
-              "gender": "female"
-            },
-            {
-              "id": "L",
-              "label": "L1",
-              "gender": "female"
-            },
-            {
-              "id": "N",
-              "label": "N",
-              "gender": "female"
-            },
-            {
-              "id": "PE",
-              "label": "PE",
-              "gender": "female"
-            },
-            {
-              "id": "CP",
-              "label": "CP",
-              "gender": "female"
-            },
-            {
-              "id": "PP",
-              "label": "PP",
-              "gender": "female"
-            },
-            {
-              "id": "CAN+",
-              "label": "CAN+",
-              "gender": "female"
-            },
-            {
-              "id": "CAN-",
-              "label": "CAN−",
-              "gender": "female"
-            }
-          ],
-          "keying": null,
-          "mechanicalNotes": [
-            "The latching means are on the vehicle inlet (standard sheet 7A)."
-          ],
-          "electricalProfiles": [
-            "ac-1ph",
-            "dc"
-          ],
-          "matesWith": [
-            {
-              "family": "is-17017-2-7",
-              "variant": "vehicle-connector"
-            }
-          ],
-          "visuals": [],
-          "matedBy": []
-        },
-        {
-          "id": "vehicle-connector",
-          "name": "LECCS vehicle connector",
-          "role": "vehicle_connector",
           "contactGender": "male",
           "contacts": [
             {
@@ -14951,7 +14884,77 @@
               "gender": "male"
             }
           ],
-          "keying": null,
+          "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
+          "mechanicalNotes": [
+            "The latching means are on the vehicle inlet (standard sheet 7A).",
+            "Recessed pins; the DC contacts have an insulating cap (standard sheet 7A)."
+          ],
+          "electricalProfiles": [
+            "ac-1ph",
+            "dc"
+          ],
+          "matesWith": [
+            {
+              "family": "is-17017-2-7",
+              "variant": "vehicle-connector"
+            }
+          ],
+          "visuals": [],
+          "matedBy": []
+        },
+        {
+          "id": "vehicle-connector",
+          "name": "LECCS vehicle connector",
+          "role": "vehicle_connector",
+          "contactGender": "female",
+          "contacts": [
+            {
+              "id": "DC+",
+              "label": "DC+",
+              "gender": "female"
+            },
+            {
+              "id": "DC-",
+              "label": "DC−",
+              "gender": "female"
+            },
+            {
+              "id": "L",
+              "label": "L1",
+              "gender": "female"
+            },
+            {
+              "id": "N",
+              "label": "N",
+              "gender": "female"
+            },
+            {
+              "id": "PE",
+              "label": "PE",
+              "gender": "female"
+            },
+            {
+              "id": "CP",
+              "label": "CP",
+              "gender": "female"
+            },
+            {
+              "id": "PP",
+              "label": "PP",
+              "gender": "female"
+            },
+            {
+              "id": "CAN+",
+              "label": "CAN+",
+              "gender": "female"
+            },
+            {
+              "id": "CAN-",
+              "label": "CAN−",
+              "gender": "female"
+            }
+          ],
+          "keying": "Round face with one flat side, along the four signal contacts (standard sheets 7A and 7B).",
           "mechanicalNotes": [
             "On an AC-only connector DC+ and DC− are optional; on a DC-only connector L1 and N are optional."
           ],
@@ -15082,11 +15085,11 @@
         {
           "id": "is-17017-2-7-text",
           "title": "IS 17017 (Part 2/Sec 7):2023",
-          "publisher": "Bureau of Indian Standards",
+          "publisher": "Bureau of Indian Standards (via Internet Archive)",
           "type": "standard",
-          "url": "https://services.bis.gov.in/tmp/1734851980.pdf",
+          "url": "https://archive.org/details/gov.in.is.17017.2.7.2023",
           "accessed": "2026-12-31",
-          "note": "Ratings, tables 701 to 703 and the keys of standard sheets 7A to 7C; facts only."
+          "note": "Ratings, tables 701 to 703 and standard sheets 7A and 7B, which show the pins on the inlet and the contact tubes on the connector; facts only."
         },
         {
           "id": "wikipedia-type-7",
@@ -15095,17 +15098,16 @@
           "type": "encyclopedia",
           "url": "https://en.wikipedia.org/wiki/Type_7_connector",
           "accessed": "2026-12-31",
-          "note": "Secondary source for the names and the genders; the page states the genders without a citation."
+          "note": "Secondary source for the names; its contact genders contradict the standard and are not used."
         }
       ],
       "verification": {
-        "status": "partial",
+        "status": "verified",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Contact genders (female inlet, male connector) rest on Wikipedia; the text of the standard reviewed does not state them.",
-          "Standard sheets 7A to 7C (dimensions) were not reviewed.",
+          "The inlet has the pins and the connector the contact tubes, as drawn on standard sheets 7A and 7B. Wikipedia states the opposite, without a citation.",
           "Frequency is not stated by the standard text reviewed.",
-          "No face is drawn: no reviewed source shows this mating face in enough detail."
+          "No face is drawn yet: standard sheets 7A and 7B give the layout and dimensions."
         ]
       }
     },

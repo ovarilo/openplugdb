@@ -38,59 +38,6 @@
       "id": "vehicle-inlet",
       "name": "Light EV DC vehicle inlet",
       "role": "vehicle_inlet",
-      "contactGender": "female",
-      "contacts": [
-        {
-          "id": "DC+",
-          "label": "DC+",
-          "gender": "female"
-        },
-        {
-          "id": "DC-",
-          "label": "DC−",
-          "gender": "female"
-        },
-        {
-          "id": "CP",
-          "label": "CPW",
-          "gender": "female"
-        },
-        {
-          "id": "CAN-H",
-          "label": "CAN HI",
-          "gender": "female"
-        },
-        {
-          "id": "CAN-L",
-          "label": "CAN LO",
-          "gender": "female"
-        },
-        {
-          "id": "AUX+",
-          "label": "+12 V",
-          "gender": "female"
-        },
-        {
-          "id": "AUX-",
-          "label": "0 V",
-          "gender": "female"
-        }
-      ],
-      "keying": null,
-      "mechanicalNotes": [],
-      "electricalProfiles": ["dc"],
-      "matesWith": [
-        {
-          "family": "iec-62196-6",
-          "variant": "vehicle-connector"
-        }
-      ],
-      "visuals": []
-    },
-    {
-      "id": "vehicle-connector",
-      "name": "Light EV DC vehicle connector",
-      "role": "vehicle_connector",
       "contactGender": "male",
       "contacts": [
         {
@@ -129,7 +76,62 @@
           "gender": "male"
         }
       ],
-      "keying": null,
+      "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
+      "mechanicalNotes": [
+        "Recessed pins with an insulating cap on the power contacts (standard sheet 6-a of IS 17017-2-6)."
+      ],
+      "electricalProfiles": ["dc"],
+      "matesWith": [
+        {
+          "family": "iec-62196-6",
+          "variant": "vehicle-connector"
+        }
+      ],
+      "visuals": []
+    },
+    {
+      "id": "vehicle-connector",
+      "name": "Light EV DC vehicle connector",
+      "role": "vehicle_connector",
+      "contactGender": "female",
+      "contacts": [
+        {
+          "id": "DC+",
+          "label": "DC+",
+          "gender": "female"
+        },
+        {
+          "id": "DC-",
+          "label": "DC−",
+          "gender": "female"
+        },
+        {
+          "id": "CP",
+          "label": "CPW",
+          "gender": "female"
+        },
+        {
+          "id": "CAN-H",
+          "label": "CAN HI",
+          "gender": "female"
+        },
+        {
+          "id": "CAN-L",
+          "label": "CAN LO",
+          "gender": "female"
+        },
+        {
+          "id": "AUX+",
+          "label": "+12 V",
+          "gender": "female"
+        },
+        {
+          "id": "AUX-",
+          "label": "0 V",
+          "gender": "female"
+        }
+      ],
+      "keying": "Rounded triangular face with one key, next to the AUX2 contact (standard sheets 6-a and 6-b of IS 17017-2-6).",
       "mechanicalNotes": [
         "The latching device is on the vehicle connector (IEC 62196-6 clause 14.601)."
       ],
@@ -225,12 +227,12 @@
     },
     {
       "id": "is-17017-2-6-text",
-      "title": "IS 17017 (Part 2/Sec 6):2021: foreword and table 601",
+      "title": "IS 17017 (Part 2/Sec 6):2021: foreword, table 601 and standard sheets 6-a and 6-b",
       "publisher": "Bureau of Indian Standards (via Internet Archive)",
       "type": "standard",
       "url": "https://archive.org/details/gov.in.is.17017.2.6.2021",
       "accessed": "2026-12-31",
-      "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. Facts only."
+      "note": "Same seven contacts and ratings as IEC 62196-6; the foreword cites the CDV of IEC 62196-6. The sheets show the pins on the inlet and the contact tubes on the connector. Facts only."
     },
     {
       "id": "bis-is-17017-2-6",
@@ -257,18 +259,18 @@
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/Type_6_connector",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the genders, which the page states without a citation."
+      "note": "Secondary source for the name Type 6; its contact genders and list of contacts contradict the standard and are not used."
     }
   ],
   "verification": {
-    "status": "partial",
+    "status": "verified",
     "lastVerified": "2026-12-31",
     "notes": [
       "IS 17017-2-6 is not declared identical to IEC 62196-6: it was prepared from its CDV. Table 601 has the same contacts and ratings in both, and Amphenol sells one coupler under both; the dimensions were not compared.",
       "Wikipedia lists a protective earth and a proximity pilot instead of the auxiliary supply; table 601 of both standards is kept.",
-      "Contact genders (female inlet, male connector) rest on Wikipedia.",
       "Wikipedia mentions an extended 125 A rating, above the 100 A of IEC 62196-6; it is not recorded.",
-      "No face is drawn: no reviewed source shows this mating face in enough detail."
+      "The inlet has the pins and the connector the contact tubes, as drawn on the standard sheets of IS 17017-2-6. Wikipedia states the opposite, without a citation.",
+      "No face is drawn yet: standard sheets 6-a and 6-b of IS 17017-2-6 give the layout and dimensions."
     ]
   }
 }

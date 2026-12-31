@@ -50,42 +50,42 @@
       "id": "vehicle-inlet",
       "name": "ChaoJi vehicle inlet",
       "role": "vehicle_inlet",
-      "contactGender": "female",
+      "contactGender": "unknown",
       "contacts": [
         {
           "id": "DC+",
           "label": "DC+",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "DC-",
           "label": "DC−",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "PE",
           "label": "PE",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "CC1",
           "label": "CC1",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "CC2",
           "label": "CC2",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "S+",
           "label": "S+",
-          "gender": "female"
+          "gender": "unknown"
         },
         {
           "id": "S-",
           "label": "S−",
-          "gender": "female"
+          "gender": "unknown"
         }
       ],
       "keying": null,
@@ -103,42 +103,42 @@
       "id": "vehicle-connector",
       "name": "ChaoJi vehicle connector",
       "role": "vehicle_connector",
-      "contactGender": "male",
+      "contactGender": "unknown",
       "contacts": [
         {
           "id": "DC+",
           "label": "DC+",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "DC-",
           "label": "DC−",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "PE",
           "label": "PE",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "CC1",
           "label": "CC1",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "CC2",
           "label": "CC2",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "S+",
           "label": "S+",
-          "gender": "male"
+          "gender": "unknown"
         },
         {
           "id": "S-",
           "label": "S−",
-          "gender": "male"
+          "gender": "unknown"
         }
       ],
       "keying": null,
@@ -332,7 +332,7 @@
       "type": "encyclopedia",
       "url": "https://en.wikipedia.org/wiki/ChaoJi",
       "accessed": "2026-12-31",
-      "note": "Secondary source for the genders, citing a 2019 CHAdeMO presentation that could not be opened."
+      "note": "Secondary source; says that the inlet is female, citing a 2019 CHAdeMO presentation that could not be opened."
     },
     {
       "id": "worldstandards-chaoji",
@@ -348,7 +348,7 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Contact genders rest on secondary sources: Wikipedia for both parts, WorldStandards for the female inlet. The standards text reviewed does not state them.",
+      "Contact genders are unknown. Wikipedia and WorldStandards call the inlet female, but Wikipedia says the same of the Type 6 and Type 7 inlets, whose standards draw pins on the inlet. The standards text reviewed for ChaoJi does not state the genders.",
       "Table 3 of GB/T 20234.4-2023 (contact ratings) and Annex AA.43 of IEC 62196-3:2026 (contacts of configuration GG) were not reviewed.",
       "Ultra-ChaoJi, a larger coupler under development, is a different interface and is not modelled.",
       "No face is drawn: no reviewed source shows this mating face in enough detail."
