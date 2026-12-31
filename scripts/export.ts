@@ -1,26 +1,29 @@
-// Generates dist-data/connectors.json and dist-data/connectors.csv from data/.
+// Generates dist-data/ and schemas/export/ from data/, mappings/ and schemas/.
 // Usage: bun scripts/export.ts           write the exports
 //        bun scripts/export.ts --check   fail if the committed exports are stale
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { loadDataset, ROOT } from '../src/lib/dataset.ts';
-import { buildExports } from '../src/lib/exports-files.ts';
+import { buildExports, buildExportSchemas } from '../src/lib/exports-files.ts';
 
-const OUT = join(ROOT, 'dist-data');
 const check = process.argv.includes('--check');
 
-const files = buildExports(loadDataset());
+const under = (dir: string, files: Record<string, string>) =>
+  Object.entries(files).map(([name, content]) => [`${dir}/${name}`, content] as const);
+const files = [
+  ...under('dist-data', buildExports(loadDataset())),
+  ...under('schemas', buildExportSchemas()),
+];
 const stale: string[] = [];
-if (!check) mkdirSync(OUT, { recursive: true });
 
-for (const [name, content] of Object.entries(files)) {
-  const path = join(OUT, name);
+for (const [name, content] of files) {
+  const path = join(ROOT, name);
   if (check) {
-    if (!existsSync(path) || readFileSync(path, 'utf8') !== content)
-      stale.push(`dist-data/${name}`);
+    if (!existsSync(path) || readFileSync(path, 'utf8') !== content) stale.push(name);
   } else {
+    mkdirSync(dirname(path), { recursive: true });
     writeFileSync(path, content, 'utf8');
-    console.log(`✓ wrote dist-data/${name}`);
+    console.log(`✓ wrote ${name}`);
   }
 }
 
@@ -30,4 +33,4 @@ if (stale.length > 0) {
   );
   process.exit(1);
 }
-if (check) console.log('✓ dist-data/ is up to date with data/');
+if (check) console.log('✓ dist-data/ and schemas/export/ are up to date with their sources');

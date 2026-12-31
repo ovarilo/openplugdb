@@ -15,7 +15,14 @@ export interface ExportMeta {
 }
 
 export const DATA_LICENSE = 'CC0-1.0';
-export const SCHEMA_URL = 'https://openplugdb.org/schemas/connector-family.schema.json';
+/** Public address of the site, used in the schema identifiers. */
+export const SITE_URL = 'https://openplugdb.org';
+/** Version of the JSON contract, independent from the data. Policy: docs/exports.md. */
+export const SCHEMA_VERSION = '1.0.0';
+export const EXPORT_SCHEMAS = {
+  connectors: `${SITE_URL}/schemas/export/v1/connectors.schema.json`,
+  mappings: `${SITE_URL}/schemas/export/v1/mappings.schema.json`,
+} as const;
 
 /** Value written in the CSV for a documented-but-unknown value (JSON null). */
 export const UNKNOWN = 'unknown';
@@ -82,14 +89,27 @@ export function exportFamilies(dataset: Dataset): ExportedFamily[] {
  * No timestamp, so the same sources always give the same bytes.
  */
 export function buildJson(dataset: Dataset, meta: ExportMeta): string {
-  const out = {
+  return toJson(meta, EXPORT_SCHEMAS.connectors, { families: exportFamilies(dataset) });
+}
+
+/** mappings.json: every external value with its candidate families (docs/data-model.md). */
+export function buildMappings(dataset: Dataset, meta: ExportMeta): string {
+  const systems = mappingIndex(dataset).map((vocabulary) => {
+    const { $schema: _schema, ...system } = vocabulary as typeof vocabulary & { $schema?: string };
+    return system;
+  });
+  return toJson(meta, EXPORT_SCHEMAS.mappings, { systems });
+}
+
+function toJson(meta: ExportMeta, schema: string, content: object): string {
+  const header = {
     name: 'OpenPlugDB',
+    schemaVersion: SCHEMA_VERSION,
     datasetVersion: meta.version,
     license: DATA_LICENSE,
-    schema: SCHEMA_URL,
-    families: exportFamilies(dataset),
+    schema,
   };
-  return `${JSON.stringify(out, null, 2)}\n`;
+  return `${JSON.stringify({ ...header, ...content }, null, 2)}\n`;
 }
 
 export const CSV_COLUMNS = [

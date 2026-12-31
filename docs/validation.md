@@ -45,15 +45,15 @@ value is mapped, or when the list of approximate values changes.
 
 ## `bun run export` and `bun run export:check`
 
-`export` writes `dist-data/connectors.json` and `dist-data/connectors.csv` (see
-[exports.md](exports.md)). Output is deterministic: families sorted by id, no timestamp, UTF-8, LF
+`export` writes `dist-data/` and the schemas of the exports, `schemas/export/` (see [exports.md](exports.md)). Output is deterministic: families sorted by id, no timestamp, UTF-8, LF
 line endings. `export:check` regenerates in memory and fails if the committed files differ, so a
 pull request that changes `data/` without regenerating the exports fails CI.
 
 ## Continuous integration
 
 `.github/workflows/ci.yml` runs on pushes to `main` and on pull requests: validate, export check,
-format check, lint, unit tests, Astro check, build, and a final `git diff --exit-code dist-data`
+format check, lint, unit tests, Astro check, build, `bun run site:check` (every published document matches the
+schema published at the address it names), and a final `git diff --exit-code dist-data schemas`
 proving the build did not change the committed exports. `.github/workflows/deploy.yml` validates
 again before deploying (see [deployment.md](deployment.md)).
 

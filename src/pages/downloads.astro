@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { SCHEMA_VERSION } from '../lib/export.ts';
 import { url } from '../lib/format.ts';
 import { families } from '../lib/site-data.ts';
 
@@ -23,18 +24,27 @@ const all = families();
       <a class="button primary" href={url('/data/connectors.json')} download>Download JSON</a>
     </div>
     <div class="card">
+      <h2>mappings.json</h2>
+      <p class="muted">Every external value with the families it can mean, to convert between systems.</p>
+      <a class="button primary" href={url('/data/mappings.json')} download>Download JSON</a>
+    </div>
+    <div class="card">
       <h2>connectors.csv</h2>
       <p class="muted">One row per variant and electrical profile, for spreadsheets.</p>
       <a class="button primary" href={url('/data/connectors.csv')} download>Download CSV</a>
     </div>
     <div class="card">
-      <h2>JSON Schema</h2>
-      <p class="muted">Draft 2020-12 schema of a connector family source file.</p>
-      <a class="button" href="https://github.com/ovarilo/openplugdb/blob/main/schemas/connector-family.schema.json">
-        View schema
-      </a>
+      <h2>JSON Schemas</h2>
+      <p class="muted">Draft 2020-12, version {SCHEMA_VERSION} of the JSON contract.</p>
+      <a class="button" href={url('/schemas/export/v1/connectors.schema.json')}>connectors</a>
+      <a class="button" href={url('/schemas/export/v1/mappings.schema.json')}>mappings</a>
     </div>
   </div>
+
+  <p>
+    The JSON files follow a <a href="https://github.com/ovarilo/openplugdb/blob/main/docs/exports.md#the-json-contract">versioned contract</a>.
+    The CSV does not say whether a mapping is exact or safe to convert: use <code>mappings.json</code> for that.
+  </p>
 
   <h2>CSV conventions</h2>
   <ul>

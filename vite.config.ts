@@ -17,6 +17,7 @@ export default defineConfig({
     ignorePatterns: [
       'dist/**',
       'dist-data/**',
+      'schemas/export/**',
       '.astro/**',
       'bun.lock',
       'public/images/icons/evicons/**',

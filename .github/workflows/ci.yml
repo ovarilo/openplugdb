@@ -49,5 +49,8 @@ jobs:
       - name: Build static site
         run: bun run build
 
+      - name: Check published documents against the published schemas
+        run: bun run site:check
+
       - name: Check the build did not modify committed exports
-        run: git diff --exit-code -- dist-data
+        run: git diff --exit-code -- dist-data schemas

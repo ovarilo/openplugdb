@@ -5,6 +5,7 @@ import { dataset } from './site-data.ts';
 const CONTENT_TYPE: Record<ExportFile, string> = {
   'connectors.json': 'application/json; charset=utf-8',
   'connectors.csv': 'text/csv; charset=utf-8',
+  'mappings.json': 'application/json; charset=utf-8',
 };
 
 /**

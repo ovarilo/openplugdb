@@ -6,7 +6,7 @@ domestic, industrial and appliance couplers.
 OpenPlugDB is two products built from the same sources:
 
 1. **A dataset**: one versioned JSON file per connector family, validated by a JSON Schema and
-   exported to `connectors.json` and `connectors.csv`.
+   exported to `connectors.json`, `mappings.json` and `connectors.csv`.
 2. **A static website** to browse, search and filter connectors, with their physical variants,
    electrical ratings, mating-face drawings, standards, sources and external mappings.
 
@@ -103,13 +103,14 @@ bun run dev           # site on http://localhost:4321
 | Command                | What it does                                                                      |
 | ---------------------- | --------------------------------------------------------------------------------- |
 | `bun run validate`     | JSON Schema, identifiers, cross references, mappings, SVG files, electrical rules |
-| `bun run export`       | regenerates `dist-data/connectors.json` and `dist-data/connectors.csv`            |
-| `bun run export:check` | fails if `dist-data/` does not match `data/`                                      |
+| `bun run export`       | regenerates `dist-data/` and `schemas/export/`                                    |
+| `bun run export:check` | fails if those files do not match their sources                                   |
 | `bun run test`         | unit tests (Vite+ / Vitest)                                                       |
 | `bun run lint`         | Oxlint through Vite+                                                              |
 | `bun run fmt`          | Oxfmt through Vite+ (`fmt:check` in CI)                                           |
 | `bun run check`        | Astro and TypeScript diagnostics                                                  |
 | `bun run build`        | export, static build to `dist/`, Pagefind search index                            |
+| `bun run site:check`   | checks the published documents against the published schemas, after a build       |
 | `bun run preview`      | serves `dist/` locally                                                            |
 | `bun run ci`           | everything the CI runs, in order                                                  |
 
@@ -120,7 +121,7 @@ Search on the home page uses Pagefind, whose index only exists after `bun run bu
 
 ```text
 data/<category>/<id>.json   source of truth, one file per connector family
-schemas/                    JSON Schemas (connector family, external vocabulary)
+schemas/                    JSON Schemas (connector family, external vocabulary; export/ is generated)
 mappings/                   external vocabularies: OCPI, Open Charge Map, OSM, DATEX II, OICP, eMIP,
                             OCPP, IRVE, AFDC, NOBIL, Google Places, TomTom, HERE
 public/images/connectors/   SVG drawings, one folder per family
@@ -129,6 +130,7 @@ dist-data/                  generated exports, committed and checked in CI
 scripts/                    validate.ts, export.ts, sync-evicons.ts (CLI entry points)
 src/lib/                    model, loader, validation rules, exports (shared by scripts and site)
 src/pages, src/components   Astro site
+examples/                   conversion example using the published files only
 tests/                      unit tests
 docs/                       data model, validation, exports, drawings, provenance, licensing
 ```
@@ -137,7 +139,7 @@ docs/                       data model, validation, exports, drawings, provenanc
 
 - [Data model](docs/data-model.md)
 - [Validation and generation](docs/validation.md)
-- [Exports (JSON and CSV)](docs/exports.md)
+- [Exports, versions and conversion example](docs/exports.md)
 - [Drawings and orientation convention](docs/svg.md)
 - [Data provenance policy](docs/provenance.md)
 - [Licensing policy](docs/licensing.md)
@@ -176,4 +178,4 @@ Next steps for later iterations, in rough priority order:
   and above, IEC 60320).
 - Add families: e-bike connectors (RoPD, Bosch, Shimano), other AS/NZS 3123 sizes and more NEMA
   locking configurations.
-- Publish the JSON Schema under the site domain and version the dataset with releases.
+- Publish tagged releases of the dataset.

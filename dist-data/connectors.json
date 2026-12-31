@@ -1,8 +1,9 @@
 {
   "name": "OpenPlugDB",
-  "datasetVersion": "0.1.0",
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.2.0",
   "license": "CC0-1.0",
-  "schema": "https://openplugdb.org/schemas/connector-family.schema.json",
+  "schema": "https://openplugdb.org/schemas/export/v1/connectors.schema.json",
   "families": [
     {
       "id": "as-nzs-3112",
