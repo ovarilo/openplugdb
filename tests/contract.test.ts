@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vite-plus/test';
+import { readdirSync, readFileSync } from 'node:fs';
 import { ocpiToOcpp, type OcpiConnector } from '../examples/ocpi-to-ocpp.ts';
+import { connectorsSchema } from '../src/lib/export-schema.ts';
 import { loadDataset } from '../src/lib/dataset.ts';
 import { buildExports, buildExportSchemas } from '../src/lib/exports-files.ts';
 import { readValue, type IndexedSystem } from '../src/lib/mappings.ts';
@@ -68,6 +70,94 @@ describe('versioned documents', () => {
   });
 });
 
+/** Every enumeration that a minor version may extend, given a value that does not exist yet. */
+function withNewValues(node: unknown, schema: Schema, root: Schema): unknown {
+  const target = schema.$ref ? (root.$defs![schema.$ref.split('/').at(-1)!] as Schema) : schema;
+  if (Array.isArray(node))
+    return target.items ? node.map((n) => withNewValues(n, target.items!, root)) : node;
+  if (node !== null && typeof node === 'object') {
+    // An object used as a map gets entries, not fields.
+    const map = target.additionalProperties;
+    return {
+      ...Object.fromEntries(
+        Object.entries(node).map(([key, value]) => {
+          const child = target.properties?.[key] ?? map;
+          return [key, child ? withNewValues(value, child, root) : value];
+        }),
+      ),
+      ...(map ? {} : { addedLater: true }),
+    };
+  }
+  return target.examples && typeof node === 'string' ? `added_later_${node}` : node;
+}
+interface Schema {
+  $ref?: string;
+  $defs?: Record<string, Schema>;
+  items?: Schema;
+  properties?: Record<string, Schema>;
+  additionalProperties?: Schema;
+  examples?: unknown[];
+}
+
+const FROZEN = new URL('./contract/', import.meta.url);
+const frozenVersions = readdirSync(FROZEN).filter((v) => v.startsWith('v1.'));
+
+describe.each(frozenVersions)('compatibility with the frozen contract %s', (version) => {
+  const frozen = (file: string) =>
+    JSON.parse(readFileSync(new URL(`${version}/${file}`, FROZEN), 'utf8'));
+  const errors = (schema: object, document: unknown) => {
+    const validate = createAjv().compile(schema);
+    validate(document);
+    return validate.errors ?? [];
+  };
+
+  describe.each([
+    ['connectors', connectors],
+    ['mappings', mappings],
+  ])('%s.json', (name, document) => {
+    const oldSchema = frozen(`${name}.schema.json`);
+    const newSchema = JSON.parse(schemas[`export/v1/${name}.schema.json`]!);
+
+    it('today passes the older schema', () => {
+      expect(errors(oldSchema, document)).toEqual([]);
+    });
+
+    it('of that version passes the schema of today', () => {
+      expect(errors(newSchema, frozen(`${name}.json`))).toEqual([]);
+    });
+
+    it('of a later minor version passes the older schema', () => {
+      const { schema, schemaVersion: _version, ...content } = document;
+      const later = {
+        ...(withNewValues(content, newSchema, newSchema) as object),
+        schema,
+        schemaVersion: '1.9.0',
+      };
+      expect(JSON.stringify(later)).toContain('added_later');
+      expect(errors(oldSchema, later)).toEqual([]);
+    });
+  });
+
+  it('allows a new mapping system on both sides', () => {
+    const later = structuredClone(connectors);
+    for (const f of later.families) f.mappings['new-system'] = [];
+    expect(errors(frozen('connectors.schema.json'), later)).toEqual([]);
+    later.families[0].mappings['new-system'] = [{ value: 'X' }];
+    expect(errors(frozen('connectors.schema.json'), later)).not.toEqual([]);
+
+    const source = JSON.parse(readFileSync('schemas/connector-family.schema.json', 'utf8'));
+    source.$defs.mappings.required.push('new-system');
+    source.$defs.mappings.properties['new-system'] = { $ref: '#/$defs/mappingList' };
+    expect(errors(connectorsSchema(source), frozen('connectors.json'))).toEqual([]);
+  });
+
+  it('refuses a new value in an enumeration closed for the major version', () => {
+    const later = structuredClone(mappings);
+    later.systems[0].values[0].candidates[0].inbound = 'added_later';
+    expect(errors(frozen('mappings.schema.json'), later)).not.toEqual([]);
+  });
+});
+
 describe('content kept by the JSON', () => {
   it('keeps every source field, unknown values included', () => {
     expect(connectors.families).toHaveLength(source.families.length);
@@ -96,6 +186,17 @@ describe('content kept by the JSON', () => {
     }
   });
 
+  it('gives both files one revision, which follows the content', () => {
+    expect(connectors.datasetRevision).toMatch(/^[0-9a-f]{64}$/);
+    expect(mappings.datasetRevision).toBe(connectors.datasetRevision);
+    const changed = structuredClone(source);
+    changed.families[0]!.family.verification.notes.push('Another note.');
+    const files = buildExports(changed);
+    const revision = JSON.parse(files['connectors.json']).datasetRevision;
+    expect(revision).not.toBe(connectors.datasetRevision);
+    expect(JSON.parse(files['mappings.json']).datasetRevision).toBe(revision);
+  });
+
   it('gives the same bytes for the same sources', () => {
     expect(buildExports(loadDataset())).toEqual(files);
   });
@@ -114,6 +215,7 @@ describe('OCPI to OCPP, with the published files only', () => {
     expect(convert(standard, format)).toMatchObject({
       status: 'converted',
       family,
+      variant: { id: format === 'CABLE' ? 'vehicle-connector' : 'socket-outlet' },
       ocpp: [{ value, outbound: 'direct' }],
     });
   });
@@ -121,7 +223,7 @@ describe('OCPI to OCPP, with the published files only', () => {
   it('reads the 63 A rating behind the name 64', () => {
     expect(convert('IEC_60309_2_three_64', 'SOCKET')).toMatchObject({
       family: 'iec-60309-63a-3p-n-e-6h',
-      currents: [63],
+      variant: { currents: [63] },
       ocpp: [{ value: 'Other3Ph', outbound: 'lossy' }],
     });
   });
@@ -152,13 +254,56 @@ describe('OCPI to OCPP, with the published files only', () => {
     expect(convert('NEW_VALUE', 'CABLE')).toEqual({ status: 'not_identified', candidates: [] });
   });
 
-  it('refuses a major version it does not know', () => {
-    expect(() =>
-      ocpiToOcpp({ ...mappings, schemaVersion: '2.0.0' }, connectors, {
-        standard: 'CHADEMO',
-        format: 'CABLE',
-      }),
-    ).toThrow(/2\.0\.0/);
+  it('does not choose between the ratings of type L sockets', () => {
+    // All three share one catch-all value, but not one current.
+    expect(convert('DOMESTIC_L', 'SOCKET', 'IT')).toMatchObject({
+      status: 'ambiguous_variant',
+      family: 'cei-23-50',
+      variants: [
+        { id: '10a-socket', currents: [10] },
+        { id: '16a-socket', currents: [16] },
+        { id: 'bipasso-socket', currents: [16] },
+      ],
+      ocpp: [{ value: 'Other1PhMax16A', outbound: 'lossy' }],
+    });
+  });
+
+  it('writes nothing for a Brazilian type N socket of unknown rating', () => {
+    const result = convert('DOMESTIC_N', 'SOCKET', 'BR');
+    expect(result).toMatchObject({ status: 'ambiguous_variant', ocpp: [] });
+    expect(result.status === 'ambiguous_variant' && result.variants).toContainEqual({
+      id: 'nbr-20a-socket',
+      currents: [20],
+    });
+
+    const connector = { standard: 'DOMESTIC_N', format: 'SOCKET', country: 'BR' } as const;
+    expect(
+      ocpiToOcpp(mappings, connectors, { ...connector, variant: 'nbr-20a-socket' }),
+    ).toMatchObject({
+      status: 'converted',
+      variant: { id: 'nbr-20a-socket', currents: [20] },
+      ocpp: [{ value: 'Other1PhOver16A' }],
+    });
+  });
+
+  it('counts the sockets that a value only fits approximately', () => {
+    // Type J is the 10 A T13, but the 16 A T23 is listed as partial.
+    expect(convert('DOMESTIC_J', 'SOCKET', 'CH')).toMatchObject({
+      status: 'ambiguous_variant',
+      variants: [{ id: 't13-socket' }, { id: 't23-socket' }],
+    });
+  });
+
+  it('refuses unknown major versions and files that do not go together', () => {
+    const chademo = { standard: 'CHADEMO', format: 'CABLE' } as const;
+    const v2 = { schemaVersion: '2.0.0' };
+    expect(() => ocpiToOcpp({ ...mappings, ...v2 }, connectors, chademo)).toThrow(/mappings.*2\.0/);
+    expect(() => ocpiToOcpp(mappings, { ...connectors, ...v2 }, chademo)).toThrow(
+      /connectors.*2\.0/,
+    );
+    // Same datasetVersion, other content.
+    const other = { ...connectors, datasetRevision: '0'.repeat(64) };
+    expect(() => ocpiToOcpp(mappings, other, chademo)).toThrow(/different revisions/);
   });
 
   it('identifies the same families as the reference rules', () => {
@@ -168,7 +313,7 @@ describe('OCPI to OCPP, with the published files only', () => {
         const reading = readValue(ocpi, value, { country });
         for (const format of ['SOCKET', 'CABLE'] as const) {
           const result = convert(value, format, country);
-          if (result.status === 'converted')
+          if (result.status !== 'not_identified')
             expect(reading).toMatchObject({ status: 'identified', family: result.family });
         }
       }

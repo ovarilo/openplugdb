@@ -63,7 +63,7 @@ describe('published dataset', () => {
 
   it('keeps the coverage of every vocabulary unless the baseline changes too', async () => {
     // Intended change: run `bun run test -u` and review the diff of the baseline.
-    const baseline = coverageBaseline(coverageReport(published));
+    const baseline = coverageBaseline(published);
     await expect(`${JSON.stringify(baseline, null, 2)}\n`).toMatchFileSnapshot(
       './coverage-baseline.json',
     );

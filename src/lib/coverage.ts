@@ -1,5 +1,5 @@
 import type { Dataset } from './dataset.ts';
-import { mappingIndex, type IndexedValue } from './mappings.ts';
+import { mappingIndex, type Candidate, type IndexedValue } from './mappings.ts';
 import {
   UNMAPPED_REASONS,
   type MappingSystem,
@@ -116,17 +116,34 @@ export function coverageReport(dataset: Dataset): CoverageReport {
   return { systems, families };
 }
 
-/** What a change to the mappings can silently alter. Compared with tests/coverage-baseline.json. */
-export function coverageBaseline({ systems }: CoverageReport) {
+/**
+ * What each external value resolves to, one line per candidate, and the reason of those without a
+ * family. Compared with tests/coverage-baseline.json, so that no meaning changes unnoticed.
+ */
+export function coverageBaseline(dataset: Dataset) {
+  const line = (c: Candidate) =>
+    [
+      `${c.family}${c.variants ? `[${[...c.variants].sort().join(', ')}]` : ''}`,
+      `${c.match}, ${c.inbound}, ${c.outbound}`,
+      ...(c.context
+        ? [`in ${[...(c.context.regions ?? []), ...(c.context.countries ?? [])].sort().join(', ')}`]
+        : []),
+    ].join(': ');
   return Object.fromEntries(
-    systems.map((s) => [
-      s.system,
+    mappingIndex(dataset).map(({ system, values }) => [
+      system,
       {
-        exact: s.exact.length,
-        approximate: s.inexact,
-        unmapped: s.unmapped,
-        unlisted: s.unlisted,
-        shared: s.shared.map((v) => v.value),
+        mapped: Object.fromEntries(
+          values
+            .filter((v) => v.candidates.length > 0)
+            .map((v) => [v.value, v.candidates.map(line).sort()]),
+        ),
+        unmapped: Object.fromEntries(
+          values
+            .filter((v) => v.candidates.length === 0)
+            .map((v) => [v.value, v.unmapped?.reason ?? null]),
+        ),
+        unlisted: names(values.filter((v) => !v.listed)),
       },
     ]),
   );

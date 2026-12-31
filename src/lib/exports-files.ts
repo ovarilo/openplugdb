@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, type Dataset } from './dataset.ts';
 import { connectorsSchema, mappingsSchema } from './export-schema.ts';
-import { buildCsv, buildJson, buildMappings } from './export.ts';
+import { buildCsv, buildJsonExports } from './export.ts';
 
 export const EXPORT_FILES = ['connectors.json', 'connectors.csv', 'mappings.json'] as const;
 export type ExportFile = (typeof EXPORT_FILES)[number];
@@ -12,10 +12,11 @@ const readJson = (path: string) => JSON.parse(readFileSync(join(ROOT, path), 'ut
 /** The exact bytes of every export. Used by scripts/export.ts and the site endpoints. */
 export function buildExports(dataset: Dataset): Record<ExportFile, string> {
   const { version } = readJson('package.json') as { version: string };
+  const json = buildJsonExports(dataset, { version });
   return {
-    'connectors.json': buildJson(dataset, { version }),
+    'connectors.json': json['connectors.json'],
     'connectors.csv': buildCsv(dataset),
-    'mappings.json': buildMappings(dataset, { version }),
+    'mappings.json': json['mappings.json'],
   };
 }
 

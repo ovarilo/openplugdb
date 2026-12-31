@@ -156,26 +156,39 @@ const WRITING_ORDER: Outbound[] = ['direct', 'conditional', 'lossy'];
 
 export interface Writing extends Candidate {
   value: string;
+  /**
+   * What is missing to know that the value applies: the variant or the place of the connector.
+   * Not empty: `outbound` is `conditional`, whatever the mapping says.
+   */
+  requires: ('variant' | 'place')[];
 }
 
 /**
  * Values that can stand for a family, or for one of its variants, best first. Deprecated values are
- * left out. Only `direct` ones are safe without reading the note.
+ * left out. Only `direct` ones are safe to write automatically: a value limited to some variants or
+ * to a place is `conditional` until that variant or place is given.
  */
 export function writeValues(
   system: IndexedSystem,
   connector: { family: string; variant?: string },
   place: Place = {},
 ): Writing[] {
+  const { family, variant } = connector;
   return system.values
     .flatMap(({ value, candidates }) => candidates.map((c) => ({ value, ...c })))
     .filter(
       (c) =>
-        c.family === connector.family &&
+        c.family === family &&
         c.outbound !== 'never' &&
-        (!connector.variant || !c.variants || c.variants.includes(connector.variant)) &&
+        (!variant || !c.variants || c.variants.includes(variant)) &&
         inContext(c.context, place) !== false,
     )
+    .map((c): Writing => {
+      const requires: Writing['requires'] = [];
+      if (c.variants && !variant) requires.push('variant');
+      if (inContext(c.context, place) === undefined) requires.push('place');
+      return { ...c, outbound: requires.length > 0 ? 'conditional' : c.outbound, requires };
+    })
     .sort((a, b) => WRITING_ORDER.indexOf(a.outbound) - WRITING_ORDER.indexOf(b.outbound));
 }
 

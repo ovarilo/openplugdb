@@ -159,6 +159,9 @@ states both on every mapping, derived by `src/lib/mappings.ts` from `match`, `co
 | `conditional` | only if the `note` holds (`narrower`, `partial`), or if every component is present (`composite`) |
 | `never`       | the external system has deprecated the value                                                     |
 
+These describe the mapping alone. An entry with `variants` or `context` is `direct` only for those variants and
+places: `writeValues` returns it as `conditional`, with what it `requires`, until they are known.
+
 A `narrower` value also says more than the family (one voltage, one phase count): keep it when reading.
 
 `context` limits an entry to `countries` or `regions`. OCPI defines `DOMESTIC_A` as NEMA 1-15. JIS C 8303 is also a type A connector, so that family
@@ -171,7 +174,7 @@ context comes from the scope of the national standard, or from the documentation
 | --------------------------------------- | ---------------------------------------------------------------------------------------------- |
 | none, value absent from the vocabulary  | `unknown_value`                                                                                |
 | none, value listed                      | `unmapped`, with the reason given by the vocabulary                                            |
-| one family, `identity` or `default`     | `identified`                                                                                   |
+| one family, `identity` or `default`     | `identified`: the family, not always the variant                                               |
 | one family, `candidate`                 | `candidates`: not an identification                                                            |
 | several families                        | `candidates`, or `composite` when all of them apply together. No family is chosen or preferred |
 

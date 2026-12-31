@@ -1,0 +1,904 @@
+{
+  "name": "OpenPlugDB",
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "0.2.0",
+  "datasetRevision": "7156ecf6d8416358f287937d09e84c01ca07f1f0435505be1575927136718654",
+  "license": "CC0-1.0",
+  "schema": "https://openplugdb.org/schemas/export/v1/mappings.schema.json",
+  "systems": [
+    {
+      "system": "ocpi-2.1.1",
+      "name": "OCPI 2.1.1 ConnectorType",
+      "vocabulary": "closed",
+      "source": {
+        "url": "https://github.com/ocpi/ocpi/blob/28ea45329a50c3dbfd790505b97860854db1d4a6/mod_locations.md#44-connectortype-enum",
+        "revision": "branch release-2.1.1-bugfixes, git commit 28ea4532",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only are listed, for interoperability. The OCPI specification text is (c) EVRoaming Foundation, CC BY-ND 4.0, and is not reproduced here.",
+      "values": [
+        {
+          "value": "CHADEMO",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "system": "ocpi-2.2.1",
+      "name": "OCPI 2.2.1 ConnectorType",
+      "vocabulary": "closed",
+      "source": {
+        "url": "https://github.com/ocpi/ocpi/blob/2.2.1/mod_locations.asciidoc",
+        "revision": "git tag 2.2.1",
+        "accessed": "2026-11-08"
+      },
+      "licenseNote": "Identifiers only are listed, for interoperability. The OCPI specification text is (c) EVRoaming Foundation, CC BY-ND 4.0, and is not reproduced here.",
+      "values": [
+        {
+          "value": "CHADEMO",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "system": "ocpi-2.3.0",
+      "name": "OCPI 2.3.0 ConnectorType",
+      "vocabulary": "open",
+      "note": "ConnectorType became an OpenEnum in 2.3.0: implementers may send values outside this list. Added since 2.2.1: MCS, SAE_J3400.",
+      "source": {
+        "url": "https://github.com/ocpi/ocpi/blob/v2.3.0/mod_locations.asciidoc",
+        "revision": "git tag v2.3.0",
+        "accessed": "2026-11-08"
+      },
+      "licenseNote": "Identifiers only are listed, for interoperability. The OCPI specification text is (c) EVRoaming Foundation, CC BY-ND 4.0, and is not reproduced here.",
+      "values": [
+        {
+          "value": "CHADEMO",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "system": "openchargemap",
+      "name": "Open Charge Map ConnectionType",
+      "vocabulary": "closed",
+      "note": "Values are ConnectionType IDs (as strings). Labels are trimmed titles; status suffixes such as obsolete/discontinued are omitted.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/openchargemap/ocm-export/8e3bedca48ca94807d96b2f5e7ee02cffe63ae54/data/referencedata.json",
+        "revision": "ocm-export commit 8e3bedca (2026-04-22)",
+        "accessed": "2026-11-08"
+      },
+      "licenseNote": "Identifiers and titles only, for interoperability. No license is stated for the OCM reference data itself.",
+      "values": [
+        {
+          "value": "0",
+          "label": "Unknown",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "1",
+          "label": "Type 1 (J1772)",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "iec-62196-type-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        },
+        {
+          "value": "18",
+          "label": "CEE+ 7 Pin",
+          "unmapped": {
+            "reason": "no_family",
+            "note": "The 7-pin CEE+ connector is not described in OpenPlugDB."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "24",
+          "label": "Wireless Charging",
+          "unmapped": {
+            "reason": "not_connector",
+            "note": "Wireless power transfer: there is no coupler to describe."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "30",
+          "label": "Tesla (Model S/X)",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Tesla Model S/X without a region: a modified Type 2 or the North American connector."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "openstreetmap",
+      "name": "OpenStreetMap socket:* keys",
+      "vocabulary": "subset",
+      "note": "Curated subset of documented, non-deprecated keys. Extend it when a family needs another documented key. Deprecated: socket:tesla_*, socket:cee, socket:typeb.",
+      "source": {
+        "url": "https://wiki.openstreetmap.org/w/index.php?title=Key:socket:*&oldid=3080014",
+        "revision": "wiki revision 3080014 (2026-09-16)",
+        "accessed": "2026-11-16"
+      },
+      "licenseNote": "Key names only, for interoperability. OSM wiki text is CC BY-SA 2.0 and is not reproduced here.",
+      "values": [
+        {
+          "value": "socket:type1",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "iec-62196-type-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        },
+        {
+          "value": "socket:domestic",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Any domestic socket, without its type."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "socket:unknown",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "datex2-3",
+      "name": "DATEX II 3.2 to 3.7 EnergyInfrastructure ConnectorTypeEnum",
+      "vocabulary": "closed",
+      "note": "The enumeration is identical in every version from 3.2, which introduced it, to 3.7. DATEX II 3.0 and 3.1 have no connector type, and DATEX II 2.3 gives it as free text. The enumeration also has _extended, the DATEX II extension mechanism (value in the _extendedValue attribute); it names no connector and is not listed. Socket or attached cable is a separate field (connectorFormat).",
+      "source": {
+        "url": "https://docs.datex2.eu/_static/data/v3.7/DATEXII_3_EnergyInfrastructure.xsd",
+        "revision": "schema version 3.7, namespace energyInfrastructure",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. No license is stated in the schema file; the DATEX II definitions are not reproduced here.",
+      "values": [
+        {
+          "value": "chademo",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+            }
+          ]
+        },
+        {
+          "value": "yazaki",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Defined by a manufacturer and a rating only, not by an interface."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "other",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "Any connector outside the list."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "datex2-afir-3.7",
+      "name": "DATEX II 3.7 AfirEnergyInfrastructure ConnectorTypeEnum",
+      "vocabulary": "closed",
+      "note": "Namespace added in DATEX II 3.7 for the AFIR regulations. Unlike EnergyInfrastructure, it spells the domestic types domesticAType to domesticOType and has mcs. _extended is not listed, as it names no connector.",
+      "source": {
+        "url": "https://docs.datex2.eu/_static/data/v3.7/DATEXII_3_AfirEnergyInfrastructure.xsd",
+        "revision": "schema version 3.7, namespace afirEnergyInfrastructure",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. No license is stated in the schema file; the DATEX II definitions are not reproduced here.",
+      "values": [
+        {
+          "value": "chademo",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+            }
+          ]
+        },
+        {
+          "value": "yazaki",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Defined by a manufacturer and a rating only, not by an interface."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "other",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "Any connector outside the list."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "oicp-2.3",
+      "name": "OICP 2.3 PlugType",
+      "vocabulary": "closed",
+      "note": "Same list in the CPO and EMP documents.",
+      "source": {
+        "url": "https://github.com/hubject/oicp/blob/119c5d5655694f89a013ab0ff1266a76299c2895/OICP-2.3/OICP%202.3%20CPO/03_CPO_Data_Types.asciidoc",
+        "revision": "OICP 2.3, git commit 119c5d56",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. The OICP documents are CC BY-SA 4.0 and their descriptions are not reproduced here.",
+      "values": [
+        {
+          "value": "Small Paddle Inductive",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "sae-j1773",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "small-paddle",
+                "small-paddle-inlet"
+              ]
+            }
+          ]
+        },
+        {
+          "value": "Tesla Connector",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "emip-0.7.4",
+      "name": "eMIP 0.7.4 ConnectorTypeValue",
+      "vocabulary": "closed",
+      "note": "Used in the static data of charging connectors. Many values combine a connector with an attached cable, a phase count or a voltage.",
+      "source": {
+        "url": "https://www.gireve.com/wp-content/uploads/2025/02/Gireve_Tech_eMIP-V0.7.4_ProtocolDescription_1.0.17-en.pdf",
+        "revision": "eMIP 0.7.4, protocol description 1.0.17 (2025-02-04), section 7.11",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Numeric identifiers with short labels written by OpenPlugDB, for interoperability. eMIP and its documentation are the property of GIREVE; the specification text is not reproduced here.",
+      "values": [
+        {
+          "value": "0",
+          "label": "Unspecified",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "1",
+          "label": "Type 2, attached cable, single-phase",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "iec-62196-type-2",
+              "match": "narrower",
+              "inbound": "identity",
+              "outbound": "conditional",
+              "variants": [
+                "vehicle-connector"
+              ],
+              "note": "Single-phase only."
+            }
+          ]
+        },
+        {
+          "value": "15",
+          "label": "Tesla Model S, attached cable",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Tesla Model S without a region: a modified Type 2 or the North American connector."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "emip-0.7.4-footprint",
+      "name": "eMIP 0.7.4 ConnectorTypeFootprint",
+      "vocabulary": "closed",
+      "note": "Used in charge detail records. Physical interface only, without phase count or voltage. The numbers are not those of ConnectorTypeValue. The specification labels all of 23 to 27 as type A; no label exists for types B, C, D and H.",
+      "source": {
+        "url": "https://www.gireve.com/wp-content/uploads/2025/02/Gireve_Tech_eMIP-V0.7.4_ProtocolDescription_1.0.17-en.pdf",
+        "revision": "eMIP 0.7.4, protocol description 1.0.17 (2025-02-04), section 7.12",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Numeric identifiers with short labels written by OpenPlugDB, for interoperability. eMIP and its documentation are the property of GIREVE; the specification text is not reproduced here.",
+      "values": [
+        {
+          "value": "0",
+          "label": "Unknown",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "2",
+          "label": "CHAdeMO, attached cable",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "chademo",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "vehicle-connector"
+              ]
+            }
+          ]
+        },
+        {
+          "value": "15",
+          "label": "Tesla Model S, attached cable",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Tesla Model S without a region: a modified Type 2 or the North American connector."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "ocpp-2.0.1",
+      "name": "OCPP 2.0.1 ConnectorEnumType",
+      "vocabulary": "closed",
+      "note": "The prefix c means an attached cable, s a socket-outlet, w a wireless connection.",
+      "source": {
+        "url": "https://openchargealliance.org/my-oca/ocpp/",
+        "revision": "OCPP 2.0.1 Edition 4 (2025-12-03), Part 2 Specification, section 3.22",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. The OCPP documents are CC BY-ND 4.0 and their descriptions are not reproduced here.",
+      "values": [
+        {
+          "value": "cCCS1",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "ccs-combo-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "vehicle-connector"
+              ]
+            }
+          ]
+        },
+        {
+          "value": "cTesla",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "wInductive",
+          "unmapped": {
+            "reason": "not_connector",
+            "note": "Wireless power transfer: there is no coupler to describe."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "Undetermined",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "ocpp-2.1",
+      "name": "OCPP 2.1 connectorType",
+      "vocabulary": "open",
+      "note": "A predefined list of strings since OCPP 2.1, no longer an enumeration. The prefix c means an attached cable, s a socket-outlet, w a wireless connection, b a battery slot.",
+      "source": {
+        "url": "https://openchargealliance.org/my-oca/ocpp/",
+        "revision": "OCPP 2.1 Edition 2 (2025-12-03), Part 2 Appendices, section 7.3",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. The OCPP documents are CC BY-ND 4.0 and their descriptions are not reproduced here.",
+      "values": [
+        {
+          "value": "bBatterySlot",
+          "unmapped": {
+            "reason": "not_connector",
+            "note": "A battery swapping slot, not a connector."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "cCCS1",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "ccs-combo-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "vehicle-connector"
+              ]
+            }
+          ]
+        },
+        {
+          "value": "cNACS-CCS1",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Names NACS and CCS Combo 1 together, which no single family describes."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "cUltraChaoJi",
+          "unmapped": {
+            "reason": "no_family",
+            "note": "Ultra-ChaoJi is not described in OpenPlugDB."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "Undetermined",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "irve-2.3.0",
+      "name": "IRVE static schema 2.3.0",
+      "vocabulary": "closed",
+      "note": "French national schema. The values are the names of boolean columns: a charging point can set several of them to true.",
+      "source": {
+        "url": "https://raw.githubusercontent.com/etalab/schema-irve/v2.3.0/statique/schema-statique.json",
+        "revision": "tag v2.3.0",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Column names only, for interoperability. No licence is stated in the schema.",
+      "values": [
+        {
+          "value": "prise_type_ef",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "cee-7-schuko",
+              "match": "broader",
+              "inbound": "candidate",
+              "outbound": "lossy",
+              "variants": [
+                "cee-7-3-socket"
+              ],
+              "note": "One column for the type E and type F sockets."
+            },
+            {
+              "family": "cee-7-type-e",
+              "match": "broader",
+              "inbound": "candidate",
+              "outbound": "lossy",
+              "variants": [
+                "cee-7-5-socket"
+              ],
+              "note": "One column for the type E and type F sockets."
+            }
+          ]
+        },
+        {
+          "value": "prise_type_autre",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "Any connector outside the list."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "afdc",
+      "name": "AFDC ev_connector_type",
+      "vocabulary": "closed",
+      "note": "US Alternative Fuels Data Center. The query option all is not a connector type and is left out.",
+      "source": {
+        "url": "https://developer.nlr.gov/docs/transportation/alt-fuel-stations-v1/all/",
+        "revision": "Alternative Fuel Stations API v1, documentation page",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability; the labels are our own.",
+      "values": [
+        {
+          "value": "NEMA1450",
+          "label": "NEMA 14-50",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "nema-14-50",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "14-50r-receptacle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "system": "nobil",
+      "name": "NOBIL Connector attribute (type 4)",
+      "vocabulary": "closed",
+      "note": "An attached cable is given by the separate attribute 25 (Fixed Cable). NOBIL has announced the removal of its combined values, 50 and 60 among them. Schuko (14) is still in the API documentation but no longer in this list.",
+      "source": {
+        "url": "https://nobil.no/admin/attributes.php",
+        "revision": "live attribute list",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Numeric identifiers only, with short labels. The NOBIL data itself is CC BY 4.0 and is not reproduced here.",
+      "values": [
+        {
+          "value": "31",
+          "label": "Type 1",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "iec-62196-type-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        },
+        {
+          "value": "40",
+          "label": "Tesla Connector Model",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "50",
+          "label": "Type 2 + Schuko",
+          "composite": true,
+          "listed": true,
+          "candidates": [
+            {
+              "family": "cee-7-schuko",
+              "match": "broader",
+              "inbound": "component",
+              "outbound": "conditional",
+              "variants": [
+                "cee-7-3-socket"
+              ],
+              "note": "One value for a Type 2 and a Schuko socket together."
+            },
+            {
+              "family": "iec-62196-type-2",
+              "match": "broader",
+              "inbound": "component",
+              "outbound": "conditional",
+              "note": "One value for a Type 2 and a Schuko socket together."
+            }
+          ]
+        },
+        {
+          "value": "70",
+          "label": "Hydrogen",
+          "unmapped": {
+            "reason": "not_connector",
+            "note": "Hydrogen refuelling, not an electrical connector."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "0",
+          "label": "Unspecified",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "google-places",
+      "name": "Google Places EVConnectorType",
+      "vocabulary": "closed",
+      "source": {
+        "url": "https://github.com/googleapis/googleapis/blob/376e6be375320fe2b5c3539e2de10752406fff4b/google/maps/places/v1/ev_charging.proto",
+        "revision": "Places API (New) v1, googleapis git commit 376e6be3",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability. The definition file is Apache-2.0.",
+      "values": [
+        {
+          "value": "EV_CONNECTOR_TYPE_UNSPECIFIED",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "EV_CONNECTOR_TYPE_J1772",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "iec-62196-type-1",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct"
+            }
+          ]
+        },
+        {
+          "value": "EV_CONNECTOR_TYPE_TESLA",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "tomtom",
+      "name": "TomTom connector types",
+      "vocabulary": "closed",
+      "source": {
+        "url": "https://docs.tomtom.com/search-api/documentation/product-information/supported-connector-types",
+        "revision": "Search API, page last edited 2026-12-09",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Identifiers only, for interoperability; descriptions not copied.",
+      "values": [
+        {
+          "value": "StandardHouseholdCountrySpecific",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "as-nzs-3112",
+              "match": "broader",
+              "inbound": "candidate",
+              "outbound": "lossy",
+              "variants": [
+                "10a-socket",
+                "15a-socket"
+              ],
+              "note": "The usual household socket of the country, whatever its type."
+            },
+            {
+              "family": "bs-1363",
+              "match": "broader",
+              "inbound": "candidate",
+              "outbound": "lossy",
+              "variants": [
+                "bs-1363-socket"
+              ],
+              "note": "The usual household socket of the country, whatever its type."
+            }
+          ]
+        },
+        {
+          "value": "IEC60309DCWhite",
+          "unmapped": {
+            "reason": "no_family",
+            "note": "IEC 60309 DC connectors are not described in OpenPlugDB."
+          },
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "system": "here",
+      "name": "HERE EV connector type id",
+      "vocabulary": "closed",
+      "note": "Values marked deprecated can still be found in older data.",
+      "source": {
+        "url": "https://docs.here.com/ev-products/docs/here-ev-products-resource-type-connector-types",
+        "revision": "EV Charge Points API v2, page modified 2026-07-14",
+        "accessed": "2026-12-31"
+      },
+      "licenseNote": "Numeric identifiers only, for interoperability; the short labels are our own.",
+      "values": [
+        {
+          "value": "0",
+          "label": "Unspecified",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "The connector is unknown or not specified."
+          },
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "2",
+          "label": "Unallowed (deprecated)",
+          "unmapped": {
+            "reason": "sentinel",
+            "note": "Marks a value that is not allowed."
+          },
+          "deprecated": true,
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "3",
+          "label": "Small paddle inductive (deprecated)",
+          "deprecated": true,
+          "listed": true,
+          "candidates": [
+            {
+              "family": "sae-j1773",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "never",
+              "variants": [
+                "small-paddle",
+                "small-paddle-inlet"
+              ],
+              "note": "Deprecated by HERE."
+            }
+          ]
+        },
+        {
+          "value": "5",
+          "label": "Type B, NEMA 5-15",
+          "listed": true,
+          "candidates": [
+            {
+              "family": "nema-5-15",
+              "match": "exact",
+              "inbound": "identity",
+              "outbound": "direct",
+              "variants": [
+                "5-15r-receptacle"
+              ]
+            }
+          ]
+        },
+        {
+          "value": "26",
+          "label": "Tesla, high power wall (deprecated)",
+          "unmapped": {
+            "reason": "ambiguous",
+            "note": "Says Tesla without saying which connector: NACS, a Tesla-modified Type 2 or the Roadster connector."
+          },
+          "deprecated": true,
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "38",
+          "label": "IEC 60309 P+N+E, CEEPlus (deprecated)",
+          "unmapped": {
+            "reason": "no_family",
+            "note": "CEEplus connectors are not described in OpenPlugDB."
+          },
+          "deprecated": true,
+          "listed": true,
+          "candidates": []
+        },
+        {
+          "value": "44",
+          "label": "IEC 61851-1 (deprecated)",
+          "unmapped": {
+            "reason": "not_connector",
+            "note": "IEC 61851-1 is a charging system standard, not a connector."
+          },
+          "deprecated": true,
+          "listed": true,
+          "candidates": []
+        }
+      ]
+    }
+  ]
+}

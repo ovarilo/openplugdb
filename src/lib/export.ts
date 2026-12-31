@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { matingIndex, variantKey, type Dataset } from './dataset.ts';
 import { mappingIndex, type DirectedMapping, type IndexedSystem } from './mappings.ts';
 import {
@@ -84,33 +85,42 @@ export function exportFamilies(dataset: Dataset): ExportedFamily[] {
   }));
 }
 
-/**
- * connectors.json: every exported family.
- * No timestamp, so the same sources always give the same bytes.
- */
-export function buildJson(dataset: Dataset, meta: ExportMeta): string {
-  return toJson(meta, EXPORT_SCHEMAS.connectors, { families: exportFamilies(dataset) });
-}
+export type JsonExport = 'connectors.json' | 'mappings.json';
 
-/** mappings.json: every external value with its candidate families (docs/data-model.md). */
-export function buildMappings(dataset: Dataset, meta: ExportMeta): string {
+/**
+ * The two JSON files, from the same sources and with the same `datasetRevision`:
+ * connectors.json holds every exported family, mappings.json every external value with its candidate
+ * families (docs/data-model.md). No timestamp, so the same sources always give the same bytes.
+ */
+export function buildJsonExports(dataset: Dataset, meta: ExportMeta): Record<JsonExport, string> {
+  const families = exportFamilies(dataset);
   const systems = mappingIndex(dataset).map((vocabulary) => {
     const { $schema: _schema, ...system } = vocabulary as typeof vocabulary & { $schema?: string };
     return system;
   });
-  return toJson(meta, EXPORT_SCHEMAS.mappings, { systems });
+  const revision = createHash('sha256')
+    .update(JSON.stringify([families, systems]))
+    .digest('hex');
+  const toJson = (schema: string, content: object) => {
+    const header = {
+      name: 'OpenPlugDB',
+      schemaVersion: SCHEMA_VERSION,
+      datasetVersion: meta.version,
+      datasetRevision: revision,
+      license: DATA_LICENSE,
+      schema,
+    };
+    return `${JSON.stringify({ ...header, ...content }, null, 2)}\n`;
+  };
+  return {
+    'connectors.json': toJson(EXPORT_SCHEMAS.connectors, { families }),
+    'mappings.json': toJson(EXPORT_SCHEMAS.mappings, { systems }),
+  };
 }
 
-function toJson(meta: ExportMeta, schema: string, content: object): string {
-  const header = {
-    name: 'OpenPlugDB',
-    schemaVersion: SCHEMA_VERSION,
-    datasetVersion: meta.version,
-    license: DATA_LICENSE,
-    schema,
-  };
-  return `${JSON.stringify({ ...header, ...content }, null, 2)}\n`;
-}
+/** connectors.json alone. */
+export const buildJson = (dataset: Dataset, meta: ExportMeta): string =>
+  buildJsonExports(dataset, meta)['connectors.json'];
 
 export const CSV_COLUMNS = [
   'family_id',

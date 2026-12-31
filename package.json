@@ -17,6 +17,7 @@
     "export:check": "bun scripts/export.ts --check",
     "icons:sync": "bun scripts/sync-evicons.ts",
     "icons:check": "bun scripts/sync-evicons.ts --check",
+    "contract:freeze": "bun scripts/freeze-contract.ts",
     "report": "bun scripts/report.ts",
     "site:check": "bun scripts/check-site.ts",
     "test": "vp test run",

@@ -52,8 +52,8 @@ Prints, as Markdown and from the data only:
 
 CI writes it in the summary of each run, and the site shows the same figures at `/coverage/`.
 
-`tests/coverage-baseline.json` records the approximate, unmapped, unlisted and shared values of each vocabulary, and
-the number of exact ones. The unit tests fail when they change. For an intended change, run `bun run test -u` and
+`tests/coverage-baseline.json` records what each value resolves to (family, variants, match, reading, writing and
+context), and the reason of those without a family. The unit tests fail when they change. For an intended change, run `bun run test -u` and
 review the diff in the pull request. A better number is not a goal: a value that names no single connector stays
 unmapped. Sources and drawings are reported without a baseline.
 

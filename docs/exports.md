@@ -22,6 +22,7 @@ The two JSON files start with the same header:
   "name": "OpenPlugDB",
   "schemaVersion": "1.0.0",
   "datasetVersion": "0.2.0",
+  "datasetRevision": "<SHA-256 of the data, in hexadecimal>",
   "license": "CC0-1.0",
   "schema": "https://openplugdb.org/schemas/export/v1/connectors.schema.json"
 }
@@ -50,7 +51,9 @@ While `datasetVersion` is `0.x`, a change marked major raises the minor number i
 says so. `schemaVersion` has no such exception. The major number is in the address of the schema (`v1`).
 
 The version is raised when a release is prepared, not in each pull request, so `main` can hold changes that its
-`datasetVersion` does not show yet. To pin exact content, use a git commit or a checksum of the file.
+`datasetVersion` does not show yet. `datasetRevision` changes with every change of the content, and is the same in
+the two files only when they come from the same sources: check it before joining them, since one of them can come
+from a cache.
 
 ### What a consumer can rely on
 
@@ -58,12 +61,19 @@ Within a major `schemaVersion`:
 
 - required fields stay, with the same type and meaning; `null` is unknown and an absent key is not applicable
   (see [data-model.md](data-model.md#unknown-versus-not-applicable));
+- a document of any minor version passes the schema of any other one, older or newer. To allow that, the schemas
+  accept unknown keys and systems, and a field added in a minor version is optional in the schema until the next
+  major one;
+- `match`, `inbound`, `outbound`, `currentType`, `supply` and `qualifier` keep the same list of values. Every other
+  enumeration can grow, contact genders and roles for example: the schemas list its known values as `examples`
+  and accept any other;
 - `match`, `inbound`, `outbound`, `context`, `variants` and `note` are given for each mapping;
 - every rating keeps its `sourceRefs`, which resolve in the `sources` of the family, and every system in
   `mappings.json` keeps the `source` of its vocabulary.
 
-In return, a consumer must check the major `schemaVersion`, ignore the keys it does not know, and have a default
-case for an enumeration value it does not know.
+In return, a consumer must check the major `schemaVersion` of each file, ignore the keys it does not know, and
+have a default case for the enumerations that can grow. Contributors get the strict checks from the source
+schemas.
 
 ### Deprecation
 
@@ -71,7 +81,14 @@ A field or an id to remove is first announced in this file and in the pull reque
 minor version and six months. A new major `schemaVersion` is published at a new schema address, and the
 schemas of earlier major versions stay available. Nothing is deprecated today.
 
-`tests/contract.test.ts` protects these rules, and `bun run site:check` validates the documents of the built site
+This protects names and structure, not errors: a value, a mapping or a source shown to be wrong is corrected
+at once, without a deprecation period.
+
+`tests/contract/v<version>/` keeps the schemas and a sample of the documents of each contract version.
+`tests/contract.test.ts` checks compatibility with them in both directions. For a new `schemaVersion`, run
+`bun run contract:freeze`; never change the files of a released version.
+
+The same tests protect the other rules, and `bun run site:check` validates the documents of the built site
 against the schemas it publishes.
 
 ## connectors.json
@@ -112,21 +129,29 @@ without candidates has `unmapped`, which says why. The order of the candidates m
 1. Find the value in the source system and drop the candidates whose `context` excludes the place.
 2. If one family is left and its `inbound` is `identity` or `default`, it is identified. Otherwise stop: keep the
    original value and the candidates.
-3. In the target system, take the values whose candidates include that family and the right variant, leave out
-   `outbound: never`, and prefer `direct`. Read the `note` before using a `conditional` one.
-4. Take the ratings from `electricalProfiles`, never from the name of an external value.
+3. Find the variant. A family can have several parts with different ratings, and neither the family nor the
+   external value always says which one it is. If several fit, do not state a current.
+4. In the target system, take the values whose candidates include that family, leave out `outbound: never`, and
+   prefer `direct`. An entry with `variants` or `context` is only right for those: while the variant or the place
+   is unknown, treat it as `conditional`. Read the `note` before using a `conditional` one.
+5. Take the ratings from `electricalProfiles` of the variant, never from the name of an external value.
 
 [`examples/ocpi-to-ocpp.ts`](../examples/ocpi-to-ocpp.ts) does this from OCPI 2.3.0 to OCPP 2.1, with the two files only:
 
-| OCPI connector                             | Family                    | OCPP                                                   |
-| ------------------------------------------ | ------------------------- | ------------------------------------------------------ |
-| `IEC_62196_T2`, `CABLE`                    | `iec-62196-type-2`        | `cType2`, direct                                       |
-| `IEC_62196_T2`, `SOCKET`                   | `iec-62196-type-2`        | `sType2`, direct                                       |
-| `IEC_60309_2_three_64`, `SOCKET`           | `iec-60309-63a-3p-n-e-6h` | `Other3Ph`, lossy; the rating is 63 A, not 64 A        |
-| `DOMESTIC_F`, `SOCKET`                     | `cee-7-schuko`            | `sCEE-7-7`, lossy: the value does not separate E and F |
-| `DOMESTIC_A`, `SOCKET`, `US`               | `nema-1-15`               | `Other1PhMax16A`, lossy                                |
-| `DOMESTIC_A`, `SOCKET`, `JP` or no country | not identified            | none: NEMA 1-15 and JIS C 8303 are both possible       |
-| `TESLA_S`, `CABLE`                         | not identified            | none: the only candidate is approximate                |
+| OCPI connector                             | Family                         | OCPP                                                        |
+| ------------------------------------------ | ------------------------------ | ----------------------------------------------------------- |
+| `IEC_62196_T2`, `CABLE`                    | `iec-62196-type-2`             | `cType2`, direct                                            |
+| `IEC_62196_T2`, `SOCKET`                   | `iec-62196-type-2`             | `sType2`, direct                                            |
+| `IEC_60309_2_three_64`, `SOCKET`           | `iec-60309-63a-3p-n-e-6h`      | `Other3Ph`, lossy; the rating is 63 A, not 64 A             |
+| `DOMESTIC_F`, `SOCKET`                     | `cee-7-schuko`                 | `sCEE-7-7`, lossy: the value does not separate E and F      |
+| `DOMESTIC_A`, `SOCKET`, `US`               | `nema-1-15`                    | `Other1PhMax16A`, lossy                                     |
+| `DOMESTIC_A`, `SOCKET`, `JP` or no country | not identified                 | none: NEMA 1-15 and JIS C 8303 are both possible            |
+| `DOMESTIC_L`, `SOCKET`                     | `cei-23-50`, variant unknown   | `Other1PhMax16A`, right for all three sockets; 10 A or 16 A |
+| `DOMESTIC_N`, `SOCKET`, `BR`               | `iec-60906-1`, variant unknown | none: the 20 A socket needs another value than the others   |
+| `TESLA_S`, `CABLE`                         | not identified                 | none: the only candidate is approximate                     |
+
+**Limitation.** OCPI does not name the variant. Its `max_amperage` is the limit of the charging point, not the
+rating of the connector, so the example does not use it to choose one. Pass `variant` when you know it.
 
 ## connectors.csv
 

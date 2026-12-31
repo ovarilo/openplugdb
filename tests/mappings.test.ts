@@ -201,6 +201,35 @@ describe('writeValues on the published data', () => {
     ]);
   });
 
+  it('writes nothing directly while the variant is unknown', () => {
+    const type2 = (variant?: string) =>
+      writeValues(
+        index.find((s) => s.system === 'ocpp-2.1')!,
+        variant ? { family: 'iec-62196-type-2', variant } : { family: 'iec-62196-type-2' },
+      ).map((w) => [w.value, w.outbound, w.requires]);
+    expect(type2()).toEqual([
+      ['cType2', 'conditional', ['variant']],
+      ['sType2', 'conditional', ['variant']],
+    ]);
+    expect(type2('vehicle-connector')).toEqual([['cType2', 'direct', []]]);
+    expect(type2('socket-outlet')).toEqual([['sType2', 'direct', []]]);
+    expect(type2('plug')).toEqual([]);
+  });
+
+  it('asks for the place of a value limited to a context', () => {
+    const tesla = (place?: Place) =>
+      writeValues(
+        index.find((s) => s.system === 'tomtom')!,
+        { family: 'sae-j3400-nacs' },
+        place,
+      ).find((w) => w.value === 'Tesla')?.requires;
+    expect(tesla()).toEqual(['place']);
+    // The value has a region: a country alone does not settle it.
+    expect(tesla({ country: 'US' })).toEqual(['place']);
+    expect(tesla({ region: 'north_america' })).toEqual([]);
+    expect(tesla({ region: 'europe' })).toBeUndefined();
+  });
+
   it('puts the precise value first and combined values as conditional', () => {
     expect(write('nobil', 'iec-62196-type-2')).toEqual([
       ['32', 'direct'],
