@@ -103,7 +103,7 @@
       }
     ],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [{ "value": "socket:mcs", "match": "exact" }]
   },
   "sources": [
     {
@@ -150,7 +150,6 @@
       "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
       "No face is drawn: no source depicting the mating faces was reviewed.",
       "Open Charge Map has no MCS connection type in the pinned reference data.",
-      "The OpenStreetMap socket key for MCS could not be checked against the pinned wiki revision; the mapping is left empty pending that check, not because no key exists.",
       "The EVicons plug-mcs icon (0.11.0) is not attached: no source depicting the MCS mating faces was reviewed."
     ]
   }

@@ -3170,7 +3170,18 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [
+          {
+            "value": "socket:typeL",
+            "match": "broader",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ],
+            "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
+          }
+        ]
       },
       "sources": [
         {
@@ -4556,7 +4567,13 @@
             "note": "Tethered cable at the station."
           }
         ],
-        "openstreetmap": []
+        "openstreetmap": [
+          {
+            "value": "socket:gb_ac",
+            "match": "exact",
+            "note": "The OSM key does not distinguish a socket-outlet from an attached cable."
+          }
+        ]
       },
       "sources": [
         {
@@ -4604,7 +4621,6 @@
           "Contact genders per part (male vehicle connector and supply plug, female vehicle inlet and supply socket-outlet) rest on a single secondary source (Wikipedia); the inlet face layout, a mirror of the Type 2 inlet layout, is consistent with a female inlet.",
           "The inlet face drawing relies on a single manufacturer source (Phoenix Contact 1271831). The vehicle connector, supply plug and supply socket-outlet faces are not drawn: no source depicting them was reviewed.",
           "No 2023 revision of GB/T 20234.2 exists in the national catalogue as of the access date; Parts 1, 3 and 4 were revised in 2023.",
-          "The OpenStreetMap socket key for GB/T AC could not be checked against the pinned wiki revision; the mapping is left empty pending that check, not because no key exists.",
           "The proximity resistor coding of the CC contact (cable current capability) is not recorded: GB/T 18487.1 was not reviewed."
         ]
       }
@@ -4879,7 +4895,12 @@
             "match": "exact"
           }
         ],
-        "openstreetmap": []
+        "openstreetmap": [
+          {
+            "value": "socket:gb_dc",
+            "match": "exact"
+          }
+        ]
       },
       "sources": [
         {
@@ -4955,7 +4976,6 @@
           "Contact genders (male vehicle connector, female vehicle inlet) rest on Wikipedia and on the 2023 foreword, which mentions the CC2 contact sleeve of the vehicle inlet; the Chinese original text was not checked.",
           "The inlet face drawing relies on a single manufacturer source (Phoenix Contact 1271833, a 2015-edition product). The vehicle connector face is not drawn: no source depicting it was reviewed.",
           "GB/T 20234.4-2023 (high-power DC coupler, ChaoJi) is a separate interface, not modelled yet.",
-          "The OpenStreetMap socket key for GB/T DC could not be checked against the pinned wiki revision; the mapping is left empty pending that check, not because no key exists.",
           "The CC1/CC2 resistor coding and the control guidance circuit (GB/T 18487.1) are not recorded.",
           "The EVicons plug-gbt-dc icon (0.11.0) is not attached: its outline has a flat top edge, while the inlet face recorded here (keying and front view) has none; the contact layout matches."
         ]
@@ -5263,6 +5283,11 @@
             "value": "4",
             "match": "broader",
             "note": "Near-duplicate entry in Open Charge Map; 34 is the one used by its OCPI importer."
+          },
+          {
+            "value": "16",
+            "match": "broader",
+            "note": "Near-duplicate entry in Open Charge Map (CEE 3 Pin), any current rating."
           }
         ],
         "openstreetmap": [
@@ -7508,7 +7533,12 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [
+          {
+            "value": "socket:mcs",
+            "match": "exact"
+          }
+        ]
       },
       "sources": [
         {
@@ -7555,7 +7585,6 @@
           "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
           "No face is drawn: no source depicting the mating faces was reviewed.",
           "Open Charge Map has no MCS connection type in the pinned reference data.",
-          "The OpenStreetMap socket key for MCS could not be checked against the pinned wiki revision; the mapping is left empty pending that check, not because no key exists.",
           "The EVicons plug-mcs icon (0.11.0) is not attached: no source depicting the MCS mating faces was reviewed."
         ]
       }

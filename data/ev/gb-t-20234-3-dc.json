@@ -144,7 +144,7 @@
     "ocpi-2.2.1": [{ "value": "GBT_DC", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "GBT_DC", "match": "exact" }],
     "openchargemap": [{ "value": "1040", "match": "exact" }],
-    "openstreetmap": []
+    "openstreetmap": [{ "value": "socket:gb_dc", "match": "exact" }]
   },
   "sources": [
     {
@@ -220,7 +220,6 @@
       "Contact genders (male vehicle connector, female vehicle inlet) rest on Wikipedia and on the 2023 foreword, which mentions the CC2 contact sleeve of the vehicle inlet; the Chinese original text was not checked.",
       "The inlet face drawing relies on a single manufacturer source (Phoenix Contact 1271833, a 2015-edition product). The vehicle connector face is not drawn: no source depicting it was reviewed.",
       "GB/T 20234.4-2023 (high-power DC coupler, ChaoJi) is a separate interface, not modelled yet.",
-      "The OpenStreetMap socket key for GB/T DC could not be checked against the pinned wiki revision; the mapping is left empty pending that check, not because no key exists.",
       "The CC1/CC2 resistor coding and the control guidance circuit (GB/T 18487.1) are not recorded.",
       "The EVicons plug-gbt-dc icon (0.11.0) is not attached: its outline has a flat top edge, while the inlet face recorded here (keying and front view) has none; the contact layout matches."
     ]
