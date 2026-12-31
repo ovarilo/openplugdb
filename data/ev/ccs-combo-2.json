@@ -211,7 +211,7 @@
     "ocpi-2.3.0": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "openchargemap": [{ "value": "33", "match": "exact" }],
     "openstreetmap": [{ "value": "socket:type2_combo", "match": "exact" }],
-    "datex2-3.7": [{ "value": "iec62196T2COMBO", "match": "exact" }],
+    "datex2-3": [{ "value": "iec62196T2COMBO", "match": "exact" }],
     "datex2-afir-3.7": [{ "value": "iec62196T2COMBO", "match": "exact" }],
     "oicp-2.3": [
       {

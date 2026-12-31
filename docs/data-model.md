@@ -107,17 +107,17 @@ A `kind: icon` file must live under `icons/`; any other kind under `connectors/<
 Each entry gives the external `value`, a `match` (`exact`, `broader`, `narrower`, `partial`), an
 optional `variants` restriction and a `note`. Allowed values live in `mappings/<system>.json`:
 
-| System                 | Vocabulary                                        | Unknown values                                       |
-| ---------------------- | ------------------------------------------------- | ---------------------------------------------------- |
-| `ocpi-2.2.1`           | closed enum                                       | rejected                                             |
-| `ocpi-2.3.0`           | open enum                                         | accepted (OCPI 2.3.0 made ConnectorType an OpenEnum) |
-| `openchargemap`        | closed list                                       | rejected                                             |
-| `openstreetmap`        | curated subset of documented `socket:*` keys      | rejected: add the documented key first               |
-| `datex2-3.7`           | closed list, `EnergyInfrastructure` namespace     | rejected                                             |
-| `datex2-afir-3.7`      | closed list, `AfirEnergyInfrastructure` namespace | rejected                                             |
-| `oicp-2.3`             | closed list                                       | rejected                                             |
-| `emip-0.7.4`           | closed list, `ConnectorTypeValue`                 | rejected                                             |
-| `emip-0.7.4-footprint` | closed list, `ConnectorTypeFootprint`             | rejected                                             |
+| System                 | Vocabulary                                                         | Unknown values                                       |
+| ---------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| `ocpi-2.2.1`           | closed enum                                                        | rejected                                             |
+| `ocpi-2.3.0`           | open enum                                                          | accepted (OCPI 2.3.0 made ConnectorType an OpenEnum) |
+| `openchargemap`        | closed list                                                        | rejected                                             |
+| `openstreetmap`        | curated subset of documented `socket:*` keys                       | rejected: add the documented key first               |
+| `datex2-3`             | closed list, `EnergyInfrastructure` namespace, versions 3.2 to 3.7 | rejected                                             |
+| `datex2-afir-3.7`      | closed list, `AfirEnergyInfrastructure` namespace                  | rejected                                             |
+| `oicp-2.3`             | closed list                                                        | rejected                                             |
+| `emip-0.7.4`           | closed list, `ConnectorTypeValue`                                  | rejected                                             |
+| `emip-0.7.4-footprint` | closed list, `ConnectorTypeFootprint`                              | rejected                                             |
 
 `match` compares the external value with the family (or the listed variants): `broader` when the value
 covers more than the family, `narrower` when it covers only part of its use, such as one voltage.

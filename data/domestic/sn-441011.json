@@ -194,7 +194,7 @@
       { "value": "socket:sev1011_t13", "match": "exact", "variants": ["t13-socket"] },
       { "value": "socket:sev1011_t23", "match": "exact", "variants": ["t23-socket"] }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       { "value": "domesticJ", "match": "exact", "variants": ["t13-socket"] },
       {
         "value": "domesticJ",

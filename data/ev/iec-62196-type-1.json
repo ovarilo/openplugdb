@@ -250,7 +250,7 @@
         "match": "exact"
       }
     ],
-    "datex2-3.7": [{ "value": "iec62196T1", "match": "exact" }],
+    "datex2-3": [{ "value": "iec62196T1", "match": "exact" }],
     "datex2-afir-3.7": [{ "value": "iec62196T1", "match": "exact" }],
     "oicp-2.3": [
       {

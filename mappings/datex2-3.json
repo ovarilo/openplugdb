@@ -1,9 +1,9 @@
 {
   "$schema": "../schemas/vocabulary.schema.json",
-  "system": "datex2-3.7",
-  "name": "DATEX II 3.7 EnergyInfrastructure ConnectorTypeEnum",
+  "system": "datex2-3",
+  "name": "DATEX II 3.2 to 3.7 EnergyInfrastructure ConnectorTypeEnum",
   "vocabulary": "closed",
-  "note": "The enumeration also has _extended, the DATEX II extension mechanism (value in the _extendedValue attribute); it names no connector and is not listed. Socket or attached cable is a separate field (connectorFormat).",
+  "note": "The enumeration is identical in every version from 3.2, which introduced it, to 3.7. DATEX II 3.0 and 3.1 have no connector type, and DATEX II 2.3 gives it as free text. The enumeration also has _extended, the DATEX II extension mechanism (value in the _extendedValue attribute); it names no connector and is not listed. Socket or attached cable is a separate field (connectorFormat).",
   "source": {
     "url": "https://docs.datex2.eu/_static/data/v3.7/DATEXII_3_EnergyInfrastructure.xsd",
     "revision": "schema version 3.7, namespace energyInfrastructure",

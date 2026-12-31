@@ -241,7 +241,7 @@
       { "value": "socket:type2", "match": "exact", "variants": ["socket-outlet"] },
       { "value": "socket:type2_cable", "match": "exact", "variants": ["vehicle-connector"] }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       {
         "value": "iec62196T2",
         "match": "exact",

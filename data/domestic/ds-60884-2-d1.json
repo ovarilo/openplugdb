@@ -125,7 +125,7 @@
     "openstreetmap": [
       { "value": "socket:typek", "match": "exact", "variants": ["earthed-socket"] }
     ],
-    "datex2-3.7": [{ "value": "domesticK", "match": "exact", "variants": ["earthed-socket"] }],
+    "datex2-3": [{ "value": "domesticK", "match": "exact", "variants": ["earthed-socket"] }],
     "datex2-afir-3.7": [
       { "value": "domesticKType", "match": "exact", "variants": ["earthed-socket"] }
     ],

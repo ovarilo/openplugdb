@@ -264,7 +264,7 @@
         "variants": ["socket-outlet"]
       }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       { "value": "iec60309x2single16", "match": "exact" },
       {
         "value": "cee3",

@@ -200,7 +200,7 @@
         "note": "The OSM key covers AS/NZS 3112 sockets of every rating."
       }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       { "value": "domesticI", "match": "exact", "variants": ["10a-socket"] },
       {
         "value": "domesticI",

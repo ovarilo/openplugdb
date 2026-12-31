@@ -104,7 +104,7 @@
     ],
     "openchargemap": [],
     "openstreetmap": [{ "value": "socket:mcs", "match": "exact" }],
-    "datex2-3.7": [],
+    "datex2-3": [],
     "datex2-afir-3.7": [
       {
         "value": "mcs",

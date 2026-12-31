@@ -282,7 +282,7 @@
         "match": "exact"
       }
     ],
-    "datex2-3.7": [{ "value": "iec62196T1COMBO", "match": "exact" }],
+    "datex2-3": [{ "value": "iec62196T1COMBO", "match": "exact" }],
     "datex2-afir-3.7": [{ "value": "iec62196T1COMBO", "match": "exact" }],
     "oicp-2.3": [
       {

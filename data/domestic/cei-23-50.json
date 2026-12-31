@@ -315,7 +315,7 @@
         "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
       }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       {
         "value": "domesticL",
         "match": "exact",

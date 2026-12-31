@@ -126,7 +126,7 @@
     "openstreetmap": [
       { "value": "socket:nema_5_15", "match": "exact", "variants": ["5-15r-receptacle"] }
     ],
-    "datex2-3.7": [{ "value": "domesticB", "match": "exact", "variants": ["5-15r-receptacle"] }],
+    "datex2-3": [{ "value": "domesticB", "match": "exact", "variants": ["5-15r-receptacle"] }],
     "datex2-afir-3.7": [
       { "value": "domesticBType", "match": "exact", "variants": ["5-15r-receptacle"] }
     ],

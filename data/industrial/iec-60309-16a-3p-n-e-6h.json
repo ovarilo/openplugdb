@@ -187,7 +187,7 @@
     "openstreetmap": [
       { "value": "socket:cee_red_16a", "match": "exact", "variants": ["socket-outlet"] }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       { "value": "iec60309x2three16", "match": "exact" },
       { "value": "cee5", "match": "broader", "note": "CEE 5-pin, 400 V, 16 to 63 A." }
     ],

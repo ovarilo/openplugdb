@@ -366,7 +366,7 @@
             "note": "The OSM key covers AS/NZS 3112 sockets of every rating."
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticI",
             "match": "exact",
@@ -761,7 +761,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticG",
             "match": "exact",
@@ -1107,7 +1107,7 @@
           }
         ],
         "openstreetmap": [],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticM",
             "match": "exact",
@@ -1413,7 +1413,7 @@
         ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticD",
             "match": "broader",
@@ -1814,7 +1814,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec62196T1COMBO",
             "match": "exact"
@@ -2260,7 +2260,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec62196T2COMBO",
             "match": "exact"
@@ -2704,7 +2704,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticF",
             "match": "exact",
@@ -3062,7 +3062,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticE",
             "match": "exact",
@@ -3551,7 +3551,7 @@
             "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticL",
             "match": "exact",
@@ -3924,7 +3924,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "chademo",
             "match": "exact",
@@ -4281,7 +4281,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticK",
             "match": "exact",
@@ -4591,7 +4591,7 @@
             "note": "The OSM key tags type C socket-outlets, which accept the Europlug; this family defines the plug only."
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticC",
             "match": "partial",
@@ -5104,7 +5104,7 @@
             "note": "The OSM key does not distinguish a socket-outlet from an attached cable."
           }
         ],
-        "datex2-3.7": [],
+        "datex2-3": [],
         "datex2-afir-3.7": [],
         "oicp-2.3": [],
         "emip-0.7.4": [
@@ -5447,7 +5447,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [],
+        "datex2-3": [],
         "datex2-afir-3.7": [],
         "oicp-2.3": [],
         "emip-0.7.4": [
@@ -5864,7 +5864,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec60309x2single16",
             "match": "exact"
@@ -6312,7 +6312,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec60309x2three16",
             "match": "exact"
@@ -6644,7 +6644,7 @@
         "ocpi-2.3.0": [],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3.7": [],
+        "datex2-3": [],
         "datex2-afir-3.7": [],
         "oicp-2.3": [],
         "emip-0.7.4": [],
@@ -7149,7 +7149,7 @@
         ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticN",
             "match": "exact",
@@ -7551,7 +7551,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec62196T1",
             "match": "exact"
@@ -8109,7 +8109,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "iec62196T2",
             "match": "exact",
@@ -8411,7 +8411,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [],
+        "datex2-3": [],
         "datex2-afir-3.7": [
           {
             "value": "mcs",
@@ -8649,7 +8649,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticA",
             "match": "exact",
@@ -8958,7 +8958,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticB",
             "match": "exact",
@@ -9306,7 +9306,7 @@
             "match": "exact"
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "teslaS",
             "match": "partial",
@@ -9543,7 +9543,7 @@
         ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticH",
             "match": "exact",
@@ -9996,7 +9996,7 @@
             ]
           }
         ],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticJ",
             "match": "exact",
@@ -10441,7 +10441,7 @@
         ],
         "openchargemap": [],
         "openstreetmap": [],
-        "datex2-3.7": [
+        "datex2-3": [
           {
             "value": "domesticO",
             "match": "exact",

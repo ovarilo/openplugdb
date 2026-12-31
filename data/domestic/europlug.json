@@ -199,7 +199,7 @@
         "note": "The OSM key tags type C socket-outlets, which accept the Europlug; this family defines the plug only."
       }
     ],
-    "datex2-3.7": [
+    "datex2-3": [
       {
         "value": "domesticC",
         "match": "partial",

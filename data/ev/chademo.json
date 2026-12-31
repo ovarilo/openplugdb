@@ -190,7 +190,7 @@
       }
     ],
     "openstreetmap": [{ "value": "socket:chademo", "match": "exact" }],
-    "datex2-3.7": [
+    "datex2-3": [
       {
         "value": "chademo",
         "match": "exact",

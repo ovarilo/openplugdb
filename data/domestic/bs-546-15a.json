@@ -145,7 +145,7 @@
     "ocpi-2.3.0": [{ "value": "DOMESTIC_M", "match": "exact" }],
     "openchargemap": [{ "value": "1043", "match": "exact", "variants": ["socket"] }],
     "openstreetmap": [],
-    "datex2-3.7": [{ "value": "domesticM", "match": "exact", "variants": ["socket"] }],
+    "datex2-3": [{ "value": "domesticM", "match": "exact", "variants": ["socket"] }],
     "datex2-afir-3.7": [{ "value": "domesticMType", "match": "exact", "variants": ["socket"] }],
     "oicp-2.3": [],
     "emip-0.7.4": [{ "value": "39", "match": "exact", "variants": ["socket"] }],

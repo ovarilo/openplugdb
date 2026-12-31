@@ -241,7 +241,7 @@
     "ocpi-2.3.0": [{ "value": "DOMESTIC_N", "match": "exact" }],
     "openchargemap": [],
     "openstreetmap": [],
-    "datex2-3.7": [
+    "datex2-3": [
       {
         "value": "domesticN",
         "match": "exact",

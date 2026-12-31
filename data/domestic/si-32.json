@@ -99,7 +99,7 @@
     "ocpi-2.3.0": [{ "value": "DOMESTIC_H", "match": "exact" }],
     "openchargemap": [],
     "openstreetmap": [],
-    "datex2-3.7": [{ "value": "domesticH", "match": "exact", "variants": ["si-32-socket"] }],
+    "datex2-3": [{ "value": "domesticH", "match": "exact", "variants": ["si-32-socket"] }],
     "datex2-afir-3.7": [
       { "value": "domesticHType", "match": "exact", "variants": ["si-32-socket"] }
     ],

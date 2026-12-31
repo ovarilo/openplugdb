@@ -212,7 +212,7 @@
         "variants": ["cee-7-5-socket"]
       }
     ],
-    "datex2-3.7": [{ "value": "domesticE", "match": "exact", "variants": ["cee-7-5-socket"] }],
+    "datex2-3": [{ "value": "domesticE", "match": "exact", "variants": ["cee-7-5-socket"] }],
     "datex2-afir-3.7": [
       { "value": "domesticEType", "match": "exact", "variants": ["cee-7-5-socket"] }
     ],

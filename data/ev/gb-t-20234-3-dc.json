@@ -145,7 +145,7 @@
     "ocpi-2.3.0": [{ "value": "GBT_DC", "match": "exact" }],
     "openchargemap": [{ "value": "1040", "match": "exact" }],
     "openstreetmap": [{ "value": "socket:gb_dc", "match": "exact" }],
-    "datex2-3.7": [],
+    "datex2-3": [],
     "datex2-afir-3.7": [],
     "oicp-2.3": [],
     "emip-0.7.4": [
