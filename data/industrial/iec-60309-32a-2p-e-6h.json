@@ -11,11 +11,18 @@
   "countries": [],
   "standards": [
     {
-      "id": "iec-60309-2",
+      "id": "iec-60309-2-2012",
+      "designation": "IEC 60309-2",
+      "edition": "4.2 (2012)",
+      "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+      "scope": "Standard sheets for the 32 A 2P+E configurations; edition read, source of the ratings and dimensions"
+    },
+    {
+      "id": "iec-60309-2-2021",
       "designation": "IEC 60309-2",
       "edition": "5.0 (2021)",
       "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-      "scope": "Standard sheets for the 32 A 2P+E configurations"
+      "scope": "Current edition; not reviewed"
     },
     {
       "id": "iec-60309-1",
@@ -204,7 +211,7 @@
         "P2": "line_or_neutral",
         "PE": "protective_earth"
       },
-      "standardRef": "iec-60309-2",
+      "standardRef": "iec-60309-2-2012",
       "jurisdiction": null,
       "sourceRefs": ["iec-60309-2-2012-text", "abb-232bu6", "scame-218-3233"],
       "confidence": "high"

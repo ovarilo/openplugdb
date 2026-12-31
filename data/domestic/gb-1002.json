@@ -75,12 +75,14 @@
         {
           "family": "as-nzs-3112",
           "variant": "10a-socket",
-          "note": "Physical fit only, from a secondary source; the live and neutral sides are the same."
+          "note": "Physical fit only, from a secondary source; the live and neutral sides are the same.",
+          "compatibility": "physical_only"
         },
         {
           "family": "iram-2073",
           "variant": "10a-socket",
-          "note": "Physical fit only, from a secondary source; live and neutral are reversed."
+          "note": "Physical fit only, from a secondary source; live and neutral are reversed.",
+          "compatibility": "physical_only"
         }
       ],
       "visuals": []

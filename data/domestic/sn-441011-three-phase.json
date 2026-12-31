@@ -234,11 +234,7 @@
       "phases": 3,
       "neutral": true,
       "protectiveEarth": true,
-      "voltage": {
-        "qualifier": "rated",
-        "value": 440,
-        "reference": "line_to_line"
-      },
+      "voltage": null,
       "current": {
         "qualifier": "rated",
         "value": 10
@@ -246,7 +242,7 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+        "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
         "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
         "The 50 Hz comes from a secondary source."
       ],
@@ -270,11 +266,7 @@
       "phases": 3,
       "neutral": true,
       "protectiveEarth": true,
-      "voltage": {
-        "qualifier": "rated",
-        "value": 440,
-        "reference": "line_to_line"
-      },
+      "voltage": null,
       "current": {
         "qualifier": "rated",
         "value": 16
@@ -282,7 +274,7 @@
       "frequencyHz": [50],
       "maxPowerKw": null,
       "conditions": [
-        "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+        "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
         "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
         "The 50 Hz comes from a secondary source."
       ],
@@ -432,7 +424,7 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The 440 V between lines is confirmed by product markings only: the ESTI sheet gives 400 V, and the standard text was not reviewed.",
+      "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The rated voltage is null: the ESTI sheet gives 250/400 V, product markings 250/440 V, and the standard text, which would settle it, was not reviewed.",
       "Contact positions and pin dimensions rest on a single secondary source (Wikipedia).",
       "Physical mating (a T15 plug fits T25 but not the reverse; single-phase plugs fit both) comes from secondary sources.",
       "No face is drawn yet."

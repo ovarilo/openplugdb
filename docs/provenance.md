@@ -12,6 +12,7 @@
    as the connector rating. It may appear in `conditions` as an explicit example.
 4. **Editions matter.** Standards carry their edition. When editions disagree, the profile says which
    edition its values come from (see CCS Combo 2: 2022 values, 2026 edition not yet reviewed).
+   When the edition read is not the current one, list both in `standards[]` and point `standardRef` to the one read.
 5. **Unknown is not an error.** Partial families are publishable when their gaps are listed.
 
 ## Source hierarchy

@@ -11,11 +11,18 @@
   "countries": ["US", "CA", "MX"],
   "standards": [
     {
-      "id": "nema-wd-6",
+      "id": "nema-wd-6-2016",
+      "designation": "ANSI/NEMA WD 6",
+      "edition": "2016",
+      "title": "Wiring Devices – Dimensional Specifications",
+      "scope": "Configuration 6-20; edition read, source of the ratings and dimensions"
+    },
+    {
+      "id": "nema-wd-6-2026",
       "designation": "ANSI/NEMA WD 6",
       "edition": "2026",
       "title": "Wiring Devices – Dimensional Specifications",
-      "scope": "Configuration 6-20; 2016 edition read, 2026 not reviewed"
+      "scope": "Current edition; not reviewed"
     }
   ],
   "relations": [
@@ -124,7 +131,7 @@
         "L2": "line",
         "PE": "protective_earth"
       },
-      "standardRef": "nema-wd-6",
+      "standardRef": "nema-wd-6-2016",
       "jurisdiction": "NEMA",
       "sourceRefs": ["nema-wd-6-2016", "hubbell-5462", "wikipedia-nema"],
       "confidence": "high"

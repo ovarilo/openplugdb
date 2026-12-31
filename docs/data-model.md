@@ -60,7 +60,9 @@ A variant is one physical part. **Role and contact gender are independent**:
 - `matesWith[]`: counterparts this part physically mates with. Each relation is stored **once**, in
   one direction; the reverse is derived (`matedBy` in the JSON export). Relations can cross families
   (CCS2 inlet ↔ Type 2 vehicle connector). Mating is physical only: it says nothing about electrical
-  compatibility.
+  compatibility. `compatibility: "physical_only"` marks the matings whose sources warn against the use or
+  report the fit only (e.g. reversed polarity). When the key is absent, compatibility was not assessed;
+  it never means that the use is safe.
 
 ## ElectricalProfile
 
@@ -72,12 +74,12 @@ Profiles are declared once per family and referenced by the variants that suppor
 | `currentType`, `supply`       | `ac`/`dc`; `single_phase`, `split_phase`, `three_phase`, `dc`                                                                                                                                                                |
 | `phases`, `frequencyHz`       | required for AC (nullable), forbidden for DC                                                                                                                                                                                 |
 | `neutral`, `protectiveEarth`  | booleans or `null`                                                                                                                                                                                                           |
-| `voltage`                     | `qualifier` (`rated`, `max`, `range`), `value` or `min`/`max`, `reference` (`line_to_neutral`, `line_to_line`, `dc`)                                                                                                         |
+| `voltage`                     | rating of the accessory, not the nominal supply voltage (125 V, not 120 V), which goes in `conditions`; `qualifier` (`rated`, `max`, `range`), `value` or `min`/`max`, `reference` (`line_to_neutral`, `line_to_line`, `dc`) |
 | `current`                     | same qualifiers, in amperes                                                                                                                                                                                                  |
 | `maxPowerKw`                  | only when a cited source states it, with its own `sourceRefs`; never computed                                                                                                                                                |
 | `cooling`                     | only when the rating depends on cooling                                                                                                                                                                                      |
 | `contactFunctions`            | contact id → function under this profile (`line`, `neutral`, `line_or_neutral` for an unpolarised or unassigned pole, `protective_earth`, `control_pilot`, `proximity_pilot`, `dc_positive`, `dc_negative`, `communication`) |
-| `standardRef`, `jurisdiction` | the standard defining the values, and the rating system when it varies by region (`IEC`, `UL/CSA`, `NEMA`)                                                                                                                   |
+| `standardRef`, `jurisdiction` | the standard defining the values, in the edition actually read when it differs from the current one (both are then in `standards[]`), and the rating system when it varies by region (`IEC`, `UL/CSA`, `NEMA`)               |
 | `sourceRefs`, `confidence`    | sources backing this profile and a `high`/`medium`/`low` confidence                                                                                                                                                          |
 
 Contact functions belong to the profile, not to the contact, because the same pin can change role:

@@ -92,7 +92,8 @@
             {
               "family": "gb-1002",
               "variant": "10a-socket",
-              "note": "Physical fit reported by Interpower, which advises against it."
+              "note": "Physical fit reported by Interpower, which advises against it.",
+              "compatibility": "physical_only"
             }
           ],
           "visuals": [],
@@ -167,7 +168,8 @@
             {
               "family": "gb-1002",
               "variant": "10a-plug",
-              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same."
+              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same.",
+              "compatibility": "physical_only"
             }
           ]
         },
@@ -6403,12 +6405,14 @@
             {
               "family": "as-nzs-3112",
               "variant": "10a-socket",
-              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same."
+              "note": "Physical fit only, from a secondary source; the live and neutral sides are the same.",
+              "compatibility": "physical_only"
             },
             {
               "family": "iram-2073",
               "variant": "10a-socket",
-              "note": "Physical fit only, from a secondary source; live and neutral are reversed."
+              "note": "Physical fit only, from a secondary source; live and neutral are reversed.",
+              "compatibility": "physical_only"
             }
           ],
           "visuals": [],
@@ -6450,7 +6454,8 @@
             {
               "family": "as-nzs-3112",
               "variant": "10a-plug",
-              "note": "Physical fit reported by Interpower, which advises against it."
+              "note": "Physical fit reported by Interpower, which advises against it.",
+              "compatibility": "physical_only"
             },
             {
               "family": "gb-1002",
@@ -7708,11 +7713,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 125 A 3P+N+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 125 A 3P+N+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -7971,7 +7983,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -8134,11 +8146,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 16 A 2P+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 16 A 2P+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -8388,7 +8407,7 @@
             "PE": "protective_earth",
             "P2": "line_or_neutral"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -8597,11 +8616,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 16 A 3P+N+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 16 A 3P+N+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -8898,7 +8924,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -9107,11 +9133,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 32 A 2P+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 32 A 2P+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -9336,7 +9369,7 @@
             "P2": "line_or_neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -9492,11 +9525,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 32 A 3P+N+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 32 A 3P+N+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -9762,7 +9802,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -9963,11 +10003,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "iec-60309-2",
+          "id": "iec-60309-2-2012",
+          "designation": "IEC 60309-2",
+          "edition": "4.2 (2012)",
+          "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
+          "scope": "Standard sheets for the 63 A 3P+N+E configurations; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "iec-60309-2-2021",
           "designation": "IEC 60309-2",
           "edition": "5.0 (2021)",
           "title": "Plugs, fixed or portable socket-outlets and appliance inlets for industrial purposes – Part 2: Dimensional interchangeability requirements for pin and contact-tube accessories",
-          "scope": "Standard sheets for the 63 A 3P+N+E configurations"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-60309-1",
@@ -10226,7 +10273,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "iec-60309-2",
+          "standardRef": "iec-60309-2-2012",
           "jurisdiction": null,
           "sourceRefs": [
             "iec-60309-2-2012-text",
@@ -14620,7 +14667,8 @@
             {
               "family": "gb-1002",
               "variant": "10a-plug",
-              "note": "Physical fit only, from a secondary source; live and neutral are reversed."
+              "note": "Physical fit only, from a secondary source; live and neutral are reversed.",
+              "compatibility": "physical_only"
             },
             {
               "family": "iram-2073",
@@ -15903,11 +15951,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 1-15 dimensions; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 1-15 dimensions; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "iec-tr-60083",
@@ -16031,7 +16086,7 @@
             "L": "line",
             "N": "neutral"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -16233,11 +16288,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 10-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 10-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [
@@ -16358,7 +16420,7 @@
             "L2": "line",
             "N": "neutral"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -16537,11 +16599,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 10-50; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 10-50; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [
@@ -16662,7 +16731,7 @@
             "L2": "line",
             "N": "neutral"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -16841,11 +16910,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 14-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 14-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -16972,7 +17048,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -17166,11 +17242,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 14-50; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 14-50; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [
@@ -17302,7 +17385,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -17506,11 +17589,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 5-15 dimensions; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 5-15 dimensions; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         },
         {
           "id": "ul-498",
@@ -17687,7 +17777,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -17906,11 +17996,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 5-20; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 5-20; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [
@@ -18035,7 +18132,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -18236,11 +18333,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 6-15; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-15; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -18359,7 +18463,7 @@
             "L2": "line",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -18502,11 +18606,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 6-20; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-20; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [
@@ -18631,7 +18742,7 @@
             "L2": "line",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -18774,11 +18885,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 6-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -18892,7 +19010,7 @@
             "L2": "line",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -19070,11 +19188,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration 6-50; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration 6-50; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -19188,7 +19313,7 @@
             "L2": "line",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -19366,11 +19491,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration L14-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L14-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -19492,7 +19624,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -19618,11 +19750,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration L5-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L5-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -19731,7 +19870,7 @@
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -19857,11 +19996,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration L6-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration L6-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -19970,7 +20116,7 @@
             "L2": "line",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
@@ -20086,7 +20232,7 @@
       ],
       "category": "domestic",
       "subcategory": "power-outlet",
-      "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 120 V.",
+      "description": "North American 2-pole, 3-wire grounding plug and receptacle for recreational vehicles, rated 30 A, 125 V.",
       "status": "current",
       "regions": [
         "north_america"
@@ -20097,11 +20243,18 @@
       ],
       "standards": [
         {
-          "id": "nema-wd-6",
+          "id": "nema-wd-6-2016",
+          "designation": "ANSI/NEMA WD 6",
+          "edition": "2016",
+          "title": "Wiring Devices – Dimensional Specifications",
+          "scope": "Configuration TT-30; edition read, source of the ratings and dimensions"
+        },
+        {
+          "id": "nema-wd-6-2026",
           "designation": "ANSI/NEMA WD 6",
           "edition": "2026",
           "title": "Wiring Devices – Dimensional Specifications",
-          "scope": "Configuration TT-30; 2016 edition read, 2026 not reviewed"
+          "scope": "Current edition; not reviewed"
         }
       ],
       "relations": [],
@@ -20197,7 +20350,7 @@
           "protectiveEarth": true,
           "voltage": {
             "qualifier": "rated",
-            "value": 120,
+            "value": 125,
             "reference": "line_to_neutral"
           },
           "current": {
@@ -20210,21 +20363,22 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "WD 6-2016 gives 120 V AC. Receptacles are marked 125 V (Leviton 7313), which is the accessory rating."
+            "Accessory rating: 125 V, from a manufacturer (Leviton 7313).",
+            "The configuration chart of WD 6-2016 gives 120 V AC for TT, where the other 2-pole configurations have 125 V: read here as the nominal supply voltage, not as the rating."
           ],
           "contactFunctions": {
             "L": "line",
             "N": "neutral",
             "PE": "protective_earth"
           },
-          "standardRef": "nema-wd-6",
+          "standardRef": "nema-wd-6-2016",
           "jurisdiction": "NEMA",
           "sourceRefs": [
             "nema-wd-6-2016",
             "leviton-7313",
             "wikipedia-nema"
           ],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "mappings": {
@@ -20331,7 +20485,7 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016.",
+          "The 30 A rating, the contact positions and the dimensions were checked on the figure of ANSI/NEMA WD 6-2016. Its 120 V differs from the 125 V marked on receptacles, which is the rated voltage kept here.",
           "No face is drawn yet: the figure of WD 6-2016 gives the geometry.",
           "50 or 60 Hz is the general rule of WD 6 for AC use (introduction, item 9). Its ratings apply to AC and DC unless marked otherwise; only the AC use is modelled.",
           "The 2026 edition of ANSI/NEMA WD 6 was not reviewed."
@@ -22946,11 +23100,7 @@
           "phases": 3,
           "neutral": true,
           "protectiveEarth": true,
-          "voltage": {
-            "qualifier": "rated",
-            "value": 440,
-            "reference": "line_to_line"
-          },
+          "voltage": null,
           "current": {
             "qualifier": "rated",
             "value": 10
@@ -22960,7 +23110,7 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+            "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
             "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
             "The 50 Hz comes from a secondary source."
           ],
@@ -22988,11 +23138,7 @@
           "phases": 3,
           "neutral": true,
           "protectiveEarth": true,
-          "voltage": {
-            "qualifier": "rated",
-            "value": 440,
-            "reference": "line_to_line"
-          },
+          "voltage": null,
           "current": {
             "qualifier": "rated",
             "value": 16
@@ -23002,7 +23148,7 @@
           ],
           "maxPowerKw": null,
           "conditions": [
-            "Accessory rating 250/440 V: 250 V between a line and neutral, 440 V between lines (secondary source citing SEV 1011, and markings of current products).",
+            "Rated voltage unknown: the sources disagree. Product markings and a secondary source citing SEV 1011 give 250/440 V (250 V between a line and neutral, 440 V between lines).",
             "The ESTI sheet on SN 441011-1:2019 gives 250/400 V for the same type, and some products are marked 400 V. The nominal supply is 230/400 V.",
             "The 50 Hz comes from a secondary source."
           ],
@@ -23168,7 +23314,7 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The 440 V between lines is confirmed by product markings only: the ESTI sheet gives 400 V, and the standard text was not reviewed.",
+          "Poles and current are confirmed by the ESTI information sheet on SN 441011-1:2019. The rated voltage is null: the ESTI sheet gives 250/400 V, product markings 250/440 V, and the standard text, which would settle it, was not reviewed.",
           "Contact positions and pin dimensions rest on a single secondary source (Wikipedia).",
           "Physical mating (a T15 plug fits T25 but not the reverse; single-phase plugs fit both) comes from secondary sources.",
           "No face is drawn yet."

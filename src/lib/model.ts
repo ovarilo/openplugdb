@@ -56,6 +56,8 @@ export interface Contact {
 export interface VariantRef {
   family: string;
   variant: string;
+  /** Fit reported without electrical interchangeability. Absent: compatibility not assessed. */
+  compatibility?: 'physical_only';
   note?: string;
 }
 

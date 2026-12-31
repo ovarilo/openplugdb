@@ -53,7 +53,8 @@
         {
           "family": "gb-1002",
           "variant": "10a-socket",
-          "note": "Physical fit reported by Interpower, which advises against it."
+          "note": "Physical fit reported by Interpower, which advises against it.",
+          "compatibility": "physical_only"
         }
       ],
       "visuals": []
