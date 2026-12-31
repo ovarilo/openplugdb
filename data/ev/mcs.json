@@ -105,11 +105,7 @@
       "contactFunctions": {
         "DC+": "dc_positive",
         "DC-": "dc_negative",
-        "PE": "protective_earth",
-        "CP": "control_pilot",
-        "PP": "proximity_pilot",
-        "PHY1": "communication",
-        "PHY2": "communication"
+        "PE": "protective_earth"
       },
       "standardRef": "iec-ts-63379-2026",
       "jurisdiction": null,
@@ -212,8 +208,8 @@
     "status": "partial",
     "lastVerified": "2026-12-31",
     "notes": [
-      "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The confidence of the DC profile covers its ratings.",
-      "chargebyte names the control contacts CE and ID, where NREL has CP and PP; the pairing (CE with CP, ID with PP) is inferred from their functions.",
+      "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The high confidence of the DC profile covers its ratings, not the contacts.",
+      "No function is recorded for CP, PP, PHY1 and PHY2: these are the labels of the NREL prototypes, and no normative source for their functions was reviewed. chargebyte names four signals 10BASE-T1S P, 10BASE-T1S N, CE and ID; which contact carries which is not confirmed.",
       "The DC contacts are pins on the inlet (IEC TS 63379 Annex C) and sockets on the connector (NREL report); the genders of the signal and PE contacts are not confirmed.",
       "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
       "No face is drawn: no source depicting the mating faces was reviewed.",

@@ -117,7 +117,7 @@
       "voltage": {
         "qualifier": "rated",
         "value": 300,
-        "reference": "line_to_neutral"
+        "reference": "pole_to_pole"
       },
       "current": {
         "qualifier": "rated",

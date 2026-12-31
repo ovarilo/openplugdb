@@ -94,7 +94,7 @@ export interface Quantity {
 }
 
 export interface Voltage extends Quantity {
-  reference: 'line_to_neutral' | 'line_to_line' | 'dc';
+  reference: 'line_to_neutral' | 'line_to_line' | 'pole_to_pole' | 'dc';
 }
 
 export interface ElectricalProfile {

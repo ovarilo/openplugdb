@@ -60,7 +60,13 @@ export function checkProfile(profile: ElectricalProfile, variants: Variant[]): s
     if (profile.currentType === 'ac' && ref === 'dc')
       issues.push(`${at}: AC voltage cannot use reference 'dc'`);
     if (profile.supply === 'single_phase' && ref === 'line_to_line') {
-      issues.push(`${at}: single-phase voltage reference must be line_to_neutral`);
+      issues.push(`${at}: single-phase voltage reference must be line_to_neutral or pole_to_pole`);
+    }
+    if (ref === 'pole_to_pole') {
+      if (profile.supply !== 'single_phase')
+        issues.push(`${at}: pole_to_pole voltage reference is only for single-phase profiles`);
+      if (Object.values(profile.contactFunctions ?? {}).includes('neutral'))
+        issues.push(`${at}: pole_to_pole voltage reference cannot be used with a neutral contact`);
     }
   }
 

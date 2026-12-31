@@ -954,7 +954,7 @@
           "voltage": {
             "qualifier": "rated",
             "value": 300,
-            "reference": "line_to_neutral"
+            "reference": "pole_to_pole"
           },
           "current": {
             "qualifier": "rated",
@@ -15631,11 +15631,7 @@
           "contactFunctions": {
             "DC+": "dc_positive",
             "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot",
-            "PP": "proximity_pilot",
-            "PHY1": "communication",
-            "PHY2": "communication"
+            "PE": "protective_earth"
           },
           "standardRef": "iec-ts-63379-2026",
           "jurisdiction": null,
@@ -15771,8 +15767,8 @@
         "status": "partial",
         "lastVerified": "2026-12-31",
         "notes": [
-          "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The confidence of the DC profile covers its ratings.",
-          "chargebyte names the control contacts CE and ID, where NREL has CP and PP; the pairing (CE with CP, ID with PP) is inferred from their functions.",
+          "The seven contacts and their names come from an NREL test report on prototypes, not from IEC TS 63379: its Tables 1 and 2 and its standard sheets were not reviewed. The high confidence of the DC profile covers its ratings, not the contacts.",
+          "No function is recorded for CP, PP, PHY1 and PHY2: these are the labels of the NREL prototypes, and no normative source for their functions was reviewed. chargebyte names four signals 10BASE-T1S P, 10BASE-T1S N, CE and ID; which contact carries which is not confirmed.",
           "The DC contacts are pins on the inlet (IEC TS 63379 Annex C) and sockets on the connector (NREL report); the genders of the signal and PE contacts are not confirmed.",
           "Configuration HH is taken as the CharIN MCS because it matches the 3000 A rating of the CharIN white paper; no source reviewed states the correspondence explicitly. Configuration JJ (up to 1600 A, contact tubes on the inlet) is not modelled.",
           "No face is drawn: no source depicting the mating faces was reviewed.",
@@ -19872,11 +19868,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "sae-j3105",
+          "id": "sae-j3105-2020",
+          "designation": "SAE J3105",
+          "edition": "2020-01",
+          "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
+          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection (edition of the recorded ratings)"
+        },
+        {
+          "id": "sae-j3105-2023",
           "designation": "SAE J3105",
           "edition": "2023-05",
           "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
-          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection",
+          "scope": "Supplement J3105/2, vehicle-mounted pantograph connection (current edition, ratings not reviewed)",
           "url": "https://saemobilus.sae.org/content/j3105_202305"
         },
         {
@@ -19992,8 +19995,8 @@
           "name": "DC, SAE J3105 level 1",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -20012,15 +20015,11 @@
           },
           "conditions": [
             "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
-            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
           ],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
             "epri-j3105-2020"
@@ -20032,8 +20031,8 @@
           "name": "DC, SAE J3105 level 2",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -20052,15 +20051,11 @@
           },
           "conditions": [
             "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
-            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
           ],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
             "epri-j3105-2020"
@@ -20231,7 +20226,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
-          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation, and the four contacts are those of EN 50696 (clause 4.1.1), applied to the SAE profiles as well.",
+          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation of the 2020-01 edition. The four contacts of the variants are those of EN 50696 (clause 4.1.1); no contact function is recorded for the SAE profiles.",
           "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
         ]
@@ -20258,11 +20253,18 @@
       "countries": [],
       "standards": [
         {
-          "id": "sae-j3105",
+          "id": "sae-j3105-2020",
+          "designation": "SAE J3105",
+          "edition": "2020-01",
+          "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
+          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection (edition of the recorded ratings)"
+        },
+        {
+          "id": "sae-j3105-2023",
           "designation": "SAE J3105",
           "edition": "2023-05",
           "title": "Electric Vehicle Power Transfer System Using Conductive Automated Connection Devices",
-          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection",
+          "scope": "Supplement J3105/1, infrastructure-mounted cross rail connection (current edition, ratings not reviewed)",
           "url": "https://saemobilus.sae.org/content/j3105_202305"
         },
         {
@@ -20378,8 +20380,8 @@
           "name": "DC, SAE J3105 level 1",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -20398,15 +20400,11 @@
           },
           "conditions": [
             "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
-            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
           ],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
             "epri-j3105-2020"
@@ -20418,8 +20416,8 @@
           "name": "DC, SAE J3105 level 2",
           "currentType": "dc",
           "supply": "dc",
-          "neutral": false,
-          "protectiveEarth": true,
+          "neutral": null,
+          "protectiveEarth": null,
           "voltage": {
             "qualifier": "range",
             "min": 250,
@@ -20438,15 +20436,11 @@
           },
           "conditions": [
             "Values of the 2020-01 edition, from an EPRI presentation (slide 6); the 2023-05 edition was not reviewed.",
-            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found."
+            "The levels are common to the three interfaces of SAE J3105; no limit specific to this interface was found.",
+            "The contacts of the SAE interface are not documented in the sources reviewed; those of the variants come from EN 50696."
           ],
-          "contactFunctions": {
-            "DC+": "dc_positive",
-            "DC-": "dc_negative",
-            "PE": "protective_earth",
-            "CP": "control_pilot"
-          },
-          "standardRef": "sae-j3105",
+          "contactFunctions": null,
+          "standardRef": "sae-j3105-2020",
           "jurisdiction": "SAE",
           "sourceRefs": [
             "epri-j3105-2020"
@@ -20624,7 +20618,7 @@
         "lastVerified": "2026-12-31",
         "notes": [
           "contactGender is unknown because the overall gender has no value for parts that only have surface contacts; each contact is recorded as sexless.",
-          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation, and the four contacts are those of EN 50696 (clause 4.1.1), applied to the SAE profiles as well.",
+          "The text of SAE J3105 and its supplements was not reviewed: the ratings come from an EPRI presentation of the 2020-01 edition. The four contacts of the variants are those of EN 50696 (clause 4.1.1); no contact function is recorded for the SAE profiles.",
           "The infrastructure side is recorded as vehicle_connector and the vehicle side as vehicle_inlet, the closest roles of the model.",
           "EN 50696 Annex A describes several contact layouts (in-line and parallel bars, contact dome); the family does not separate them.",
           "No face is drawn: no reviewed source shows this mating face in enough detail."
