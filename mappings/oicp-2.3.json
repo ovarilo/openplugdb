@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "oicp-2.3",
+  "name": "OICP 2.3 PlugType",
+  "vocabulary": "closed",
+  "note": "Same list in the CPO and EMP documents.",
+  "source": {
+    "url": "https://github.com/hubject/oicp/blob/119c5d5655694f89a013ab0ff1266a76299c2895/OICP-2.3/OICP%202.3%20CPO/03_CPO_Data_Types.asciidoc",
+    "revision": "OICP 2.3, git commit 119c5d56",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. The OICP documents are CC BY-SA 4.0 and their descriptions are not reproduced here.",
+  "values": [
+    {
+      "value": "Small Paddle Inductive"
+    },
+    {
+      "value": "Large Paddle Inductive"
+    },
+    {
+      "value": "AVCON Connector"
+    },
+    {
+      "value": "Tesla Connector"
+    },
+    {
+      "value": "NEMA 5-20"
+    },
+    {
+      "value": "Type E French Standard"
+    },
+    {
+      "value": "Type F Schuko"
+    },
+    {
+      "value": "Type G British Standard"
+    },
+    {
+      "value": "Type J Swiss Standard"
+    },
+    {
+      "value": "Type 1 Connector (Cable Attached)"
+    },
+    {
+      "value": "Type 2 Outlet"
+    },
+    {
+      "value": "Type 2 Connector (Cable Attached)"
+    },
+    {
+      "value": "Type 3 Outlet"
+    },
+    {
+      "value": "IEC 60309 Single Phase"
+    },
+    {
+      "value": "IEC 60309 Three Phase"
+    },
+    {
+      "value": "CCS Combo 2 Plug (Cable Attached)"
+    },
+    {
+      "value": "CCS Combo 1 Plug (Cable Attached)"
+    },
+    {
+      "value": "CHAdeMO"
+    }
+  ]
+}

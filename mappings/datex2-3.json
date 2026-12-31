@@ -1,0 +1,126 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "datex2-3",
+  "name": "DATEX II 3.2 to 3.7 EnergyInfrastructure ConnectorTypeEnum",
+  "vocabulary": "closed",
+  "note": "The enumeration is identical in every version from 3.2, which introduced it, to 3.7. DATEX II 3.0 and 3.1 have no connector type, and DATEX II 2.3 gives it as free text. The enumeration also has _extended, the DATEX II extension mechanism (value in the _extendedValue attribute); it names no connector and is not listed. Socket or attached cable is a separate field (connectorFormat).",
+  "source": {
+    "url": "https://docs.datex2.eu/_static/data/v3.7/DATEXII_3_EnergyInfrastructure.xsd",
+    "revision": "schema version 3.7, namespace energyInfrastructure",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. No license is stated in the schema file; the DATEX II definitions are not reproduced here.",
+  "values": [
+    {
+      "value": "chademo"
+    },
+    {
+      "value": "cee3"
+    },
+    {
+      "value": "cee5"
+    },
+    {
+      "value": "yazaki"
+    },
+    {
+      "value": "domestic"
+    },
+    {
+      "value": "domesticA"
+    },
+    {
+      "value": "domesticB"
+    },
+    {
+      "value": "domesticC"
+    },
+    {
+      "value": "domesticD"
+    },
+    {
+      "value": "domesticE"
+    },
+    {
+      "value": "domesticF"
+    },
+    {
+      "value": "domesticG"
+    },
+    {
+      "value": "domesticH"
+    },
+    {
+      "value": "domesticI"
+    },
+    {
+      "value": "domesticJ"
+    },
+    {
+      "value": "domesticK"
+    },
+    {
+      "value": "domesticL"
+    },
+    {
+      "value": "domesticM"
+    },
+    {
+      "value": "domesticN"
+    },
+    {
+      "value": "domesticO"
+    },
+    {
+      "value": "iec60309x2single16"
+    },
+    {
+      "value": "iec60309x2three16"
+    },
+    {
+      "value": "iec60309x2three32"
+    },
+    {
+      "value": "iec60309x2three64"
+    },
+    {
+      "value": "iec62196T1"
+    },
+    {
+      "value": "iec62196T1COMBO"
+    },
+    {
+      "value": "iec62196T2"
+    },
+    {
+      "value": "iec62196T2COMBO"
+    },
+    {
+      "value": "iec62196T3A"
+    },
+    {
+      "value": "iec62196T3C"
+    },
+    {
+      "value": "pantographBottomUp"
+    },
+    {
+      "value": "pantographTopDown"
+    },
+    {
+      "value": "teslaConnectorEurope"
+    },
+    {
+      "value": "teslaConnectorAmerica"
+    },
+    {
+      "value": "teslaR"
+    },
+    {
+      "value": "teslaS"
+    },
+    {
+      "value": "other"
+    }
+  ]
+}

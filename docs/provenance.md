@@ -49,6 +49,9 @@ Other datasets helped design the model and vocabulary but were **not imported**:
 | OCPI 2.2.1 / 2.3.0             | CC BY-ND 4.0 (spec text)      | enum identifiers only, in `mappings/`; descriptions not copied |
 | Open Charge Map reference data | not stated for reference data | ConnectionType ids and titles only, for interoperability       |
 | OpenStreetMap wiki `socket:*`  | CC BY-SA 2.0 (wiki text)      | key names only                                                 |
+| DATEX II 3.2 to 3.7            | not stated in the schema      | enum identifiers only; definitions read, not copied            |
+| OICP 2.3                       | CC BY-SA 4.0 (documents)      | enum identifiers only; descriptions not copied                 |
+| eMIP 0.7.4                     | GIREVE license, proprietary   | numeric identifiers, with our own short labels                 |
 | EVicons                        | MIT                           | studied for icon conventions; not imported yet                 |
 | PlugVoltage                    | CC BY 4.0                     | not imported: would require attribution on the whole dataset   |
 | Open EV Data                   | CDLA-Permissive-2.0           | not imported                                                   |

@@ -193,6 +193,51 @@
     "openstreetmap": [
       { "value": "socket:sev1011_t13", "match": "exact", "variants": ["t13-socket"] },
       { "value": "socket:sev1011_t23", "match": "exact", "variants": ["t23-socket"] }
+    ],
+    "datex2-3": [
+      { "value": "domesticJ", "match": "exact", "variants": ["t13-socket"] },
+      {
+        "value": "domesticJ",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
+    ],
+    "datex2-afir-3.7": [
+      { "value": "domesticJType", "match": "exact", "variants": ["t13-socket"] },
+      {
+        "value": "domesticJType",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
+    ],
+    "oicp-2.3": [
+      { "value": "Type J Swiss Standard", "match": "exact", "variants": ["t13-socket"] },
+      {
+        "value": "Type J Swiss Standard",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
+    ],
+    "emip-0.7.4": [
+      { "value": "19", "match": "exact", "variants": ["t13-socket"] },
+      {
+        "value": "19",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      { "value": "19", "match": "exact", "variants": ["t13-socket"] },
+      {
+        "value": "19",
+        "match": "partial",
+        "variants": ["t23-socket"],
+        "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+      }
     ]
   },
   "sources": [

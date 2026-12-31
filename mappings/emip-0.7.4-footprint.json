@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "emip-0.7.4-footprint",
+  "name": "eMIP 0.7.4 ConnectorTypeFootprint",
+  "vocabulary": "closed",
+  "note": "Used in charge detail records. Physical interface only, without phase count or voltage. The numbers are not those of ConnectorTypeValue. The specification labels all of 23 to 27 as type A; no label exists for types B, C, D and H.",
+  "source": {
+    "url": "https://www.gireve.com/wp-content/uploads/2025/02/Gireve_Tech_eMIP-V0.7.4_ProtocolDescription_1.0.17-en.pdf",
+    "revision": "eMIP 0.7.4, protocol description 1.0.17 (2025-02-04), section 7.12",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Numeric identifiers with short labels written by OpenPlugDB, for interoperability. eMIP and its documentation are the property of GIREVE; the specification text is not reproduced here.",
+  "values": [
+    {
+      "value": "0",
+      "label": "Unknown"
+    },
+    {
+      "value": "2",
+      "label": "CHAdeMO, attached cable"
+    },
+    {
+      "value": "3",
+      "label": "CCS Combo 2, attached cable"
+    },
+    {
+      "value": "4",
+      "label": "Type E or F socket"
+    },
+    {
+      "value": "5",
+      "label": "IEC 60309 blue socket"
+    },
+    {
+      "value": "6",
+      "label": "IEC 60309 red socket"
+    },
+    {
+      "value": "7",
+      "label": "Type 1, attached cable"
+    },
+    {
+      "value": "9",
+      "label": "Type 2 socket"
+    },
+    {
+      "value": "10",
+      "label": "Type 3C socket"
+    },
+    {
+      "value": "11",
+      "label": "Type 2, attached cable"
+    },
+    {
+      "value": "12",
+      "label": "Type 3A socket"
+    },
+    {
+      "value": "14",
+      "label": "Avcon, attached cable"
+    },
+    {
+      "value": "15",
+      "label": "Tesla Model S, attached cable"
+    },
+    {
+      "value": "16",
+      "label": "Tesla Roadster, attached cable"
+    },
+    {
+      "value": "18",
+      "label": "Type G socket"
+    },
+    {
+      "value": "19",
+      "label": "Type J socket"
+    },
+    {
+      "value": "20",
+      "label": "Type K socket"
+    },
+    {
+      "value": "21",
+      "label": "Type L socket"
+    },
+    {
+      "value": "22",
+      "label": "GB/T DC"
+    },
+    {
+      "value": "23",
+      "label": "Type A"
+    },
+    {
+      "value": "24",
+      "label": "Type A"
+    },
+    {
+      "value": "25",
+      "label": "Type A"
+    },
+    {
+      "value": "26",
+      "label": "Type A"
+    },
+    {
+      "value": "27",
+      "label": "Type A"
+    },
+    {
+      "value": "28",
+      "label": "Type I"
+    },
+    {
+      "value": "29",
+      "label": "IEC 60309 three-phase 32 A"
+    },
+    {
+      "value": "30",
+      "label": "IEC 60309 three-phase 64 A"
+    },
+    {
+      "value": "31",
+      "label": "CCS Combo 1"
+    },
+    {
+      "value": "32",
+      "label": "ChaoJi"
+    },
+    {
+      "value": "33",
+      "label": "Type M"
+    },
+    {
+      "value": "34",
+      "label": "Type N"
+    },
+    {
+      "value": "35",
+      "label": "Type O"
+    },
+    {
+      "value": "36",
+      "label": "GB/T AC"
+    },
+    {
+      "value": "37",
+      "label": "NEMA 5-20"
+    },
+    {
+      "value": "38",
+      "label": "NEMA 6-30"
+    },
+    {
+      "value": "39",
+      "label": "NEMA 6-50"
+    },
+    {
+      "value": "40",
+      "label": "NEMA 10-30"
+    },
+    {
+      "value": "41",
+      "label": "NEMA 10-50"
+    },
+    {
+      "value": "42",
+      "label": "NEMA 14-30"
+    },
+    {
+      "value": "43",
+      "label": "NEMA 14-50"
+    },
+    {
+      "value": "44",
+      "label": "Pantograph, bottom-up"
+    },
+    {
+      "value": "45",
+      "label": "Pantograph, top-down"
+    }
+  ]
+}

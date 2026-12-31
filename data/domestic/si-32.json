@@ -98,7 +98,14 @@
     "ocpi-2.2.1": [{ "value": "DOMESTIC_H", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_H", "match": "exact" }],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [],
+    "datex2-3": [{ "value": "domesticH", "match": "exact", "variants": ["si-32-socket"] }],
+    "datex2-afir-3.7": [
+      { "value": "domesticHType", "match": "exact", "variants": ["si-32-socket"] }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [{ "value": "33", "match": "exact", "variants": ["si-32-socket"] }],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {
@@ -137,7 +144,8 @@
       "Frequency is not stated by the cited sources.",
       "The line and neutral positions rely on a single secondary source (Wikipedia).",
       "No front view is drawn: the apertures of post-1989 sockets accept both flat and round pins, and no reviewed source gives their shape.",
-      "The pre-1989 flat-pin plug is not modelled as a separate variant."
+      "The pre-1989 flat-pin plug is not modelled as a separate variant.",
+      "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
     ]
   }
 }

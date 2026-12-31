@@ -186,6 +186,33 @@
     ],
     "openstreetmap": [
       { "value": "socket:cee_red_16a", "match": "exact", "variants": ["socket-outlet"] }
+    ],
+    "datex2-3": [
+      { "value": "iec60309x2three16", "match": "exact" },
+      { "value": "cee5", "match": "broader", "note": "CEE 5-pin, 400 V, 16 to 63 A." }
+    ],
+    "datex2-afir-3.7": [
+      { "value": "iec60309x2three16", "match": "exact" },
+      { "value": "cee5", "match": "broader", "note": "CEE 5-pin, 400 V, 16 to 63 A." }
+    ],
+    "oicp-2.3": [
+      { "value": "IEC 60309 Three Phase", "match": "broader", "note": "Any current rating." }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "6",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any red IEC 60309 socket."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "6",
+        "match": "broader",
+        "variants": ["socket-outlet"],
+        "note": "Any red IEC 60309 socket."
+      }
     ]
   },
   "sources": [

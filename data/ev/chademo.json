@@ -189,7 +189,43 @@
         "note": "Open Charge Map 1044 (ChaoJi / CHAdeMO 3.x) is a different connector and is not mapped here."
       }
     ],
-    "openstreetmap": [{ "value": "socket:chademo", "match": "exact" }]
+    "openstreetmap": [{ "value": "socket:chademo", "match": "exact" }],
+    "datex2-3": [
+      {
+        "value": "chademo",
+        "match": "exact",
+        "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "chademo",
+        "match": "exact",
+        "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+      }
+    ],
+    "oicp-2.3": [{ "value": "CHAdeMO", "match": "exact" }],
+    "emip-0.7.4": [
+      {
+        "value": "2",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "400 V only."
+      },
+      {
+        "value": "22",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "500 V only."
+      },
+      {
+        "value": "24",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "950 V only."
+      }
+    ],
+    "emip-0.7.4-footprint": [{ "value": "2", "match": "exact", "variants": ["vehicle-connector"] }]
   },
   "sources": [
     {

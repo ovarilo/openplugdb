@@ -55,6 +55,7 @@ Columns:
 | `current_qualifier`, `current_a`                                                                | profile current                          |
 | `frequency_hz`, `max_power_kw`, `cooling`, `jurisdiction`, `confidence`                         | profile                                  |
 | `ocpi_2_2_1`, `ocpi_2_3_0`, `openchargemap`, `openstreetmap`                                    | mappings                                 |
+| `datex2_3`, `datex2_afir_3_7`, `oicp_2_3`, `emip_0_7_4`, `emip_0_7_4_footprint`                 | mappings                                 |
 | `verification_status`, `last_verified`                                                          | family verification                      |
 
 The CSV is a flat view for spreadsheets. Contact functions, conditions, sources, mechanical notes

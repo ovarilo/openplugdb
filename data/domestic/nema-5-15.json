@@ -125,7 +125,14 @@
     "openchargemap": [{ "value": "22", "match": "exact", "variants": ["5-15r-receptacle"] }],
     "openstreetmap": [
       { "value": "socket:nema_5_15", "match": "exact", "variants": ["5-15r-receptacle"] }
-    ]
+    ],
+    "datex2-3": [{ "value": "domesticB", "match": "exact", "variants": ["5-15r-receptacle"] }],
+    "datex2-afir-3.7": [
+      { "value": "domesticBType", "match": "exact", "variants": ["5-15r-receptacle"] }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [{ "value": "30", "match": "exact", "variants": ["5-15r-receptacle"] }],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {
@@ -164,7 +171,8 @@
       "Frequency is not stated by the cited sources.",
       "The receptacle drawing shows the ground hole as a circle: its exact D shape is not drawn.",
       "The hot and neutral sides of the receptacle drawing follow Wikipedia and the 5-15R face diagram of the Hubbell NEMA configuration chart (neutral W marked); the dimensions come from WorldStandards.",
-      "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale."
+      "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale.",
+      "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
     ]
   }
 }

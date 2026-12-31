@@ -198,7 +198,30 @@
         "match": "partial",
         "note": "The OSM key tags type C socket-outlets, which accept the Europlug; this family defines the plug only."
       }
-    ]
+    ],
+    "datex2-3": [
+      {
+        "value": "domesticC",
+        "match": "partial",
+        "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "domesticCType",
+        "match": "partial",
+        "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "31",
+        "match": "partial",
+        "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+      }
+    ],
+    "emip-0.7.4-footprint": []
   },
   "sources": [
     {
@@ -237,7 +260,8 @@
       "Frequency is not stated by the cited sources.",
       "The CEE 7/17 plug (10 or 16 A) and the unearthed CEE 7/1 socket-outlet, also called type C, are not modelled here.",
       "Mating with the type J (T13), K, L (10 A and bipasso) and N (NBR 14136) socket-outlets relies on secondary sources (WorldStandards and the target families' sources); type O (TIS 166) is reported compatible too but not recorded, as the tis-166 family does not state it. It does not fit type G sockets, and in type D sockets it cannot be fully inserted, so neither is recorded as a mating.",
-      "The front view relies on secondary sources for the body outline; pin spacing is drawn at 18 mm."
+      "The front view relies on secondary sources for the body outline; pin spacing is drawn at 18 mm.",
+      "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
     ]
   }
 }

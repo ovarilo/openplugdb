@@ -210,7 +210,37 @@
     "ocpi-2.2.1": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "IEC_62196_T2_COMBO", "match": "exact" }],
     "openchargemap": [{ "value": "33", "match": "exact" }],
-    "openstreetmap": [{ "value": "socket:type2_combo", "match": "exact" }]
+    "openstreetmap": [{ "value": "socket:type2_combo", "match": "exact" }],
+    "datex2-3": [{ "value": "iec62196T2COMBO", "match": "exact" }],
+    "datex2-afir-3.7": [{ "value": "iec62196T2COMBO", "match": "exact" }],
+    "oicp-2.3": [
+      {
+        "value": "CCS Combo 2 Plug (Cable Attached)",
+        "match": "exact",
+        "variants": ["vehicle-connector"]
+      }
+    ],
+    "emip-0.7.4": [
+      {
+        "value": "3",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "400 V only."
+      },
+      {
+        "value": "23",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "500 V only."
+      },
+      {
+        "value": "25",
+        "match": "narrower",
+        "variants": ["vehicle-connector"],
+        "note": "950 V only."
+      }
+    ],
+    "emip-0.7.4-footprint": [{ "value": "3", "match": "exact", "variants": ["vehicle-connector"] }]
   },
   "sources": [
     {

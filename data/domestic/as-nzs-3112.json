@@ -199,6 +199,43 @@
         "variants": ["10a-socket", "15a-socket"],
         "note": "The OSM key covers AS/NZS 3112 sockets of every rating."
       }
+    ],
+    "datex2-3": [
+      { "value": "domesticI", "match": "exact", "variants": ["10a-socket"] },
+      {
+        "value": "domesticI",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+      }
+    ],
+    "datex2-afir-3.7": [
+      { "value": "domesticIType", "match": "exact", "variants": ["10a-socket"] },
+      {
+        "value": "domesticIType",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      { "value": "34", "match": "exact", "variants": ["10a-socket"] },
+      {
+        "value": "34",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      { "value": "28", "match": "exact", "variants": ["10a-socket"] },
+      {
+        "value": "28",
+        "match": "partial",
+        "variants": ["15a-socket"],
+        "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+      }
     ]
   },
   "sources": [

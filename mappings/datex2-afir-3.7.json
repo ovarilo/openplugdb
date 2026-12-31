@@ -1,0 +1,129 @@
+{
+  "$schema": "../schemas/vocabulary.schema.json",
+  "system": "datex2-afir-3.7",
+  "name": "DATEX II 3.7 AfirEnergyInfrastructure ConnectorTypeEnum",
+  "vocabulary": "closed",
+  "note": "Namespace added in DATEX II 3.7 for the AFIR regulations. Unlike EnergyInfrastructure, it spells the domestic types domesticAType to domesticOType and has mcs. _extended is not listed, as it names no connector.",
+  "source": {
+    "url": "https://docs.datex2.eu/_static/data/v3.7/DATEXII_3_AfirEnergyInfrastructure.xsd",
+    "revision": "schema version 3.7, namespace afirEnergyInfrastructure",
+    "accessed": "2026-12-31"
+  },
+  "licenseNote": "Identifiers only, for interoperability. No license is stated in the schema file; the DATEX II definitions are not reproduced here.",
+  "values": [
+    {
+      "value": "chademo"
+    },
+    {
+      "value": "cee3"
+    },
+    {
+      "value": "cee5"
+    },
+    {
+      "value": "yazaki"
+    },
+    {
+      "value": "domestic"
+    },
+    {
+      "value": "domesticAType"
+    },
+    {
+      "value": "domesticBType"
+    },
+    {
+      "value": "domesticCType"
+    },
+    {
+      "value": "domesticDType"
+    },
+    {
+      "value": "domesticEType"
+    },
+    {
+      "value": "domesticFType"
+    },
+    {
+      "value": "domesticGType"
+    },
+    {
+      "value": "domesticHType"
+    },
+    {
+      "value": "domesticIType"
+    },
+    {
+      "value": "domesticJType"
+    },
+    {
+      "value": "domesticKType"
+    },
+    {
+      "value": "domesticLType"
+    },
+    {
+      "value": "domesticMType"
+    },
+    {
+      "value": "domesticNType"
+    },
+    {
+      "value": "domesticOType"
+    },
+    {
+      "value": "iec60309x2single16"
+    },
+    {
+      "value": "iec60309x2three16"
+    },
+    {
+      "value": "iec60309x2three32"
+    },
+    {
+      "value": "iec60309x2three64"
+    },
+    {
+      "value": "iec62196T1"
+    },
+    {
+      "value": "iec62196T1COMBO"
+    },
+    {
+      "value": "iec62196T2"
+    },
+    {
+      "value": "iec62196T2COMBO"
+    },
+    {
+      "value": "iec62196T3A"
+    },
+    {
+      "value": "iec62196T3C"
+    },
+    {
+      "value": "mcs"
+    },
+    {
+      "value": "pantographBottomUp"
+    },
+    {
+      "value": "pantographTopDown"
+    },
+    {
+      "value": "teslaConnectorEurope"
+    },
+    {
+      "value": "teslaConnectorAmerica"
+    },
+    {
+      "value": "teslaR"
+    },
+    {
+      "value": "teslaS"
+    },
+    {
+      "value": "other"
+    }
+  ]
+}

@@ -130,6 +130,11 @@ export const MAPPING_SYSTEMS = [
   'ocpi-2.3.0',
   'openchargemap',
   'openstreetmap',
+  'datex2-3',
+  'datex2-afir-3.7',
+  'oicp-2.3',
+  'emip-0.7.4',
+  'emip-0.7.4-footprint',
 ] as const;
 export type MappingSystem = (typeof MAPPING_SYSTEMS)[number];
 

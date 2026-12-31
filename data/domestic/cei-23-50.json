@@ -314,6 +314,35 @@
         "variants": ["10a-socket", "16a-socket", "bipasso-socket"],
         "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
       }
+    ],
+    "datex2-3": [
+      {
+        "value": "domesticL",
+        "match": "exact",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "domesticLType",
+        "match": "exact",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "21",
+        "match": "exact",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "21",
+        "match": "exact",
+        "variants": ["10a-socket", "16a-socket", "bipasso-socket"]
+      }
     ]
   },
   "sources": [

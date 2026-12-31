@@ -365,6 +365,75 @@
             ],
             "note": "The OSM key covers AS/NZS 3112 sockets of every rating."
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticI",
+            "match": "exact",
+            "variants": [
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "domesticI",
+            "match": "partial",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticIType",
+            "match": "exact",
+            "variants": [
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "domesticIType",
+            "match": "partial",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "34",
+            "match": "exact",
+            "variants": [
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "34",
+            "match": "partial",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "28",
+            "match": "exact",
+            "variants": [
+              "10a-socket"
+            ]
+          },
+          {
+            "value": "28",
+            "match": "partial",
+            "variants": [
+              "15a-socket"
+            ],
+            "note": "A 15 A socket-outlet accepts Type I (10 A) plugs but is a 15 A configuration."
+          }
         ]
       },
       "sources": [
@@ -691,6 +760,51 @@
               "bs-1363-socket"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticG",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticGType",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type G British Standard",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "18",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "18",
+            "match": "exact",
+            "variants": [
+              "bs-1363-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -992,7 +1106,44 @@
             ]
           }
         ],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [
+          {
+            "value": "domesticM",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticMType",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "39",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "33",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ]
       },
       "sources": [
         {
@@ -1261,7 +1412,39 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [
+          {
+            "value": "domesticD",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Type D also covers the Indian 6 A IS 1293 version."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticDType",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Type D also covers the Indian 6 A IS 1293 version."
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "32",
+            "match": "broader",
+            "variants": [
+              "bs-546-5a-socket"
+            ],
+            "note": "Type D also covers the Indian 6 A IS 1293 version."
+          }
+        ],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -1311,7 +1494,8 @@
           "Frequency is not stated by the cited sources.",
           "The line and neutral positions of the socket face rely on a single secondary source (Wikipedia); the dimensions are confirmed by a second one.",
           "The plug face is not drawn: no reviewed source depicts it separately.",
-          "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled."
+          "The 2 A, 15 A and 30 A sizes of BS 546 and the IS 1293 6 A version are not modelled.",
+          "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
         ]
       }
     },
@@ -1627,6 +1811,40 @@
         "openstreetmap": [
           {
             "value": "socket:type1_combo",
+            "match": "exact"
+          }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec62196T1COMBO",
+            "match": "exact"
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec62196T1COMBO",
+            "match": "exact"
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "CCS Combo 1 Plug (Cable Attached)",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "37",
+            "match": "narrower",
+            "note": "500 V only."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "31",
             "match": "exact"
           }
         ]
@@ -2041,6 +2259,62 @@
             "value": "socket:type2_combo",
             "match": "exact"
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec62196T2COMBO",
+            "match": "exact"
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec62196T2COMBO",
+            "match": "exact"
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "CCS Combo 2 Plug (Cable Attached)",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "3",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "400 V only."
+          },
+          {
+            "value": "23",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "500 V only."
+          },
+          {
+            "value": "25",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "950 V only."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "3",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
         ]
       },
       "sources": [
@@ -2429,6 +2703,54 @@
               "cee-7-3-socket"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticF",
+            "match": "exact",
+            "variants": [
+              "cee-7-3-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticFType",
+            "match": "exact",
+            "variants": [
+              "cee-7-3-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type F Schuko",
+            "match": "exact",
+            "variants": [
+              "cee-7-3-socket",
+              "cee-7-4-plug"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "4",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "4",
+            "match": "broader",
+            "variants": [
+              "cee-7-3-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
         ]
       },
       "sources": [
@@ -2738,6 +3060,53 @@
             "variants": [
               "cee-7-5-socket"
             ]
+          }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticE",
+            "match": "exact",
+            "variants": [
+              "cee-7-5-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticEType",
+            "match": "exact",
+            "variants": [
+              "cee-7-5-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type E French Standard",
+            "match": "exact",
+            "variants": [
+              "cee-7-5-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "4",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "4",
+            "match": "broader",
+            "variants": [
+              "cee-7-5-socket"
+            ],
+            "note": "One value for the type E and type F sockets."
           }
         ]
       },
@@ -3181,6 +3550,51 @@
             ],
             "note": "The OSM key covers Type L sockets of every rating. Its name has a capital L."
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticL",
+            "match": "exact",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticLType",
+            "match": "exact",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "21",
+            "match": "exact",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "21",
+            "match": "exact",
+            "variants": [
+              "10a-socket",
+              "16a-socket",
+              "bipasso-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -3509,6 +3923,61 @@
             "value": "socket:chademo",
             "match": "exact"
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "chademo",
+            "match": "exact",
+            "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "chademo",
+            "match": "exact",
+            "note": "DATEX II also has yazaki, defined by manufacturer and rating only; it is not mapped."
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "CHAdeMO",
+            "match": "exact"
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "2",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "400 V only."
+          },
+          {
+            "value": "22",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "500 V only."
+          },
+          {
+            "value": "24",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "950 V only."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "2",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
         ]
       },
       "sources": [
@@ -3811,6 +4280,43 @@
               "earthed-socket"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticK",
+            "match": "exact",
+            "variants": [
+              "earthed-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticKType",
+            "match": "exact",
+            "variants": [
+              "earthed-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "20",
+            "match": "exact",
+            "variants": [
+              "earthed-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "20",
+            "match": "exact",
+            "variants": [
+              "earthed-socket"
+            ]
+          }
         ]
       },
       "sources": [
@@ -4084,7 +4590,30 @@
             "match": "partial",
             "note": "The OSM key tags type C socket-outlets, which accept the Europlug; this family defines the plug only."
           }
-        ]
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticC",
+            "match": "partial",
+            "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticCType",
+            "match": "partial",
+            "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "31",
+            "match": "partial",
+            "note": "The value covers type C in general; this family is the Europlug (CEE 7/16) only and has no socket-outlet."
+          }
+        ],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -4123,7 +4652,8 @@
           "Frequency is not stated by the cited sources.",
           "The CEE 7/17 plug (10 or 16 A) and the unearthed CEE 7/1 socket-outlet, also called type C, are not modelled here.",
           "Mating with the type J (T13), K, L (10 A and bipasso) and N (NBR 14136) socket-outlets relies on secondary sources (WorldStandards and the target families' sources); type O (TIS 166) is reported compatible too but not recorded, as the tis-166 family does not state it. It does not fit type G sockets, and in type D sockets it cannot be fully inserted, so neither is recorded as a mating.",
-          "The front view relies on secondary sources for the body outline; pin spacing is drawn at 18 mm."
+          "The front view relies on secondary sources for the body outline; pin spacing is drawn at 18 mm.",
+          "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
         ]
       }
     },
@@ -4573,6 +5103,22 @@
             "match": "exact",
             "note": "The OSM key does not distinguish a socket-outlet from an attached cable."
           }
+        ],
+        "datex2-3": [],
+        "datex2-afir-3.7": [],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "42",
+            "match": "narrower",
+            "note": "Single-phase only."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "36",
+            "match": "exact"
+          }
         ]
       },
       "sources": [
@@ -4898,6 +5444,25 @@
         "openstreetmap": [
           {
             "value": "socket:gb_dc",
+            "match": "exact"
+          }
+        ],
+        "datex2-3": [],
+        "datex2-afir-3.7": [],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "28",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "400 V only. eMIP names GB/T 27930, the communication protocol used with this connector."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "22",
             "match": "exact"
           }
         ]
@@ -5298,6 +5863,55 @@
               "socket-outlet"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec60309x2single16",
+            "match": "exact"
+          },
+          {
+            "value": "cee3",
+            "match": "exact",
+            "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec60309x2single16",
+            "match": "exact"
+          },
+          {
+            "value": "cee3",
+            "match": "exact",
+            "note": "Second value for the same connector: CEE 3-pin, 230 V, 16 A."
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "IEC 60309 Single Phase",
+            "match": "broader",
+            "note": "Any current rating."
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "5",
+            "match": "broader",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Any blue IEC 60309 socket."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "5",
+            "match": "broader",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Any blue IEC 60309 socket."
+          }
         ]
       },
       "sources": [
@@ -5697,6 +6311,55 @@
               "socket-outlet"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec60309x2three16",
+            "match": "exact"
+          },
+          {
+            "value": "cee5",
+            "match": "broader",
+            "note": "CEE 5-pin, 400 V, 16 to 63 A."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec60309x2three16",
+            "match": "exact"
+          },
+          {
+            "value": "cee5",
+            "match": "broader",
+            "note": "CEE 5-pin, 400 V, 16 to 63 A."
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "IEC 60309 Three Phase",
+            "match": "broader",
+            "note": "Any current rating."
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "6",
+            "match": "broader",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Any red IEC 60309 socket."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "6",
+            "match": "broader",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Any red IEC 60309 socket."
+          }
         ]
       },
       "sources": [
@@ -5980,7 +6643,12 @@
         "ocpi-2.2.1": [],
         "ocpi-2.3.0": [],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [],
+        "datex2-afir-3.7": [],
+        "oicp-2.3": [],
+        "emip-0.7.4": [],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -6480,7 +7148,52 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [
+          {
+            "value": "domesticN",
+            "match": "exact",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticNType",
+            "match": "exact",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "40",
+            "match": "exact",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "34",
+            "match": "exact",
+            "variants": [
+              "iec-socket",
+              "nbr-10a-socket",
+              "nbr-20a-socket"
+            ]
+          }
+        ]
       },
       "sources": [
         {
@@ -6836,6 +7549,53 @@
           {
             "value": "socket:type1",
             "match": "exact"
+          }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec62196T1",
+            "match": "exact"
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec62196T1",
+            "match": "exact"
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type 1 Connector (Cable Attached)",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "7",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          },
+          {
+            "value": "13",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Near-duplicate of 7."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "7",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
           }
         ]
       },
@@ -7348,6 +8108,118 @@
               "vehicle-connector"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "iec62196T2",
+            "match": "exact",
+            "note": "Socket or attached cable is given by the separate connectorFormat field."
+          },
+          {
+            "value": "teslaConnectorEurope",
+            "match": "partial",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Defined by DATEX II as a modification of the Type 2 connector."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "iec62196T2",
+            "match": "exact",
+            "note": "Socket or attached cable is given by the separate connectorFormat field."
+          },
+          {
+            "value": "teslaConnectorEurope",
+            "match": "partial",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Defined by DATEX II as a modification of the Type 2 connector."
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type 2 Outlet",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          },
+          {
+            "value": "Type 2 Connector (Cable Attached)",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "8",
+            "match": "narrower",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Single-phase only."
+          },
+          {
+            "value": "9",
+            "match": "narrower",
+            "variants": [
+              "socket-outlet"
+            ],
+            "note": "Three-phase only."
+          },
+          {
+            "value": "1",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Single-phase only."
+          },
+          {
+            "value": "11",
+            "match": "narrower",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "Three-phase only."
+          },
+          {
+            "value": "26",
+            "match": "partial",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "DC at 400 V over a Type 2 connector; this family has no DC profile."
+          },
+          {
+            "value": "27",
+            "match": "partial",
+            "variants": [
+              "vehicle-connector"
+            ],
+            "note": "DC at 500 V over a Type 2 connector; this family has no DC profile."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "9",
+            "match": "exact",
+            "variants": [
+              "socket-outlet"
+            ]
+          },
+          {
+            "value": "11",
+            "match": "exact",
+            "variants": [
+              "vehicle-connector"
+            ]
+          }
         ]
       },
       "sources": [
@@ -7538,7 +8410,18 @@
             "value": "socket:mcs",
             "match": "exact"
           }
-        ]
+        ],
+        "datex2-3": [],
+        "datex2-afir-3.7": [
+          {
+            "value": "mcs",
+            "match": "exact",
+            "note": "Only in the AfirEnergyInfrastructure namespace."
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -7764,6 +8647,44 @@
             "variants": [
               "1-15r-receptacle"
             ]
+          }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticA",
+            "match": "exact",
+            "variants": [
+              "1-15r-receptacle"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticAType",
+            "match": "exact",
+            "variants": [
+              "1-15r-receptacle"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "29",
+            "match": "exact",
+            "variants": [
+              "1-15r-receptacle"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "23",
+            "match": "exact",
+            "variants": [
+              "1-15r-receptacle"
+            ],
+            "note": "eMIP also labels 24 to 27 as type A; they are not mapped, as this looks like an error in the specification."
           }
         ]
       },
@@ -8036,7 +8957,36 @@
               "5-15r-receptacle"
             ]
           }
-        ]
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticB",
+            "match": "exact",
+            "variants": [
+              "5-15r-receptacle"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticBType",
+            "match": "exact",
+            "variants": [
+              "5-15r-receptacle"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "30",
+            "match": "exact",
+            "variants": [
+              "5-15r-receptacle"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -8075,7 +9025,8 @@
           "Frequency is not stated by the cited sources.",
           "The receptacle drawing shows the ground hole as a circle: its exact D shape is not drawn.",
           "The hot and neutral sides of the receptacle drawing follow Wikipedia and the 5-15R face diagram of the Hubbell NEMA configuration chart (neutral W marked); the dimensions come from WorldStandards.",
-          "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale."
+          "The plug drawing follows the 5-15P face diagram of the Hubbell NEMA configuration chart (ground pin up, neutral blade W on the left), rotated 180° to show the ground pin down like the receptacle drawing; blade and pin proportions follow the dimensions above. The ground pin is drawn as a circle and the body outline is not to scale.",
+          "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
         ]
       }
     },
@@ -8354,7 +9305,34 @@
             "value": "socket:nacs",
             "match": "exact"
           }
-        ]
+        ],
+        "datex2-3": [
+          {
+            "value": "teslaS",
+            "match": "partial",
+            "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
+          },
+          {
+            "value": "teslaConnectorAmerica",
+            "match": "partial",
+            "note": "Defined only as the Tesla connector used in America."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "teslaS",
+            "match": "partial",
+            "note": "Defined by its shape (oval, 5 pins), before SAE J3400 standardised it; DATEX II 3.7 has no J3400 value."
+          },
+          {
+            "value": "teslaConnectorAmerica",
+            "match": "partial",
+            "note": "Defined only as the Tesla connector used in America."
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -8564,7 +9542,36 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [
+          {
+            "value": "domesticH",
+            "match": "exact",
+            "variants": [
+              "si-32-socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticHType",
+            "match": "exact",
+            "variants": [
+              "si-32-socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "33",
+            "match": "exact",
+            "variants": [
+              "si-32-socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": []
       },
       "sources": [
         {
@@ -8603,7 +9610,8 @@
           "Frequency is not stated by the cited sources.",
           "The line and neutral positions rely on a single secondary source (Wikipedia).",
           "No front view is drawn: the apertures of post-1989 sockets accept both flat and round pins, and no reviewed source gives their shape.",
-          "The pre-1989 flat-pin plug is not modelled as a separate variant."
+          "The pre-1989 flat-pin plug is not modelled as a separate variant.",
+          "eMIP ConnectorTypeFootprint has no value labelled for this type: protocol description 1.0.17 labels 23 to 27 all as type A, probably by mistake. The mapping is left empty until GIREVE clarifies it."
         ]
       }
     },
@@ -8987,6 +9995,91 @@
               "t23-socket"
             ]
           }
+        ],
+        "datex2-3": [
+          {
+            "value": "domesticJ",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "domesticJ",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticJType",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "domesticJType",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
+        ],
+        "oicp-2.3": [
+          {
+            "value": "Type J Swiss Standard",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "Type J Swiss Standard",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
+        ],
+        "emip-0.7.4": [
+          {
+            "value": "19",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "19",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "19",
+            "match": "exact",
+            "variants": [
+              "t13-socket"
+            ]
+          },
+          {
+            "value": "19",
+            "match": "partial",
+            "variants": [
+              "t23-socket"
+            ],
+            "note": "A T23 socket accepts Type J (T12) plugs but is a 16 A configuration."
+          }
         ]
       },
       "sources": [
@@ -9347,7 +10440,44 @@
           }
         ],
         "openchargemap": [],
-        "openstreetmap": []
+        "openstreetmap": [],
+        "datex2-3": [
+          {
+            "value": "domesticO",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "datex2-afir-3.7": [
+          {
+            "value": "domesticOType",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "oicp-2.3": [],
+        "emip-0.7.4": [
+          {
+            "value": "41",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ],
+        "emip-0.7.4-footprint": [
+          {
+            "value": "35",
+            "match": "exact",
+            "variants": [
+              "socket"
+            ]
+          }
+        ]
       },
       "sources": [
         {

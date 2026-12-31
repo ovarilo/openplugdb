@@ -240,7 +240,36 @@
     "ocpi-2.2.1": [{ "value": "DOMESTIC_N", "match": "exact" }],
     "ocpi-2.3.0": [{ "value": "DOMESTIC_N", "match": "exact" }],
     "openchargemap": [],
-    "openstreetmap": []
+    "openstreetmap": [],
+    "datex2-3": [
+      {
+        "value": "domesticN",
+        "match": "exact",
+        "variants": ["iec-socket", "nbr-10a-socket", "nbr-20a-socket"]
+      }
+    ],
+    "datex2-afir-3.7": [
+      {
+        "value": "domesticNType",
+        "match": "exact",
+        "variants": ["iec-socket", "nbr-10a-socket", "nbr-20a-socket"]
+      }
+    ],
+    "oicp-2.3": [],
+    "emip-0.7.4": [
+      {
+        "value": "40",
+        "match": "exact",
+        "variants": ["iec-socket", "nbr-10a-socket", "nbr-20a-socket"]
+      }
+    ],
+    "emip-0.7.4-footprint": [
+      {
+        "value": "34",
+        "match": "exact",
+        "variants": ["iec-socket", "nbr-10a-socket", "nbr-20a-socket"]
+      }
+    ]
   },
   "sources": [
     {

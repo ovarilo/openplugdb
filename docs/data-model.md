@@ -17,7 +17,7 @@ ConnectorFamily
 │   ├── matesWith[]       counterparts, possibly in another family
 │   └── visuals[]         VisualAsset: SVG files
 ├── electricalProfiles[]  ElectricalProfile: shared by variants, referenced by id
-├── mappings              ReferencesAndMappings: OCPI 2.2.1, OCPI 2.3.0, Open Charge Map, OSM
+├── mappings              ReferencesAndMappings: OCPI, Open Charge Map, OSM, DATEX II, OICP, eMIP
 ├── sources[]             cited documents, referenced by id
 └── verification          status, last verification date, known gaps
 ```
@@ -107,12 +107,27 @@ A `kind: icon` file must live under `icons/`; any other kind under `connectors/<
 Each entry gives the external `value`, a `match` (`exact`, `broader`, `narrower`, `partial`), an
 optional `variants` restriction and a `note`. Allowed values live in `mappings/<system>.json`:
 
-| System          | Vocabulary                                   | Unknown values                                       |
-| --------------- | -------------------------------------------- | ---------------------------------------------------- |
-| `ocpi-2.2.1`    | closed enum                                  | rejected                                             |
-| `ocpi-2.3.0`    | open enum                                    | accepted (OCPI 2.3.0 made ConnectorType an OpenEnum) |
-| `openchargemap` | closed list                                  | rejected                                             |
-| `openstreetmap` | curated subset of documented `socket:*` keys | rejected: add the documented key first               |
+| System                 | Vocabulary                                                         | Unknown values                                       |
+| ---------------------- | ------------------------------------------------------------------ | ---------------------------------------------------- |
+| `ocpi-2.2.1`           | closed enum                                                        | rejected                                             |
+| `ocpi-2.3.0`           | open enum                                                          | accepted (OCPI 2.3.0 made ConnectorType an OpenEnum) |
+| `openchargemap`        | closed list                                                        | rejected                                             |
+| `openstreetmap`        | curated subset of documented `socket:*` keys                       | rejected: add the documented key first               |
+| `datex2-3`             | closed list, `EnergyInfrastructure` namespace, versions 3.2 to 3.7 | rejected                                             |
+| `datex2-afir-3.7`      | closed list, `AfirEnergyInfrastructure` namespace                  | rejected                                             |
+| `oicp-2.3`             | closed list                                                        | rejected                                             |
+| `emip-0.7.4`           | closed list, `ConnectorTypeValue`                                  | rejected                                             |
+| `emip-0.7.4-footprint` | closed list, `ConnectorTypeFootprint`                              | rejected                                             |
+
+`match` compares the external value with the family (or the listed variants): `broader` when the value
+covers more than the family, `narrower` when it covers only part of its use, such as one voltage.
+
+eMIP has two numberings that must not be mixed. `ConnectorTypeValue` (static data) often adds a phase
+count or a voltage to the connector, hence its `narrower` matches. `ConnectorTypeFootprint` (charge
+detail records) names the physical interface only, which is what a family and its variants describe;
+phases and voltages are in `electricalProfiles`.
+
+OpenConditions has no list of its own here: it reuses the OCPI connector types, so use `ocpi-2.3.0`.
 
 `sources[]` hold the title, publisher, type (`standard`, `standard_abstract`, `manufacturer`,
 `encyclopedia`…), URL and access date. `verification` holds the status (`verified`, `partial`,
